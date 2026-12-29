@@ -4,7 +4,7 @@
 
 适用范围：`modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网，共 56 个本地化页面。
 
-> **发布前先改域名。** 当前 canonical、hreflang、OG URL、JSON-LD 和 sitemap 使用 `https://example.com/modii/`。正式域名确定后，修改 `tools/config.json` 的 `origin`，重新运行 `python3 tools/build.py` 和 `python3 tools/check_site.py`，再提交推送。否则搜索收录目标会落在占位域名上。
+当前正式域名为 `https://xiaoweidev.app`，canonical、hreflang、OG URL、JSON-LD 和 sitemap 已按该域名生成。以后如果更换域名，修改 `tools/config.json` 的 `origin`，重新运行 `python3 tools/build.py` 和 `python3 tools/check_site.py`，再提交推送。
 
 ## 1. 研究范围与结论
 
@@ -198,12 +198,12 @@
 
 ### 必须
 
-- [ ] 把 `tools/config.json` 的 `origin` 从 `https://example.com` 改为正式域名。
-- [ ] 保留 `base_path` 为 `/modii/`。
-- [ ] 运行 `python3 tools/build.py`。
-- [ ] 运行 `python3 tools/check_site.py`，确认 0 error。
-- [ ] 提交并推送 `main`。
-- [ ] 在 Cloudflare 的 `websitepages` 项目确认生产分支与构建输出目录；绑定正式域名。
+- [x] `tools/config.json` 的 `origin` 已改为 `https://xiaoweidev.app`。
+- [x] 保留 `base_path` 为 `/modii/`。
+- [x] 运行 `python3 tools/build.py`。
+- [x] 运行 `python3 tools/check_site.py`，确认 0 error。
+- [x] 提交并推送 `main`。
+- [x] 已接入 `https://xiaoweidev.app`；在 Cloudflare 的 `websitepages` 项目确认生产分支与构建输出目录。
 - [ ] 打开生产域名，检查 `view-source:` 中 canonical、hreflang、OG URL 已经是正式域名。
 - [ ] 访问 `/robots.txt`、`/sitemap.xml`、`/modii/sitemap.xml`，确认地址与内容正确。
 

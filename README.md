@@ -2,8 +2,12 @@
 
 Modii 官网与仓库根站点的静态网站项目。Modii 位于 `modii/`，根目录是网站索引入口。
 
-> **上线前必须处理：域名仍是占位地址。**<br>
-> `tools/config.json` 里的 `origin` 目前是保留域名 `https://example.com`。已生成的 canonical、`og:url`、JSON-LD 和 sitemap 都按这个地址写入。正式域名确定后，修改 `origin` 并重新运行构建，再提交推送；否则搜索引擎看到的规范地址会是 `example.com`。
+当前正式地址：
+
+- 网站索引：<https://xiaoweidev.app/>
+- Modii：<https://xiaoweidev.app/modii/>
+
+`xiaoweidev.app` 已接入 Cloudflare；`tools/config.json` 中的 `origin` 已是该地址，canonical、`og:url`、JSON-LD、sitemap 和 robots 均按正式域名生成。
 
 ![Modii 首页桌面预览](docs/preview/home-desktop.jpg)
 
@@ -101,9 +105,9 @@ python3 -m pip install --user lxml
 
 检查范围包括 58 个 HTML 文件、内部链接和资源、图片宽高与 alt、标题与描述、hreflang、JSON-LD、FAQ、sitemap、法务原文一致性和根文件。当前版本通过；另外在 Chrome 引擎中按 390 / 768 / 1440 px 宽度实测全部 56 个页面，无横向溢出。
 
-## 修改域名（上线前）
+## 更换域名（以后）
 
-1. 打开 `tools/config.json`，把 `origin` 改为最终地址，例如 `https://modii.example.com`。不要加路径，不要以 `/` 结尾。
+1. 打开 `tools/config.json`，把 `origin` 改为新地址，例如 `https://newdomain.com`。不要加路径，不要以 `/` 结尾。
 2. 保留 `"base_path": "/modii/"`；站点结构就是按 Modii 子目录设计的。
 3. 重新生成并检查：
 
@@ -120,7 +124,7 @@ git commit -m "Configure Modii website origin"
 git push origin main
 ```
 
-5. 在 Cloudflare 自定义域名中绑定同一域名，并确认 `websitepages` 项目使用的是 `main` 分支。
+5. 在 Cloudflare 自定义域名中绑定新域名，并确认 `websitepages` 项目使用的是 `main` 分支。
 
 域名改变后，至少需要更新的是：页面 canonical、hreflang、`og:url`、JSON-LD 内的绝对 URL、`modii/sitemap.xml`、根 `sitemap.xml`、`robots.txt`。这些都由构建器从 `origin` 重新生成，不要手动改 HTML。
 
@@ -212,7 +216,7 @@ python3 tools/prepare_assets.py \
 - 根 `_headers` / `_redirects` 会被 Cloudflare Pages 或 Workers Static Assets 识别。
 - 如果之后改用构建命令，使用 `python3 tools/build.py`；该脚本只依赖 Python 标准库。`tools/check_site.py` 与 `tools/prepare_assets.py` 不参与构建，无需在 Cloudflare 构建环境中安装它们的依赖。
 
-**本次没有操作 Cloudflare API、域名、DNS 或项目设置。** 2026-12-29 首次推送后，GitHub 上的 `Workers Builds: websitepages` check 已显示成功；仍需要在 Cloudflare 侧确认该构建实际服务的公开地址、生产分支与自定义域名。
+**本次没有操作 Cloudflare API、DNS 或项目设置。** `https://xiaoweidev.app` 域名由项目所有者接入；2026-12-29 首次推送后的 `Workers Builds: websitepages` 检查成功，正式域名已能返回站点。后续更换域名时仍需按上面的步骤更新配置文件并重新生成。
 
 当前缓存策略：
 
@@ -239,12 +243,11 @@ python3 tools/check_site.py
 
 ## 已知待办
 
-- **必须**：把 `origin` 从 `https://example.com` 改为正式域名并重新构建推送。
-- 在 Cloudflare 确认 websitepages 项目的生产分支、构建输出目录与自定义域名。
-- App Store Connect 里旧的 Support / Privacy 链接仍可能指向旧地址；域名确定后，可把 App Store 的 Support URL、Privacy Policy URL 和 Marketing URL 更新为：
-  - `https://<domain>/modii/support/`
-  - `https://<domain>/modii/privacy/`
-  - `https://<domain>/modii/`
+- App Store Connect 里旧的 Support / Privacy 链接仍可能指向旧地址；可把 App Store 的 Support URL、Privacy Policy URL 和 Marketing URL 更新为：
+  - `https://xiaoweidev.app/modii/support/`
+  - `https://xiaoweidev.app/modii/privacy/`
+  - `https://xiaoweidev.app/modii/`
+- 在 Google Search Console 和 Bing Webmaster Tools 验证正式域名，并提交 `https://xiaoweidev.app/sitemap.xml`。
 - 目前指南为 2 篇；内容规划建议可继续增加到 2–4 篇，但新增页面需要先补关键词与内部链接。
 - 若未来加入分析、广告或客服工具，需要同步修改隐私声明、CSP 和相关 Cookie 行为。
 - Modii App 本身不在本仓库中；这里只负责官网内容。
