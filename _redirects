@@ -1,0 +1,7 @@
+# Keep the public surface to the website itself.
+/modii /modii/ 301
+/tools /modii/ 301
+/tools/* /modii/ 301
+/docs /modii/ 301
+/docs/* /modii/ 301
+/README.md /modii/ 301

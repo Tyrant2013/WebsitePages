@@ -1,0 +1,1341 @@
+{
+  "source": "Modii/Quiet/Paywall/QuietLegalView.swift",
+  "locales": {
+    "en": {
+      "terms": {
+        "title": "Terms of Use (Terms of Service)",
+        "updated": "Last updated: December 28, 2026",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Welcome to Modii (Quiet Instrument). These Terms of Use (also referred to as the “Terms of Service”; the “Terms”) are an agreement between you and the Modii developer (“we,” “us,” or “our”) governing your use of the Modii iPhone app, Apple Watch app, widgets, and related services (together, the “App”). Please read these Terms and our Privacy Policy before using the App. By downloading, installing, or continuing to use the App, you agree to these Terms. If you do not agree, please do not use the App."
+          },
+          {
+            "type": "heading",
+            "text": "1. The service"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modii is a personal health and daily-rhythm tool. With your permission, the App reads steps, activity, water, daylight, sleep, heart rate variability (HRV), resting heart rate, respiratory rate, blood oxygen, wrist temperature, and related information from Apple Health. It calculates your recovery score, sleep summary, daily goals, Perfect Day, Day Knot, badges, and trends on your device. Some features—such as full history, advanced overnight vitals, and additional widget and watch-face layouts—are part of Modii Pro."
+          },
+          {
+            "type": "paragraph",
+            "text": "Recovery scores, sleep scores, stress load, overnight vitals, and any guidance are general wellness information. They are not medical advice, diagnosis, or treatment, and they are not a substitute for emergency care. If you have a health concern, consult a qualified healthcare professional; in an emergency, contact your local emergency services immediately."
+          },
+          {
+            "type": "paragraph",
+            "text": "The current version does not require an account and does not provide a Modii account or cloud sync. Your data stays on your device, as described in the Privacy Policy."
+          },
+          {
+            "type": "heading",
+            "text": "2. Licence and restrictions"
+          },
+          {
+            "type": "paragraph",
+            "text": "Subject to these Terms and applicable law, we grant you a personal, limited, non-exclusive, non-transferable, non-sublicensable, revocable licence to use the App on Apple devices that you own or control for personal, non-commercial purposes. Your use of the App is also subject to the App Store rules and Apple’s Standard End User License Agreement."
+          },
+          {
+            "type": "paragraph",
+            "text": "You may not copy, modify, translate, reverse engineer, decompile, or attempt to extract the source code of the App; bypass, defeat, or interfere with the paywall, subscriptions, device restrictions, or security measures; resell, rent, distribute, scrape, or use the App in an unauthorised way; use the App unlawfully, infringingly, or to harm others; or interfere with the normal operation of the App or Apple Health and related systems."
+          },
+          {
+            "type": "heading",
+            "text": "3. Health data and your choices"
+          },
+          {
+            "type": "paragraph",
+            "text": "The App reads data from Apple Health only after you grant permission. You can view, change, or revoke that permission at any time in iOS Settings > Privacy & Security > Health > Modii, or in the Apple Health app. If you revoke permission, features that depend on that data will not work, but features that do not need it remain available."
+          },
+          {
+            "type": "paragraph",
+            "text": "The accuracy of health data depends on your devices, sensors, Apple Health, and data written by third parties. We cannot guarantee that data is complete, accurate, or continuously available. Make health decisions based on your own circumstances and professional medical advice; do not rely on the App alone."
+          },
+          {
+            "type": "paragraph",
+            "text": "When you manually record water, the App writes a water sample to Apple Health. This happens only when you choose to record it."
+          },
+          {
+            "type": "heading",
+            "text": "4. Modii Pro, subscriptions, and payment"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modii Pro adds features such as full history, advanced overnight vitals, and more widget and watch-face layouts; the features available at purchase are those shown on the purchase screen. Pro is available as a monthly subscription, an annual subscription, or a one-time lifetime purchase. Prices, currency, and billing periods are shown by the App Store at the time of purchase."
+          },
+          {
+            "type": "paragraph",
+            "text": "Auto-renewing subscriptions: Apple charges your Apple Account when you confirm the purchase. Your subscription renews automatically unless you turn off auto-renewal at least 24 hours before the end of the current period, and Apple may charge you within 24 hours before that period ends. You can manage or cancel subscriptions in the Subscription settings of your App Store account. After cancellation, you can use the current paid period until it ends; it will not renew."
+          },
+          {
+            "type": "paragraph",
+            "text": "The lifetime purchase is a one-time payment, does not renew, and does not expire at the end of a billing period. Its continued availability depends on the App and the App Store continuing to offer it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple processes purchases, refunds, restores, and subscription management. We do not directly collect or store your payment card details. Except as required by Apple’s rules or applicable law, payments are non-refundable. You can use “Restore Purchases” at any time to restore purchases associated with the same Apple Account."
+          },
+          {
+            "type": "paragraph",
+            "text": "We may reasonably adjust Pro features, prices, or availability by region, giving advance notice where required by law. Price changes do not apply retroactively to completed purchases; treatment of purchased entitlements is governed by Apple’s rules and applicable law."
+          },
+          {
+            "type": "heading",
+            "text": "5. Intellectual property"
+          },
+          {
+            "type": "paragraph",
+            "text": "The App’s software, interface, text, graphics, icons, Day Knot and badge artwork, code, design, and trademarks are owned by us or the relevant rights holders and are protected by intellectual property laws. These Terms grant you a licence to use the App; they do not transfer any ownership to you."
+          },
+          {
+            "type": "paragraph",
+            "text": "Data read from Apple Health belongs to you. You decide how to use any share card generated on your device. Do not share another person’s health information without their consent."
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple, Apple Health, Apple Watch, and App Store are trademarks of Apple Inc. Modii is not affiliated with, sponsored by, or endorsed by Apple."
+          },
+          {
+            "type": "heading",
+            "text": "6. Safe use and sharing"
+          },
+          {
+            "type": "paragraph",
+            "text": "Please keep your device and unlock credentials secure, and avoid exposing information through a lost device, an unlocked screen, or use by others. Sharing is always started by you. When you share to a third-party app, that app’s privacy policy and terms also apply."
+          },
+          {
+            "type": "heading",
+            "text": "7. Disclaimers and limitation of liability"
+          },
+          {
+            "type": "paragraph",
+            "text": "To the maximum extent permitted by law, the App is provided “as is” and “as available.” We make reasonable efforts to maintain the App and the accuracy of its data, but we do not guarantee that the App will be uninterrupted, error-free, or that every calculation will be completely accurate."
+          },
+          {
+            "type": "paragraph",
+            "text": "To the extent permitted by law, we are not liable for indirect, incidental, special, or consequential losses arising from your use of or inability to use the App, or for losses caused by device failure, system updates, missing or failed writes to Apple Health data, third-party services, or your failure to back up data."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nothing in this section excludes or limits liability for intentional misconduct, gross negligence, fraud, personal injury, or any liability that cannot be excluded or limited under applicable law. Mandatory consumer rights in your place of residence are not affected."
+          },
+          {
+            "type": "heading",
+            "text": "8. Changes and termination"
+          },
+          {
+            "type": "paragraph",
+            "text": "We may update, improve, suspend, or discontinue parts of the App and release new versions. Where a change materially affects your rights, we will give reasonable notice in the App. You may stop using the App and uninstall it at any time. Uninstalling deletes the app’s local data, but does not delete data in Apple Health or purchase records held by the App Store."
+          },
+          {
+            "type": "paragraph",
+            "text": "If you breach these Terms or applicable law, we may restrict or terminate your use of the App to the extent permitted by law; purchased rights are handled under Apple’s rules and applicable law."
+          },
+          {
+            "type": "heading",
+            "text": "9. Changes to these Terms and applicable law"
+          },
+          {
+            "type": "paragraph",
+            "text": "We may update these Terms from time to time. Updated Terms will be published in the App and take effect on the stated updated date; we will give reasonable notice of material changes. Continuing to use the App after an update means you accept the updated Terms."
+          },
+          {
+            "type": "paragraph",
+            "text": "These Terms do not exclude, limit, or change mandatory rights you have under the consumer protection laws of your habitual residence. If you have a dispute arising from these Terms, please contact us first through the developer contact shown on the App Store product page. If the dispute cannot be resolved through discussion, either party may seek relief from a court with jurisdiction under applicable law."
+          },
+          {
+            "type": "heading",
+            "text": "10. General"
+          },
+          {
+            "type": "paragraph",
+            "text": "These Terms, together with the Privacy Policy, form the entire agreement between you and us about the App and replace any earlier oral or written statements on the same subject. If any provision is found invalid or unenforceable, the remaining provisions remain in effect."
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple is not a party to these Terms and is not responsible for the App or its maintenance or support."
+          },
+          {
+            "type": "paragraph",
+            "text": "These Terms are provided in English, Simplified Chinese, Traditional Chinese, and Japanese. If the versions differ, the Simplified Chinese version controls, except where mandatory law requires otherwise."
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce the provisions applicable to them."
+          },
+          {
+            "type": "paragraph",
+            "text": "To contact us, please use the developer contact details shown on the App Store product page."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "updated": "Last updated: December 28, 2026",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "This Privacy Policy explains how Modii (Quiet Instrument, the “App”) handles your information. Modii is built around on-device processing: we do not require an account, the current version does not upload your health data to a Modii server, and we do not track you across apps."
+          },
+          {
+            "type": "paragraph",
+            "text": "Please read this policy before using the App; it should be read together with our Terms of Use."
+          },
+          {
+            "type": "heading",
+            "text": "1. Information we process"
+          },
+          {
+            "type": "paragraph",
+            "text": "Health data, with your permission, read from Apple Health: steps, activity and exercise minutes, water, daylight, sleep, heart rate variability (HRV), resting heart rate, respiratory rate, blood oxygen, wrist temperature, workouts, and related information. We use it on your device to calculate your recovery score, sleep summary, daily goals, Perfect Day, Day Knot, badges, trends, and snapshots for widgets and Apple Watch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Information you choose to record: water entries (written to Apple Health), daily goal preferences (steps, activity minutes, water, and daylight), and Perfect Day, Day Knot, and badge records. These are stored on your device."
+          },
+          {
+            "type": "paragraph",
+            "text": "Purchase information: Pro purchases are processed by Apple’s StoreKit. We receive only entitlement information such as whether Pro is active, the plan type, and the expiration date, to unlock features and restore purchases. We do not receive or store your full payment card details."
+          },
+          {
+            "type": "paragraph",
+            "text": "Contact information: if you contact us by email or through the App Store product page, we receive the contact details and content you provide so we can respond."
+          },
+          {
+            "type": "paragraph",
+            "text": "Diagnostic information: the current version does not integrate third-party advertising, analytics, or tracking SDKs. If Apple provides us with crash or aggregated usage reports that do not directly identify you, based on your system settings, we use them only to improve stability."
+          },
+          {
+            "type": "heading",
+            "text": "2. How we use information"
+          },
+          {
+            "type": "paragraph",
+            "text": "We use the information described above to provide and improve the App: produce health calculations and charts, show daily goals and badges, keep widgets and Apple Watch snapshots in sync on your devices, manage Pro entitlements and restore purchases, respond to support requests, and maintain security and troubleshoot problems."
+          },
+          {
+            "type": "paragraph",
+            "text": "We do not sell your personal information and do not use health data for advertising, personalised marketing, or data brokerage. The current version does not use health data to train artificial intelligence models."
+          },
+          {
+            "type": "heading",
+            "text": "3. Where information is stored and how long we keep it"
+          },
+          {
+            "type": "paragraph",
+            "text": "Health data: the original data is stored in Apple Health under your control; the App reads and processes it on your device. Water you record in the App is written to Apple Health."
+          },
+          {
+            "type": "paragraph",
+            "text": "Local app data: goals, preferences, Perfect Day, badges, Day Knot, and widget and Apple Watch snapshots are stored on your device, including in the App Group container shared with the App’s widgets and watch app. If you delete the App, local app data is normally deleted with it. Samples in Apple Health are not deleted by that action, and purchase records remain with Apple."
+          },
+          {
+            "type": "paragraph",
+            "text": "The current version does not store or sync health data or badge records on a Modii server or in iCloud; iCloud sync is not enabled. If we enable it in the future, we will update this policy before it takes effect and obtain consent where required."
+          },
+          {
+            "type": "paragraph",
+            "text": "Subscription and purchase records are stored and managed by Apple. Uninstalling the App does not automatically cancel a subscription; you need to manage it in the App Store."
+          },
+          {
+            "type": "paragraph",
+            "text": "Device backups (including iCloud or computer backups) may include health or app data and are handled by Apple or your chosen backup method under your settings."
+          },
+          {
+            "type": "heading",
+            "text": "4. Sharing and disclosure"
+          },
+          {
+            "type": "paragraph",
+            "text": "We do not sell your personal information. We do not disclose health data to third parties except in the following cases:"
+          },
+          {
+            "type": "paragraph",
+            "text": "When you choose to use the system share sheet to share a badge, sleep, or Perfect Day card, you decide who receives it. The recipient may be a third-party app, whose privacy policy applies."
+          },
+          {
+            "type": "paragraph",
+            "text": "When you use system services such as Apple Health, the App Store, StoreKit, Apple Watch connectivity, or iCloud backup (if you enable it), Apple processes the relevant data under its privacy policy."
+          },
+          {
+            "type": "paragraph",
+            "text": "When required by law or by a court or regulator, or when necessary to protect the rights, safety, and property of you, us, or others, we may disclose necessary information as permitted by law."
+          },
+          {
+            "type": "paragraph",
+            "text": "Widgets and Apple Watch read local snapshots through the App Group and system connections, not through our servers. Those snapshots do not contain your name or account identifier."
+          },
+          {
+            "type": "heading",
+            "text": "5. Your choices and rights"
+          },
+          {
+            "type": "paragraph",
+            "text": "You can manage Health access in iOS Settings and view or delete health data in Apple Health."
+          },
+          {
+            "type": "paragraph",
+            "text": "You can delete the App to remove local app data; data in Apple Health and App Store purchase records are not deleted by that action."
+          },
+          {
+            "type": "paragraph",
+            "text": "You can manage or cancel subscriptions and restore purchases in the App Store; Apple handles refunds."
+          },
+          {
+            "type": "paragraph",
+            "text": "To the extent required by law, you may contact us to request access to, correction of, or deletion of information we hold about you. The current version does not maintain accounts or server-side health databases, so we may not hold information that identifies you; we will respond within a reasonable period."
+          },
+          {
+            "type": "paragraph",
+            "text": "You may decline to grant Health access. Some features, such as recovery and sleep summaries, will not work without it; features that do not need Health access remain available."
+          },
+          {
+            "type": "heading",
+            "text": "6. Security"
+          },
+          {
+            "type": "paragraph",
+            "text": "We use reasonable technical and organisational measures to protect the App and local data. Health data is primarily protected by iOS security on your device."
+          },
+          {
+            "type": "paragraph",
+            "text": "No method is completely secure. Please use a device passcode, Face ID or Touch ID, and encrypted backups, do not share your device with others, and erase your data before selling or transferring the device."
+          },
+          {
+            "type": "paragraph",
+            "text": "Widget and Apple Watch data are shared through Apple’s local mechanisms and the App Group. Purchases are handled by Apple."
+          },
+          {
+            "type": "heading",
+            "text": "7. Children"
+          },
+          {
+            "type": "paragraph",
+            "text": "The App is not specifically designed for children. If you are below the digital age of consent in your jurisdiction, please use the App with the consent and guidance of a parent or guardian; a parent or guardian should decide on and pay for Pro purchases."
+          },
+          {
+            "type": "heading",
+            "text": "8. Changes to this policy"
+          },
+          {
+            "type": "paragraph",
+            "text": "We may update this policy to reflect changes in features, technology, or law. Updated versions will be published in the App with a new “Last updated” date; we will give reasonable notice of material changes before they take effect. If you do not agree with an update, you can stop using the App and revoke Health access in Settings."
+          },
+          {
+            "type": "heading",
+            "text": "9. Contact us"
+          },
+          {
+            "type": "paragraph",
+            "text": "If you have questions about this policy or your data, please contact us through the developer contact details shown on the App Store product page. We will respond within a reasonable period."
+          },
+          {
+            "type": "paragraph",
+            "text": "This policy is provided in English, Simplified Chinese, Traditional Chinese, and Japanese. If the versions differ, the Simplified Chinese version controls, except where mandatory law requires otherwise."
+          }
+        ]
+      }
+    },
+    "zh-hans": {
+      "terms": {
+        "title": "用户协议（服务条款）",
+        "updated": "最后更新：2026年12月28日",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "欢迎使用 Modii（Quiet Instrument）。本用户协议（亦称“服务条款”，以下简称“本协议”）是你与 Modii 开发者（以下简称“我们”）之间关于使用 Modii iPhone 应用、Apple Watch 应用、小组件及相关服务（合称“本应用”）的约定。请在使用前阅读本协议和《隐私政策》。下载、安装或继续使用本应用，即表示你同意受其约束；如不同意，请停止使用。"
+          },
+          {
+            "type": "heading",
+            "text": "一、服务说明"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modii 是一款个人健康与日常节奏工具。在你授权后，本应用会从 Apple 健康读取步数、活动、饮水、日照、睡眠、心率变异性（HRV）、静息心率、呼吸率、血氧、手腕温度等数据，并在本机计算恢复度、睡眠摘要、每日目标、Perfect Day、Day Knot、徽章与趋势。部分功能（如完整历史、高级夜间体征、更多小组件与表盘版式）属于 Modii Pro。"
+          },
+          {
+            "type": "paragraph",
+            "text": "恢复度、睡眠评分、压力负荷、夜间生命体征及任何提示均为一般健康参考，不构成医疗诊断、治疗建议或紧急医疗意见。如有健康问题，请咨询合格的医疗专业人士；如遇紧急情况，请立即联系当地急救服务。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当前版本不要求注册账号，也不提供 Modii 账号或云端同步；数据保存在你的设备上（详见《隐私政策》）。"
+          },
+          {
+            "type": "heading",
+            "text": "二、使用许可与限制"
+          },
+          {
+            "type": "paragraph",
+            "text": "在你遵守本协议和适用法律的前提下，我们授予你一项个人、有限、非独占、不可转让、不可再许可、可撤销的许可，允许你在自己拥有或控制的 Apple 设备上使用本应用，用于个人非商业目的。本应用的使用还受 App Store 规则及 Apple 标准最终用户许可协议约束。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你不得复制、修改、翻译、反向工程、反编译或尝试提取源代码；不得绕过、破解或干扰付费墙、订阅、设备限制或安全措施；不得转售、出租、分发、批量抓取本应用，或以未经授权的方式使用本应用；不得以违法、侵权或伤害他人的方式使用本应用；不得干扰本应用或 Apple 健康及相关系统的正常运行。"
+          },
+          {
+            "type": "heading",
+            "text": "三、健康数据与你的选择"
+          },
+          {
+            "type": "paragraph",
+            "text": "只有在你明确授权后，本应用才会读取 Apple 健康中的数据。你可以随时在 iOS“设置”>“隐私与安全性”>“健康”>“Modii”，或 Apple 健康 App 中查看、修改或撤销权限。撤销后，依赖这些数据的功能将不可用，但本应用仍可使用无需该权限的功能。"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康数据的准确性取决于你的设备、传感器、Apple 健康以及第三方写入的数据。我们无法保证数据完整、准确或持续可用。你应根据自身情况和专业医疗意见作出健康决定，不要仅依赖本应用。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当你手动记录饮水时，本应用会把相应的饮水样本写入 Apple 健康；该操作只在你主动点击记录时发生。"
+          },
+          {
+            "type": "heading",
+            "text": "四、Modii Pro、订阅与付款"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modii Pro 提供完整历史、高级夜间体征、更多小组件与表盘版式等增值功能；具体功能以购买时页面展示为准。Pro 可选择月订阅、年订阅或终身买断；价格、币种和周期以 App Store 购买时显示为准。"
+          },
+          {
+            "type": "paragraph",
+            "text": "自动续订订阅：确认购买时，Apple 会从你的 Apple 账户扣款；除非你在当前订阅周期结束前至少 24 小时关闭自动续订，订阅会自动续订，Apple 可能在当前周期结束前 24 小时内扣费。你可以在 App Store 的“订阅”设置中管理或取消订阅；取消后，已付费的当前周期仍可使用，到期后不再续订。"
+          },
+          {
+            "type": "paragraph",
+            "text": "终身版为一次性付费，不自动续订，解锁后不因周期结束而失效，但其持续可用时间取决于本应用和 App Store 的持续提供。"
+          },
+          {
+            "type": "paragraph",
+            "text": "购买、退款、恢复购买和订阅管理由 Apple 处理；我们不会直接收取或存储你的支付卡信息。除 Apple 规则或适用法律另有要求外，已支付的费用不予退还。你可以随时使用“恢复购买”恢复与同一 Apple 账户关联的购买。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我们保留在合理范围内调整 Pro 功能、价格或可用地区的权利；适用法律要求提前通知的，我们会提前通知。价格变化不追溯影响已完成的购买；已购买权益的处理以 Apple 规则和适用法律为准。"
+          },
+          {
+            "type": "heading",
+            "text": "五、知识产权"
+          },
+          {
+            "type": "paragraph",
+            "text": "本应用的软件、界面、文字、图形、图标、Day Knot 与徽章绘制、代码、设计及商标等，归我们或相关权利人所有，受知识产权法律保护。本协议仅授予使用许可，不向你转让任何所有权。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你从 Apple 健康读取的数据归你所有；你在本机生成的分享卡片由你选择如何使用。请勿在未经他人同意的情况下分享他人的健康信息。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple、Apple Health、Apple Watch、App Store 是 Apple Inc. 的商标；Modii 与 Apple 不存在隶属、合作或背书关系。"
+          },
+          {
+            "type": "heading",
+            "text": "六、安全使用与分享"
+          },
+          {
+            "type": "paragraph",
+            "text": "请妥善保管自己的设备及解锁凭证，避免因设备丢失、未锁屏或他人使用造成信息泄露。分享功能始终由你主动触发；分享到第三方应用时，第三方的隐私政策和使用规则同时适用。"
+          },
+          {
+            "type": "heading",
+            "text": "七、免责声明与责任限制"
+          },
+          {
+            "type": "paragraph",
+            "text": "在适用法律允许的最大范围内，本应用按“现状”和“可用”提供。我们会尽合理努力维护功能和数据准确，但不保证本应用不中断、无错误，或任何计算结果完全准确。"
+          },
+          {
+            "type": "paragraph",
+            "text": "在适用法律允许的范围内，我们不对因使用或无法使用本应用而产生的间接、附带、特殊或后果性损失负责，也不对因设备故障、系统更新、Apple 健康数据缺失或写入失败、第三方服务、你未备份数据等造成的损失负责。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本条不排除或限制我们因故意或重大过失、欺诈、人身损害或适用法律不得排除或限制的责任；你所在地的强制性消费者保护权利不受影响。"
+          },
+          {
+            "type": "heading",
+            "text": "八、服务变更与终止"
+          },
+          {
+            "type": "paragraph",
+            "text": "我们可能更新、改进、暂停或停止部分功能，或发布新版本。涉及重大权益变化时，我们会在应用内以合理方式提示。你可以随时停止使用并卸载本应用；卸载会删除本机应用数据，但不会删除 Apple 健康中的数据和 App Store 购买记录。"
+          },
+          {
+            "type": "paragraph",
+            "text": "如果你违反本协议或适用法律，我们可以在法律允许范围内限制或终止你对本应用的使用；已付费的合法权益按 Apple 规则和适用法律处理。"
+          },
+          {
+            "type": "heading",
+            "text": "九、协议更新与适用法律"
+          },
+          {
+            "type": "paragraph",
+            "text": "我们可能不时更新本协议。更新后的协议将在本应用内发布，并自标明的更新日期起生效；重大变更我们会以合理方式提示。更新后继续使用本应用，即表示接受更新后的协议。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本协议不排除、限制或改变你根据惯常居住地消费者保护法律享有的强制性权利。因本协议产生的争议，请先通过 App Store 产品页所列的开发者联系方式与我们沟通；协商不成的，任何一方可依法向有管辖权的法院寻求救济。"
+          },
+          {
+            "type": "heading",
+            "text": "十、其他"
+          },
+          {
+            "type": "paragraph",
+            "text": "本协议与《隐私政策》共同构成你与我们之间关于本应用的完整约定，取代此前关于同一主题的口头或书面说明。如果本协议任何条款被认定无效或不可执行，其余条款仍然有效。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple 不是本协议的当事方，也不负责本应用的维护或支持。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本协议以简体中文、繁體中文、英文和日文版本提供；如不同语言版本之间有不一致，以简体中文版本为准（适用法律另有强制性规定的除外）。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple 及其子公司是本协议的第三方受益人，并有权执行与其相关的条款。"
+          },
+          {
+            "type": "paragraph",
+            "text": "联系我们：请通过 App Store 产品页所列的开发者联系方式与我们联系。"
+          }
+        ]
+      },
+      "privacy": {
+        "title": "隐私政策",
+        "updated": "最后更新：2026年12月28日",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "本隐私政策说明 Modii（Quiet Instrument，以下简称“本应用”）如何处理你的信息。Modii 的核心设计是本机处理：我们不要求注册账号，当前版本不会把你的健康数据上传到 Modii 服务器，也不会跨 App 追踪你。"
+          },
+          {
+            "type": "paragraph",
+            "text": "请在使用本应用前阅读本政策；本政策应与《用户协议》一起理解。"
+          },
+          {
+            "type": "heading",
+            "text": "一、我们处理的信息"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康数据（经你授权从 Apple 健康读取）：步数、活动或锻炼时间、饮水、日照、睡眠、心率变异性（HRV）、静息心率、呼吸率、血氧、手腕温度、锻炼记录等。我们使用这些数据在本机计算恢复度、睡眠摘要、每日目标、Perfect Day、Day Knot、徽章、趋势，以及小组件和 Apple Watch 快照。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你主动记录的信息：饮水记录（会写入 Apple 健康）、每日目标偏好（步数、活动分钟、饮水、日照），以及 Perfect Day、Day Knot 与徽章记录。它们保存在本机。"
+          },
+          {
+            "type": "paragraph",
+            "text": "购买信息：Pro 购买由 Apple 的 StoreKit 处理。我们只会获得是否拥有 Pro、方案类型、到期时间等权益信息，用于解锁功能与恢复购买；我们不会获得或存储你的完整支付卡号。"
+          },
+          {
+            "type": "paragraph",
+            "text": "联系信息：如果你通过电子邮件或 App Store 产品页联系我们，我们会收到你提供的联系方式与内容，用于回复你的问题。"
+          },
+          {
+            "type": "paragraph",
+            "text": "诊断信息：当前版本不集成第三方广告、分析或追踪 SDK。如果 Apple 根据你的系统设置向我们提供不含直接身份标识的崩溃或使用汇总信息，我们仅用于改进稳定性。"
+          },
+          {
+            "type": "heading",
+            "text": "二、我们如何使用这些信息"
+          },
+          {
+            "type": "paragraph",
+            "text": "我们使用上述信息来提供和改善本应用：生成健康计算与图表、显示每日目标与徽章、在设备间同步小组件和 Apple Watch 快照、处理 Pro 权益与恢复购买、回复支持请求，以及维护安全与排查故障。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我们不会出售你的个人信息，也不会将健康数据用于广告、个性化营销或数据经纪。当前版本不使用健康数据训练人工智能模型。"
+          },
+          {
+            "type": "heading",
+            "text": "三、存储位置与保留期限"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康数据：原始数据保存在 Apple 健康，由你控制；本应用在你的设备上读取和处理这些数据。你在本应用记录的饮水会写入 Apple 健康。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本机应用数据：目标、偏好、Perfect Day、徽章、Day Knot、小组件与 Apple Watch 快照保存在本机，包括与本应用配套的小组件和手表共享的 App Group 容器。如你删除本应用，本机应用数据通常会随之删除；Apple 健康中的样本不会因此删除，购买记录仍由 Apple 保存。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当前版本不在 Modii 服务器或 iCloud 保存或同步健康数据和徽章记录；iCloud 同步功能尚未启用。如果未来启用，我们会在启用前更新本政策，并在需要时征得你的同意。"
+          },
+          {
+            "type": "paragraph",
+            "text": "订阅和购买记录由 Apple 保存和管理；卸载应用不会自动取消订阅，你需要在 App Store 中管理。"
+          },
+          {
+            "type": "paragraph",
+            "text": "设备备份（包括 iCloud 或电脑备份）可能包含健康数据或本应用数据，由 Apple 或你选择的备份方式按你的设置处理。"
+          },
+          {
+            "type": "heading",
+            "text": "四、共享与披露"
+          },
+          {
+            "type": "paragraph",
+            "text": "我们不会出售你的个人信息。除以下情况外，我们不会向第三方披露健康数据："
+          },
+          {
+            "type": "paragraph",
+            "text": "当你使用系统分享功能分享徽章、睡眠或 Perfect Day 卡片时，接收方由你选择；接收方可能是第三方应用，其隐私政策适用。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当你使用 Apple 健康、App Store、StoreKit、Apple Watch 连接、iCloud 备份（如你启用）等系统功能时，相关数据由 Apple 按其隐私政策处理。"
+          },
+          {
+            "type": "paragraph",
+            "text": "在法律要求、法院或监管机构要求，或为保护你、我们或他人的权利、安全与财产所必需时，我们可能依法披露必要信息。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本应用的小组件和 Apple Watch 通过 App Group 及系统连接读取本地快照，不经过我们的服务器；这些快照不包含你的姓名或账号标识。"
+          },
+          {
+            "type": "heading",
+            "text": "五、你的选择与权利"
+          },
+          {
+            "type": "paragraph",
+            "text": "你可以在 iOS 设置中管理 Health 访问权限，或在 Apple 健康中查看、删除健康数据。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你可以删除本应用以清除本机应用数据；Apple 健康中的数据和 App Store 购买记录不会因此删除。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你可以在 App Store 中管理或取消订阅、恢复购买；退款由 Apple 处理。"
+          },
+          {
+            "type": "paragraph",
+            "text": "在适用法律要求的范围内，你可以联系我们，要求查询、更正或删除我们持有的与你相关的信息。当前版本不维护账号或服务器端健康数据库，因此我们可能没有可识别你身份的数据；我们会在合理期限内回复。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你可以拒绝提供健康权限；拒绝后本应用的部分功能（如恢复度、睡眠摘要）不可用，但其他不依赖该权限的内容仍可使用。"
+          },
+          {
+            "type": "heading",
+            "text": "六、安全"
+          },
+          {
+            "type": "paragraph",
+            "text": "我们采用合理的技术与组织措施保护本应用和本机数据；健康数据主要在设备上由 iOS 的安全机制保护。"
+          },
+          {
+            "type": "paragraph",
+            "text": "没有任何方法能保证 100% 安全。请使用设备密码、Face ID 或 Touch ID 与加密备份，不要与他人共用设备，并在出售或转让设备前清除数据。"
+          },
+          {
+            "type": "paragraph",
+            "text": "小组件与 Apple Watch 的数据通过 Apple 提供的本地机制和 App Group 共享；购买由 Apple 处理。"
+          },
+          {
+            "type": "heading",
+            "text": "七、未成年人"
+          },
+          {
+            "type": "paragraph",
+            "text": "本应用不是专门为儿童设计的。如果你未达到所在司法辖区的数字同意年龄，请在监护人同意和指导下使用本应用；Pro 购买应由监护人决定并支付。"
+          },
+          {
+            "type": "heading",
+            "text": "八、政策更新"
+          },
+          {
+            "type": "paragraph",
+            "text": "我们可能更新本政策，以反映功能、技术或法律变化。更新后的政策会在本应用内发布，并更新“最后更新”日期；重大变化会在生效前以合理方式提示。如果你不同意更新后的政策，可以停止使用本应用，并在系统设置中撤销 Health 权限。"
+          },
+          {
+            "type": "heading",
+            "text": "九、联系我们"
+          },
+          {
+            "type": "paragraph",
+            "text": "如对本政策或你的数据有疑问，请通过 App Store 产品页所列的开发者联系方式与我们联系。我们会在合理期限内回复。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本政策以简体中文、繁體中文、英文和日文版本提供；如不同语言版本之间有不一致，以简体中文版本为准（适用法律另有强制性规定的除外）。"
+          }
+        ]
+      }
+    },
+    "zh-hant": {
+      "terms": {
+        "title": "使用條款（服務條款）",
+        "updated": "最後更新：2026年12月28日",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "歡迎使用 Modii（Quiet Instrument）。本使用條款（亦稱“服務條款”，以下簡稱“本條款”）是你與 Modii 開發者（以下簡稱“我們”）之間關於使用 Modii iPhone 應用、Apple Watch 應用、小元件及相關服務（合稱“本應用”）的約定。請在使用前閱讀本條款和《隱私政策》。下載、安裝或繼續使用本應用，即表示你同意受其約束；如不同意，請停止使用。"
+          },
+          {
+            "type": "heading",
+            "text": "一、服務說明"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modii 是一款個人健康與日常節奏工具。在你授權後，本應用會從 Apple 健康讀取步數、活動、飲水、日照、睡眠、心率變異性（HRV）、靜息心率、呼吸率、血氧、手腕溫度等資料，並在本機計算恢復度、睡眠摘要、每日目標、Perfect Day、Day Knot、徽章與趨勢。部分功能（如完整歷史、高階夜間體徵、更多小元件與錶盤版式）屬於 Modii Pro。"
+          },
+          {
+            "type": "paragraph",
+            "text": "恢復度、睡眠評分、壓力負荷、夜間生命體徵及任何提示均為一般健康參考，不構成醫療診斷、治療建議或緊急醫療意見。如有健康問題，請諮詢合格的醫療專業人士；如遇緊急情況，請立即聯絡當地急救服務。"
+          },
+          {
+            "type": "paragraph",
+            "text": "當前版本不要求註冊帳號，也不提供 Modii 帳號或雲端同步；資料儲存在你的裝置上（詳見《隱私政策》）。"
+          },
+          {
+            "type": "heading",
+            "text": "二、使用許可與限制"
+          },
+          {
+            "type": "paragraph",
+            "text": "在你遵守本條款和適用法律的前提下，我們授予你一項個人、有限、非專屬、不可轉讓、不可再許可、可撤銷的許可，允許你在自己擁有或控制的 Apple 裝置上使用本應用，用於個人非商業目的。本應用的使用還受 App Store 規則及 Apple 標準最終使用者授權合約約束。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你不得複製、修改、翻譯、反向工程、反編譯或嘗試提取原始碼；不得繞過、破解或干擾付費牆、訂閱、裝置限制或安全措施；不得轉售、出租、分發、批次抓取本應用，或以未經授權的方式使用本應用；不得以違法、侵權或傷害他人的方式使用本應用；不得干擾本應用或 Apple 健康及相關係統的正常執行。"
+          },
+          {
+            "type": "heading",
+            "text": "三、健康資料與你的選擇"
+          },
+          {
+            "type": "paragraph",
+            "text": "只有在你明確授權後，本應用才會讀取 Apple 健康中的資料。你可以隨時在 iOS“設定”>“隱私與安全性”>“健康”>“Modii”，或 Apple 健康 App 中檢視、修改或撤銷權限。撤銷後，依賴這些資料的功能將不可用，但本應用仍可使用無需該權限的功能。"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康資料的準確性取決於你的裝置、感測器、Apple 健康以及第三方寫入的資料。我們無法保證資料完整、準確或持續可用。你應根據自身情況和專業醫療意見作出健康決定，不要僅依賴本應用。"
+          },
+          {
+            "type": "paragraph",
+            "text": "當你手動記錄飲水時，本應用會把相應的飲水樣本寫入 Apple 健康；該操作只在你主動點選記錄時發生。"
+          },
+          {
+            "type": "heading",
+            "text": "四、Modii Pro、訂閱與付款"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modii Pro 提供完整歷史、高階夜間體徵、更多小元件與錶盤版式等增值功能；具體功能以購買時頁面展示為準。Pro 可選擇月訂閱、年訂閱或終身買斷；價格、幣種和週期以 App Store 購買時顯示為準。"
+          },
+          {
+            "type": "paragraph",
+            "text": "自動續訂訂閱：確認購買時，Apple 會從你的 Apple 帳戶扣款；除非你在當前訂閱週期結束前至少 24 小時關閉自動續訂，訂閱會自動續訂，Apple 可能在當前週期結束前 24 小時內扣費。你可以在 App Store 的“訂閱”設定中管理或取消訂閱；取消後，已付費的當前週期仍可使用，到期後不再續訂。"
+          },
+          {
+            "type": "paragraph",
+            "text": "終身版為一次性付費，不自動續訂，解鎖後不因週期結束而失效，但其持續可用時間取決於本應用和 App Store 的持續提供。"
+          },
+          {
+            "type": "paragraph",
+            "text": "購買、退款、恢復購買和訂閱管理由 Apple 處理；我們不會直接收取或儲存你的支付卡資訊。除 Apple 規則或適用法律另有要求外，已支付的費用不予退還。你可以隨時使用“恢復購買”恢復與同一 Apple 帳戶關聯的購買。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們保留在合理範圍內調整 Pro 功能、價格或可用地區的權利；適用法律要求提前通知的，我們會提前通知。價格變化不追溯影響已完成的購買；已購買權益的處理以 Apple 規則和適用法律為準。"
+          },
+          {
+            "type": "heading",
+            "text": "五、智慧財產權"
+          },
+          {
+            "type": "paragraph",
+            "text": "本應用的軟體、介面、文字、圖形、圖示、Day Knot 與徽章繪製、程式碼、設計及商標等，歸我們或相關權利人所有，受智慧財產權法律保護。本條款僅授予使用許可，不向你轉讓任何所有權。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你從 Apple 健康讀取的資料歸你所有；你在本機生成的分享卡片由你選擇如何使用。請勿在未經他人同意的情況下分享他人的健康資訊。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple、Apple Health、Apple Watch、App Store 是 Apple Inc. 的商標；Modii 與 Apple 不存在隸屬、合作或背書關係。"
+          },
+          {
+            "type": "heading",
+            "text": "六、安全使用與分享"
+          },
+          {
+            "type": "paragraph",
+            "text": "請妥善保管自己的裝置及解鎖憑證，避免因裝置丟失、未鎖屏或他人使用造成資訊洩露。分享功能始終由你主動觸發；分享到第三方應用時，第三方的隱私政策和使用規則同時適用。"
+          },
+          {
+            "type": "heading",
+            "text": "七、免責宣告與責任限制"
+          },
+          {
+            "type": "paragraph",
+            "text": "在適用法律允許的最大範圍內，本應用按“現狀”和“可用”提供。我們會盡合理努力維護功能和資料準確，但不保證本應用不中斷、無錯誤，或任何計算結果完全準確。"
+          },
+          {
+            "type": "paragraph",
+            "text": "在適用法律允許的範圍內，我們不對因使用或無法使用本應用而產生的間接、附帶、特殊或後果性損失負責，也不對因裝置故障、系統更新、Apple 健康資料缺失或寫入失敗、第三方服務、你未備份資料等造成的損失負責。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本條不排除或限制我們因故意或重大過失、欺詐、人身損害或適用法律不得排除或限制的責任；你所在地的強制性消費者保護權利不受影響。"
+          },
+          {
+            "type": "heading",
+            "text": "八、服務變更與終止"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們可能更新、改進、暫停或停止部分功能，或發布新版本。涉及重大權益變化時，我們會在應用內以合理方式提示。你可以隨時停止使用並解除安裝本應用；解除安裝會刪除本機應用資料，但不會刪除 Apple 健康中的資料和 App Store 購買記錄。"
+          },
+          {
+            "type": "paragraph",
+            "text": "如果你違反本條款或適用法律，我們可以在法律允許範圍內限制或終止你對本應用的使用；已付費的合法權益按 Apple 規則和適用法律處理。"
+          },
+          {
+            "type": "heading",
+            "text": "九、條款更新與適用法律"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們可能不時更新本條款。更新後的條款將在本應用內發布，並自標明的更新日期起生效；重大變更我們會以合理方式提示。更新後繼續使用本應用，即表示接受更新後的條款。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本條款不排除、限制或改變你根據慣常居住地消費者保護法律享有的強制性權利。因本條款產生的爭議，請先透過 App Store 產品頁所列的開發者聯絡方式與我們溝通；協商不成的，任何一方可依法向有管轄權的法院尋求救濟。"
+          },
+          {
+            "type": "heading",
+            "text": "十、其他"
+          },
+          {
+            "type": "paragraph",
+            "text": "本條款與《隱私政策》共同構成你與我們之間關於本應用的完整約定，取代此前關於同一主題的口頭或書面說明。如果本條款任何條款被認定無效或不可執行，其餘條款仍然有效。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple 並非本條款之當事人，亦不負責本應用程式之維護或支援。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本條款以英文、簡體中文、繁體中文及日文版本提供；如各語言版本之間有所不一致，以簡體中文版本為準（強行法規另有規定者除外）。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple 及其子公司為本條款之第三方受益人，並有權執行與其相關之條款。"
+          },
+          {
+            "type": "paragraph",
+            "text": "聯絡我們：請透過 App Store 產品頁所列的開發者聯絡方式與我們聯絡。"
+          }
+        ]
+      },
+      "privacy": {
+        "title": "隱私政策",
+        "updated": "最後更新：2026年12月28日",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "本隱私政策說明 Modii（Quiet Instrument，以下簡稱“本應用”）如何處理你的資訊。Modii 的核心設計是本機處理：我們不要求註冊帳號，當前版本不會把你的健康資料上傳到 Modii 伺服器，也不會跨 App 追蹤你。"
+          },
+          {
+            "type": "paragraph",
+            "text": "請在使用本應用前閱讀本政策；本政策應與《使用條款》一起理解。"
+          },
+          {
+            "type": "heading",
+            "text": "一、我們處理的資訊"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康資料（經你授權從 Apple 健康讀取）：步數、活動或鍛鍊時間、飲水、日照、睡眠、心率變異性（HRV）、靜息心率、呼吸率、血氧、手腕溫度、鍛鍊記錄等。我們使用這些資料在本機計算恢復度、睡眠摘要、每日目標、Perfect Day、Day Knot、徽章、趨勢，以及小元件和 Apple Watch 快照。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你主動記錄的資訊：飲水記錄（會寫入 Apple 健康）、每日目標偏好（步數、活動分鐘、飲水、日照），以及 Perfect Day、Day Knot 與徽章記錄。它們儲存在本機。"
+          },
+          {
+            "type": "paragraph",
+            "text": "購買資訊：Pro 購買由 Apple 的 StoreKit 處理。我們只會獲得是否擁有 Pro、方案型別、到期時間等權益資訊，用於解鎖功能與恢復購買；我們不會獲得或儲存你的完整支付卡號。"
+          },
+          {
+            "type": "paragraph",
+            "text": "聯絡資訊：如果你透過電子郵件或 App Store 產品頁聯絡我們，我們會收到你提供的聯絡方式與內容，用於回覆你的問題。"
+          },
+          {
+            "type": "paragraph",
+            "text": "診斷資訊：當前版本不整合第三方廣告、分析或追蹤 SDK。如果 Apple 根據你的系統設定向我們提供不含直接身份標識的崩潰或使用匯總資訊，我們僅用於改進穩定性。"
+          },
+          {
+            "type": "heading",
+            "text": "二、我們如何使用這些資訊"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們使用上述資訊來提供和改善本應用：生成健康計算與圖表、顯示每日目標與徽章、在裝置間同步小元件和 Apple Watch 快照、處理 Pro 權益與恢復購買、回覆支援請求，以及維護安全與排查故障。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們不會出售你的個人資訊，也不會將健康資料用於廣告、個性化營銷或資料經紀。當前版本不使用健康資料訓練人工智慧模型。"
+          },
+          {
+            "type": "heading",
+            "text": "三、儲存位置與保留期限"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康資料：原始資料儲存在 Apple 健康，由你控制；本應用在你的裝置上讀取和處理這些資料。你在本應用記錄的飲水會寫入 Apple 健康。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本機應用資料：目標、偏好、Perfect Day、徽章、Day Knot、小元件與 Apple Watch 快照儲存在本機，包括與本應用配套的小元件和手錶共享的 App Group 容器。如你刪除本應用，本機應用資料通常會隨之刪除；Apple 健康中的樣本不會因此刪除，購買記錄仍由 Apple 儲存。"
+          },
+          {
+            "type": "paragraph",
+            "text": "當前版本不在 Modii 伺服器或 iCloud 儲存或同步健康資料和徽章記錄；iCloud 同步功能尚未啟用。如果未來啟用，我們會在啟用前更新本政策，並在需要時徵得你的同意。"
+          },
+          {
+            "type": "paragraph",
+            "text": "訂閱和購買記錄由 Apple 儲存和管理；解除安裝應用不會自動取消訂閱，你需要在 App Store 中管理。"
+          },
+          {
+            "type": "paragraph",
+            "text": "裝置備份（包括 iCloud 或電腦備份）可能包含健康資料或本應用資料，由 Apple 或你選擇的備份方式按你的設定處理。"
+          },
+          {
+            "type": "heading",
+            "text": "四、共享與披露"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們不會出售你的個人資訊。除以下情況外，我們不會向第三方披露健康資料："
+          },
+          {
+            "type": "paragraph",
+            "text": "當你使用系統分享功能分享徽章、睡眠或 Perfect Day 卡片時，接收方由你選擇；接收方可能是第三方應用，其隱私政策適用。"
+          },
+          {
+            "type": "paragraph",
+            "text": "當你使用 Apple 健康、App Store、StoreKit、Apple Watch 連線、iCloud 備份（如你啟用）等系統功能時，相關資料由 Apple 按其隱私政策處理。"
+          },
+          {
+            "type": "paragraph",
+            "text": "在法律要求、法院或監管機構要求，或為保護你、我們或他人的權利、安全與財產所必需時，我們可能依法披露必要資訊。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本應用的小元件和 Apple Watch 透過 App Group 及系統連線讀取本地快照，不經過我們的伺服器；這些快照不包含你的姓名或帳號標識。"
+          },
+          {
+            "type": "heading",
+            "text": "五、你的選擇與權利"
+          },
+          {
+            "type": "paragraph",
+            "text": "你可以在 iOS 設定中管理 Health 訪問權限，或在 Apple 健康中檢視、刪除健康資料。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你可以刪除本應用以清除本機應用資料；Apple 健康中的資料和 App Store 購買記錄不會因此刪除。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你可以在 App Store 中管理或取消訂閱、恢復購買；退款由 Apple 處理。"
+          },
+          {
+            "type": "paragraph",
+            "text": "在適用法律要求的範圍內，你可以聯絡我們，要求查詢、更正或刪除我們持有的與你相關的資訊。當前版本不維護帳號或伺服器端健康資料庫，因此我們可能沒有可識別你身份的資料；我們會在合理期限內回覆。"
+          },
+          {
+            "type": "paragraph",
+            "text": "你可以拒絕提供健康權限；拒絕後本應用的部分功能（如恢復度、睡眠摘要）不可用，但其他不依賴該權限的內容仍可使用。"
+          },
+          {
+            "type": "heading",
+            "text": "六、安全"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們採用合理的技術與組織措施保護本應用和本機資料；健康資料主要在裝置上由 iOS 的安全機制保護。"
+          },
+          {
+            "type": "paragraph",
+            "text": "沒有任何方法能保證 100% 安全。請使用裝置密碼、Face ID 或 Touch ID 與加密備份，不要與他人共用裝置，並在出售或轉讓裝置前清除資料。"
+          },
+          {
+            "type": "paragraph",
+            "text": "小元件與 Apple Watch 的資料透過 Apple 提供的本地機制和 App Group 共享；購買由 Apple 處理。"
+          },
+          {
+            "type": "heading",
+            "text": "七、未成年人"
+          },
+          {
+            "type": "paragraph",
+            "text": "本應用不是專門為兒童設計的。如果你未達到所在司法轄區的數位同意年齡，請在監護人同意和指導下使用本應用；Pro 購買應由監護人決定並支付。"
+          },
+          {
+            "type": "heading",
+            "text": "八、政策更新"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們可能更新本政策，以反映功能、技術或法律變化。更新後的政策會在本應用內發布，並更新“最後更新”日期；重大變化會在生效前以合理方式提示。如果你不同意更新後的政策，可以停止使用本應用，並在系統設定中撤銷 Health 權限。"
+          },
+          {
+            "type": "heading",
+            "text": "九、聯絡我們"
+          },
+          {
+            "type": "paragraph",
+            "text": "如對本政策或你的資料有疑問，請透過 App Store 產品頁所列的開發者聯絡方式與我們聯絡。我們會在合理期限內回覆。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本政策以英文、簡體中文、繁體中文及日文版本提供；如各語言版本之間有所不一致，以簡體中文版本為準（強行法規另有規定者除外）。"
+          }
+        ]
+      }
+    },
+    "ja": {
+      "terms": {
+        "title": "利用規約（サービス規約）",
+        "updated": "最終更新日：2026年12月28日",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Modii（Quiet Instrument）へようこそ。本利用規約（「サービス規約」ともいい、以下「本規約」といいます）は、あなたと Modii の開発者（以下「当方」といいます）との間で、Modii の iPhone アプリ、Apple Watch アプリ、ウィジェットおよび関連サービス（以下「本アプリ」といいます）の利用条件を定めるものです。本アプリを使用する前に、本規約とプライバシーポリシーをよくお読みください。本アプリをダウンロード、インストール、または引き続き利用することにより、あなたは本規約に同意したものとみなされます。同意いただけない場合は、本アプリの利用を中止してください。"
+          },
+          {
+            "type": "heading",
+            "text": "1. サービスの内容"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modii は、個人の健康と毎日のリズムを支えるツールです。あなたの許可を得た場合に限り、本アプリは Apple ヘルスケアから歩数、活動、水分、日照、睡眠、心拍変動（HRV）、安静時心拍数、呼吸数、血中酸素、手首の温度などの情報を読み取り、端末内で回復度、睡眠サマリー、毎日の目標、Perfect Day、Day Knot、バッジ、傾向を計算します。すべての履歴、高度な夜間バイタル、追加のウィジェットや文字盤レイアウトなどの一部機能は Modii Pro に含まれます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "回復度、睡眠スコア、ストレス負荷、夜間バイタル、その他の案内は一般的な健康情報であり、医療上の診断、治療、緊急時の助言ではありません。健康上の不安がある場合は、医療従事者にご相談ください。緊急時は、ただちに地域の救急サービスに連絡してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "現在のバージョンではアカウント登録は不要で、Modii アカウントやクラウド同期も提供していません。データは、プライバシーポリシーに記載のとおり、お使いの端末内に保存されます。"
+          },
+          {
+            "type": "heading",
+            "text": "2. 使用許諾と制限"
+          },
+          {
+            "type": "paragraph",
+            "text": "本規約および適用法に従うことを条件に、当方はあなたに対し、個人的かつ非商業的な目的で、あなたが所有または管理する Apple デバイス上で本アプリを使用するための、個人的、限定的、非独占的、譲渡不可、再許諾不可、取消可能な使用許諾を付与します。本アプリの利用には、App Store のルールおよび Apple の標準使用許諾契約（EULA）も適用されます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "あなたは、本アプリのコピー、改変、翻訳、リバースエンジニアリング、逆コンパイル、ソースコードの抽出を試みる行為をしてはなりません。ペイウォール、サブスクリプション、デバイス制限、セキュリティ対策を回避、解除、妨害してはなりません。本アプリを再販、賃貸、配布、スクレイピングし、または許可なく利用してはなりません。違法、権利侵害、他者への危害を目的として本アプリを利用してはなりません。本アプリ、Apple ヘルスケア、その他関連システムの正常な動作を妨害してはなりません。"
+          },
+          {
+            "type": "heading",
+            "text": "3. 健康データとあなたの選択"
+          },
+          {
+            "type": "paragraph",
+            "text": "本アプリは、あなたが明示的に許可した場合に限り、Apple ヘルスケアのデータを読み取ります。許可は、iOS の「設定」>「プライバシーとセキュリティ」>「ヘルスケア」>「Modii」、または Apple ヘルスケア App でいつでも確認、変更、取り消すことができます。許可を取り消すと、そのデータに依存する機能は利用できなくなりますが、許可を必要としない機能は引き続き利用できます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康データの正確性は、お使いのデバイス、センサー、Apple ヘルスケア、第三者が書き込んだデータなどに依存します。当方は、データが完全、正確、または継続的に利用可能であることを保証しません。健康に関する判断は、ご自身の状況と医療従事者の助言に基づいて行い、本アプリだけに依存しないでください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "水分を手動で記録すると、本アプリは Apple ヘルスケアに水分のサンプルを書き込みます。この書き込みは、あなたが記録を選んだ場合にのみ行われます。"
+          },
+          {
+            "type": "heading",
+            "text": "4. Modii Pro、サブスクリプション、お支払い"
+          },
+          {
+            "type": "paragraph",
+            "text": "Modii Pro では、すべての履歴、高度な夜間バイタル、より多くのウィジェットや文字盤レイアウトなどの機能が利用できます。購入時に利用できる機能は、購入画面に表示される内容に従います。Pro は月払い、年払い、または買い切りのいずれかで購入できます。価格、通貨、請求期間は、購入時に App Store に表示される内容に従います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "自動更新サブスクリプション：購入を確定すると、Apple があなたの Apple アカウントに請求します。現在の期間が終了する少なくとも 24 時間前までに自動更新をオフにしない限り、サブスクリプションは自動的に更新され、Apple は現在の期間が終了する前の 24 時間以内に請求することがあります。サブスクリプションは、App Store アカウントの「サブスクリプション」設定で管理または解約できます。解約後も、支払済みの現在の期間が終了するまでは利用でき、その後は更新されません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "買い切り版は一回払いで、自動更新はなく、請求期間の終了によって失効することはありません。ただし、継続して利用できるかどうかは、本アプリおよび App Store が引き続き提供していることに依存します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "購入、返金、購入の復元、サブスクリプションの管理は Apple が行います。当方がお客様の支払いカード情報を直接収集または保存することはありません。Apple のルールまたは適用法で別段の定めがある場合を除き、支払済みの料金は返金されません。「購入を復元」を使うと、同じ Apple アカウントに紐づく購入をいつでも復元できます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方は、合理的な範囲で Pro の機能、価格、地域ごとの提供内容を変更できるものとします。法令により事前通知が必要な場合は、事前に通知します。価格の変更は、完了済みの購入に遡って適用されません。購入済みの権利の取扱いは、Apple のルールおよび適用法に従います。"
+          },
+          {
+            "type": "heading",
+            "text": "5. 知的財産権"
+          },
+          {
+            "type": "paragraph",
+            "text": "本アプリのソフトウェア、インターフェース、文章、グラフィック、アイコン、Day Knot やバッジの図柄、コード、デザイン、商標などは、当方または正当な権利者に帰属し、知的財産法により保護されています。本規約は本アプリの使用を許諾するものであり、所有権をあなたに移転するものではありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple ヘルスケアから読み取ったデータはあなたのものです。端末内で生成された共有カードの使い方は、あなたが決められます。他者の同意なく、その人の健康情報を共有しないでください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple、Apple ヘルスケア、Apple Watch、App Store は Apple Inc. の商標です。Modii は Apple と提携、後援、承認の関係にはありません。"
+          },
+          {
+            "type": "heading",
+            "text": "6. 安全な利用と共有"
+          },
+          {
+            "type": "paragraph",
+            "text": "デバイスとロック解除の認証情報は安全に管理し、紛失、ロック解除された画面、他人による利用を通じて情報が漏えいしないようにしてください。共有は、必ずあなたが操作した場合にのみ行われます。第三者のアプリへ共有する場合、そのアプリのプライバシーポリシーと利用規約も適用されます。"
+          },
+          {
+            "type": "heading",
+            "text": "7. 免責事項および責任の制限"
+          },
+          {
+            "type": "paragraph",
+            "text": "適用法で認められる最大限の範囲において、本アプリは「現状有姿」かつ「提供可能な範囲」で提供されます。当方は、本アプリの機能とデータの正確性を維持するために合理的な努力を行いますが、本アプリが中断されないこと、エラーがないこと、すべての計算結果が完全に正確であることを保証しません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "適用法で認められる範囲において、当方は、本アプリの利用または利用不能から生じる間接的、付随的、特別、または結果的な損害について責任を負いません。また、デバイスの故障、システムの更新、Apple ヘルスケアのデータの欠落や書き込みの失敗、第三者のサービス、データのバックアップを行わなかったことなどによる損害についても責任を負いません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本条は、当方の故意または重大な過失、詐欺、人身傷害、または適用法上除外・制限できない責任を排除または制限するものではありません。あなたの居住地における強行的な消費者保護の権利は影響を受けません。"
+          },
+          {
+            "type": "heading",
+            "text": "8. サービスの変更・終了"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方は、本アプリの一部の機能を更新、改善、一時停止、終了し、または新しいバージョンをリリースすることがあります。あなたの権利に重大な影響を与える変更については、本アプリ内で合理的な方法により通知します。あなたはいつでも本アプリの利用を中止し、アンインストールできます。アンインストールすると本アプリの端末内データは削除されますが、Apple ヘルスケアのデータや App Store の購入記録は削除されません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "あなたが本規約または適用法に違反した場合、当方は、適用法で認められる範囲で本アプリの利用を制限または終了することがあります。購入済みの権利は、Apple のルールおよび適用法に従って扱われます。"
+          },
+          {
+            "type": "heading",
+            "text": "9. 本規約の変更と準拠法"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方は、本規約を随時変更することがあります。変更後の規約は本アプリ内に掲載し、記載された更新日から効力を生じます。重大な変更については、合理的な方法で通知します。変更後も本アプリを引き続き利用する場合、あなたは変更後の規約に同意したものとみなされます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本規約は、あなたの常居所地の消費者保護法に基づく強行的な権利を排除、制限、変更するものではありません。本規約から生じる紛争については、まず App Store の製品ページに記載された開発者の連絡先を通じて当方にご連絡ください。話し合いで解決できない場合、いずれの当事者も、適用法に基づき管轄を有する裁判所に救済を求めることができます。"
+          },
+          {
+            "type": "heading",
+            "text": "10. その他"
+          },
+          {
+            "type": "paragraph",
+            "text": "本規約とプライバシーポリシーは、本アプリに関するあなたと当方との間の完全な合意を構成し、同一の事項に関する以前の口頭または書面による説明に代わるものです。本規約のいずれかの条項が無効または執行不能と判断された場合でも、その他の条項は引き続き有効です。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple は本規約の当事者ではなく、本アプリの保守またはサポートを提供する責任を負いません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本規約は英語、簡体字中国語、繁体字中国語、日本語で提供されます。各言語版の内容が異なる場合は、強行法規に別段の定めがある場合を除き、簡体字中国語版を優先するものとします。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple およびその子会社は、本規約の第三者受益者であり、自らに関連する条項を執行することができます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方へのお問い合わせは、App Store の製品ページに記載された開発者の連絡先までお願いします。"
+          }
+        ]
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "updated": "最終更新日：2026年12月28日",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "本プライバシーポリシーは、Modii（Quiet Instrument、以下「本アプリ」）があなたの情報をどのように取り扱うかを説明するものです。Modii は端末内での処理を中心に設計されています。当方はアカウント登録を必要とせず、現在のバージョンでは、あなたの健康データを Modii のサーバーにアップロードせず、アプリをまたいだ追跡も行いません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本アプリを使用する前に本ポリシーをお読みください。本ポリシーは利用規約とあわせてご理解ください。"
+          },
+          {
+            "type": "heading",
+            "text": "1. 当方が取り扱う情報"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康データ（あなたの許可を得て Apple ヘルスケアから読み取るもの）：歩数、活動・運動時間、水分、日照、睡眠、心拍変動（HRV）、安静時心拍数、呼吸数、血中酸素、手首の温度、ワークアウトなどの情報。当方はこれらのデータを端末内で使用し、回復度、睡眠サマリー、毎日の目標、Perfect Day、Day Knot、バッジ、傾向、ウィジェットおよび Apple Watch 用のスナップショットを計算します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "あなたが記録を選んだ情報：水分の記録（Apple ヘルスケアに書き込まれます）、毎日の目標の設定（歩数、活動時間、水分、日照）、Perfect Day、Day Knot、バッジの記録。これらは端末内に保存されます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "購入情報：Pro の購入は Apple の StoreKit で処理されます。当方が受け取るのは、Pro が有効かどうか、プランの種類、有効期限などの権利情報のみで、機能の解放と購入の復元に使用します。支払いカードの完全な情報を受け取ったり保存したりすることはありません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "連絡先情報：メールまたは App Store の製品ページからご連絡いただいた場合、当方は、お問い合わせへの回答のために、提供された連絡先と内容を受け取ります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "診断情報：現在のバージョンには、第三者の広告、分析、追跡 SDK を組み込んでいません。Apple が、あなたのシステム設定に基づいて、直接個人を特定しないクラッシュレポートや集計された利用情報を当方に提供する場合、当方はそれを安定性の向上のみに使用します。"
+          },
+          {
+            "type": "heading",
+            "text": "2. 情報の利用目的"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方は、上記の情報を本アプリの提供と改善のために使用します。具体的には、健康に関する計算とグラフの生成、毎日の目標とバッジの表示、端末間でのウィジェットと Apple Watch のスナップショットの同期、Pro の権利管理と購入の復元、サポートへの回答、セキュリティの維持、問題の調査を行います。"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方は、あなたの個人情報を販売せず、健康データを広告、パーソナライズされたマーケティング、データブローカーに利用しません。現在のバージョンでは、健康データを人工知能モデルの学習に使用しません。"
+          },
+          {
+            "type": "heading",
+            "text": "3. 保存場所と保存期間"
+          },
+          {
+            "type": "paragraph",
+            "text": "健康データ：元のデータはあなたの管理下にある Apple ヘルスケアに保存され、本アプリは端末内で読み取りと処理を行います。本アプリで記録した水分は Apple ヘルスケアに書き込まれます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "端末内のアプリデータ：目標、設定、Perfect Day、バッジ、Day Knot、ウィジェットと Apple Watch のスナップショットは、本アプリのウィジェットや Watch App と共有する App Group コンテナを含め、端末内に保存されます。本アプリを削除すると、端末内のアプリデータは通常、一緒に削除されます。Apple ヘルスケアのサンプルは削除されず、購入記録は Apple に残ります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "現在のバージョンでは、健康データやバッジの記録を Modii のサーバーや iCloud に保存・同期しません。iCloud 同期は有効になっていません。将来これを有効にする場合は、有効化前に本ポリシーを更新し、必要な場合には同意を得ます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "サブスクリプションと購入の記録は Apple が保存・管理します。アプリをアンインストールしてもサブスクリプションは自動解約されないため、App Store で管理する必要があります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "デバイスのバックアップ（iCloud またはコンピュータのバックアップを含む）には、健康データやアプリのデータが含まれる場合があり、Apple またはお選びのバックアップ方法により、あなたの設定に従って処理されます。"
+          },
+          {
+            "type": "heading",
+            "text": "4. 共有と開示"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方は、あなたの個人情報を販売しません。次の場合を除き、健康データを第三者に開示しません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "バッジ、睡眠、Perfect Day のカードを共有するためにシステムの共有機能を使用する場合、宛先はあなたが選びます。宛先が第三者のアプリである場合、そのアプリのプライバシーポリシーが適用されます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "Apple ヘルスケア、App Store、StoreKit、Apple Watch の接続、iCloud バックアップ（有効にした場合）などのシステムサービスを使用する場合、関連するデータは Apple のプライバシーポリシーに従って処理されます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "法令、裁判所、規制機関の求めがある場合、またはあなた、当方、その他の人の権利、安全、財産を保護するために必要な場合、当方は、適用法で認められる範囲で必要な情報を開示することがあります。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本アプリのウィジェットと Apple Watch は、App Group とシステムの接続を通じて端末内のスナップショットを読み取り、当方のサーバーは経由しません。これらのスナップショットには、あなたの氏名やアカウント識別子は含まれません。"
+          },
+          {
+            "type": "heading",
+            "text": "5. あなたの選択と権利"
+          },
+          {
+            "type": "paragraph",
+            "text": "iOS の設定でヘルスケアへのアクセスを管理し、Apple ヘルスケアで健康データを確認・削除できます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本アプリを削除して端末内のアプリデータを消去できます。Apple ヘルスケアのデータと App Store の購入記録は削除されません。"
+          },
+          {
+            "type": "paragraph",
+            "text": "App Store でサブスクリプションの管理・解約・購入の復元ができます。返金は Apple が処理します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "適用法で認められる範囲において、当方が保有するあなたに関する情報の開示、訂正、削除を求めることができます。現在のバージョンにはアカウントやサーバー上の健康データベースがないため、当方があなたを識別できる情報を持っていない場合があります。ご請求には合理的な期間内に回答します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ヘルスケアへのアクセスの許可を拒否できます。拒否した場合、回復度や睡眠サマリーなどの一部の機能は利用できませんが、許可を必要としない機能は利用できます。"
+          },
+          {
+            "type": "heading",
+            "text": "6. セキュリティ"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方は、本アプリと端末内データを保護するために、合理的な技術的・組織的措置を講じます。健康データは主に、お使いの端末上の iOS のセキュリティ機能によって保護されます。"
+          },
+          {
+            "type": "paragraph",
+            "text": "完全に安全な方法はありません。デバイスのパスコード、Face ID または Touch ID、暗号化されたバックアップを使用し、デバイスを他人と共有せず、譲渡・売却の前にデータを消去してください。"
+          },
+          {
+            "type": "paragraph",
+            "text": "ウィジェットと Apple Watch のデータは、Apple が提供するローカルな仕組みと App Group を通じて共有されます。購入は Apple が処理します。"
+          },
+          {
+            "type": "heading",
+            "text": "7. 未成年者"
+          },
+          {
+            "type": "paragraph",
+            "text": "本アプリは、子どもを対象として特別に設計されたものではありません。お住まいの法域でデジタル同意年齢に達していない場合は、保護者の同意と指導の下で本アプリを使用してください。Pro の購入は保護者が判断し、支払うものとします。"
+          },
+          {
+            "type": "heading",
+            "text": "8. 本ポリシーの変更"
+          },
+          {
+            "type": "paragraph",
+            "text": "当方は、機能、技術、法令の変化に応じて本ポリシーを変更することがあります。変更後のポリシーは本アプリ内に掲載し、「最終更新日」を更新します。重大な変更は、効力を生じる前に合理的な方法で通知します。変更に同意できない場合は、本アプリの利用を中止し、設定でヘルスケアへのアクセスを取り消すことができます。"
+          },
+          {
+            "type": "heading",
+            "text": "9. お問い合わせ"
+          },
+          {
+            "type": "paragraph",
+            "text": "本ポリシーまたはあなたのデータについてご質問がある場合は、App Store の製品ページに記載された開発者の連絡先までお問い合わせください。合理的な期間内に回答します。"
+          },
+          {
+            "type": "paragraph",
+            "text": "本ポリシーは英語、簡体字中国語、繁体字中国語、日本語で提供されます。各言語版の内容が異なる場合は、強行法規に別段の定めがある場合を除き、簡体字中国語版を優先するものとします。"
+          }
+        ]
+      }
+    }
+  }
+}

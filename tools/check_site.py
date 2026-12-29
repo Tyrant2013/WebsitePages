@@ -1,0 +1,402 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Check the built site: markup, internal links, images, SEO metadata and sitemap."""
+from __future__ import annotations
+
+import json
+import re
+from collections import defaultdict
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+from lxml import etree, html
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = json.loads((ROOT / "tools" / "config.json").read_text(encoding="utf-8"))
+LEGAL = json.loads((ROOT / "tools" / "legal" / "legal.json").read_text(encoding="utf-8"))
+ORIGIN = CONFIG["origin"].rstrip("/")
+BASE_PATH = CONFIG["base_path"]
+if not BASE_PATH.startswith("/"):
+    BASE_PATH = "/" + BASE_PATH
+if not BASE_PATH.endswith("/"):
+    BASE_PATH += "/"
+
+errors: list[str] = []
+warnings: list[str] = []
+
+
+def err(message: str) -> None:
+    errors.append(message)
+
+
+def warn(message: str) -> None:
+    warnings.append(message)
+
+
+def local_target(current: Path, url: str) -> tuple[Path | None, str, bool]:
+    """Return (local file, fragment, should check)."""
+    if not url or url.startswith(("mailto:", "tel:", "data:", "javascript:")):
+        return None, "", False
+    parts = urlsplit(url)
+    if parts.scheme or parts.netloc:
+        return None, "", False
+    path = unquote(parts.path)
+    if not path:
+        target = current
+    elif path.startswith("/"):
+        target = ROOT / path.lstrip("/")
+    else:
+        target = current.parent / path
+    try:
+        target = target.resolve()
+        target.relative_to(ROOT.resolve())
+    except Exception:
+        return None, "", False
+    if path.endswith("/") or target.is_dir():
+        target = target / "index.html"
+    elif not target.suffix:
+        target = target / "index.html"
+    return target, parts.fragment, True
+
+
+def page_url(current: Path) -> str:
+    rel = current.resolve().relative_to(ROOT.resolve()).as_posix()
+    if rel == "index.html":
+        return "/"
+    if rel.endswith("/index.html"):
+        return "/" + rel[: -len("index.html")]
+    return "/" + rel
+
+
+def locale_and_slug(rel: str) -> tuple[str, str] | None:
+    parts = rel.split("/")
+    if not parts or parts[0] != "modii":
+        return None
+    parts = parts[1:]
+    locale = "en"
+    if parts and parts[0] in ("zh-hans", "zh-hant", "ja"):
+        locale = parts[0]
+        parts = parts[1:]
+    if not parts or parts[-1] != "index.html":
+        return None
+    return locale, "/".join(parts[:-1])
+
+
+def expected_url(locale: str, slug: str) -> str:
+    prefix = {"en": "", "zh-hans": "zh-hans/", "zh-hant": "zh-hant/", "ja": "ja/"}[locale]
+    tail = f"{slug}/" if slug else ""
+    return f"{ORIGIN}{BASE_PATH}{prefix}{tail}"
+
+
+html_files = sorted((ROOT / "modii").rglob("index.html")) + [ROOT / "index.html", ROOT / "404.html"]
+if len(html_files) != 58:
+    err(f"expected 58 HTML files (56 localized pages + root index + 404), found {len(html_files)}")
+
+parsed: dict[Path, html.HtmlElement] = {}
+ids: dict[Path, set[str]] = {}
+# Collect all ids first: pages link to anchors on pages that may be parsed later.
+for path in html_files:
+    try:
+        ids[path] = set(html.fromstring(path.read_text(encoding="utf-8")).xpath("//*[@id]/@id"))
+    except Exception:
+        ids[path] = set()
+titles_by_lang: dict[str, dict[str, str]] = defaultdict(dict)
+descriptions_by_lang: dict[str, dict[str, str]] = defaultdict(dict)
+checked_links = 0
+checked_images = 0
+jsonld_count = 0
+
+for path in html_files:
+    try:
+        raw = path.read_text(encoding="utf-8")
+        doc = html.fromstring(raw)
+    except Exception as exc:
+        err(f"{path.relative_to(ROOT)}: cannot parse HTML: {exc}")
+        continue
+    parsed[path] = doc
+    rel = path.relative_to(ROOT).as_posix()
+    all_ids = doc.xpath("//*[@id]/@id")
+    if len(all_ids) != len(set(all_ids)):
+        duplicates = sorted({item for item in all_ids if all_ids.count(item) > 1})
+        err(f"{rel}: duplicate element IDs: {duplicates}")
+    for ref in doc.xpath("//*[@aria-labelledby]/@aria-labelledby | //*[@aria-describedby]/@aria-describedby"):
+        for token in ref.split():
+            if token not in ids[path]:
+                err(f"{rel}: missing ARIA reference target {token!r}")
+    lang = doc.get("lang") or ""
+    body_class = " ".join(doc.xpath("//body/@class"))
+    kind_match = re.search(r"page--([a-z_]+)", body_class)
+    kind = kind_match.group(1) if kind_match else "root"
+    if path.parent == ROOT:
+        kind = "root"
+
+    # Required metadata.
+    title_nodes = doc.xpath("//title/text()")
+    if len(title_nodes) != 1:
+        err(f"{rel}: expected one <title>, found {len(title_nodes)}")
+    else:
+        title = title_nodes[0].strip()
+        if lang not in ("", "en") and lang not in titles_by_lang:
+            pass
+        if title in titles_by_lang[lang]:
+            err(f"{rel}: duplicate title for {lang}: {title}")
+        titles_by_lang[lang][title] = rel
+        if len(title) > 70:
+            warn(f"{rel}: title is {len(title)} characters")
+    desc_nodes = doc.xpath("//meta[@name='description']/@content")
+    if len(desc_nodes) != 1:
+        err(f"{rel}: expected one meta description, found {len(desc_nodes)}")
+    else:
+        description = desc_nodes[0].strip()
+        if not description:
+            err(f"{rel}: empty meta description")
+        if len(description) > 180:
+            warn(f"{rel}: description is {len(description)} characters")
+        if description in descriptions_by_lang[lang]:
+            err(f"{rel}: duplicate meta description for {lang}")
+        descriptions_by_lang[lang][description] = rel
+    if len(doc.xpath("//h1")) != 1:
+        err(f"{rel}: expected exactly one h1, found {len(doc.xpath('//h1'))}")
+    if kind in ("home", "landing", "guides_hub", "guide", "pricing", "support", "privacy", "terms"):
+        page_locale, page_slug = locale_and_slug(rel) or ("en", "")
+        expected_langs = {"en": "en", "zh-hans": "zh-Hans", "zh-hant": "zh-Hant", "ja": "ja"}
+        expected_canonical = expected_url(page_locale, page_slug)
+        if lang != expected_langs[page_locale]:
+            err(f"{rel}: html lang is {lang}, expected {expected_langs[page_locale]}")
+        canonical_nodes = doc.xpath("//link[@rel='canonical']")
+        if len(canonical_nodes) != 1:
+            err(f"{rel}: expected one canonical")
+        canonical = canonical_nodes[0].get("href") if canonical_nodes else ""
+        if canonical != expected_canonical:
+            err(f"{rel}: canonical {canonical!r}, expected {expected_canonical!r}")
+        og_url = doc.xpath("//meta[@property='og:url']/@content")
+        if og_url != [canonical]:
+            err(f"{rel}: og:url does not match canonical")
+        if not canonical.startswith(ORIGIN + BASE_PATH):
+            err(f"{rel}: canonical is outside configured origin/base path: {canonical}")
+        og_title = doc.xpath("//meta[@property='og:title']/@content")
+        if title_nodes and og_title != [title_nodes[0].strip()]:
+            err(f"{rel}: og:title does not match title")
+        og_description = doc.xpath("//meta[@property='og:description']/@content")
+        if desc_nodes and og_description != [desc_nodes[0].strip()]:
+            err(f"{rel}: og:description does not match description")
+        og_images = doc.xpath("//meta[@property='og:image']/@content")
+        if len(og_images) == 1 and og_images[0].startswith(ORIGIN + BASE_PATH):
+            og_local = ROOT / unquote(urlsplit(og_images[0]).path).lstrip("/")
+            if not og_local.exists():
+                err(f"{rel}: og:image file missing: {og_images[0]}")
+        # All language alternates must point to the matching slug.
+        lang_alternates = doc.xpath("//link[@rel='alternate'][@hreflang]")
+        if len(lang_alternates) != 5:
+            err(f"{rel}: expected four language alternates plus x-default")
+        expected_alternates = {
+            "en": expected_url("en", page_slug),
+            "zh-Hans": expected_url("zh-hans", page_slug),
+            "zh-Hant": expected_url("zh-hant", page_slug),
+            "ja": expected_url("ja", page_slug),
+            "x-default": expected_url("en", page_slug),
+        }
+        actual_alternates = {link.get("hreflang"): link.get("href") for link in lang_alternates}
+        if actual_alternates != expected_alternates:
+            err(f"{rel}: hreflang set does not match the page's language mapping")
+        if not doc.xpath("//meta[@name='apple-itunes-app']"):
+            err(f"{rel}: missing apple-itunes-app")
+        if not doc.xpath("//link[@rel='manifest']"):
+            err(f"{rel}: missing manifest link")
+        if not doc.xpath("//link[@rel='stylesheet']"):
+            err(f"{rel}: missing stylesheet")
+        body_kind = kind.replace("guides_hub", "guides_hub")
+        if kind != "home" and not doc.xpath("//*[@class='breadcrumb']"):
+            err(f"{rel}: missing visible breadcrumb")
+        if kind in ("home", "landing", "guide", "pricing", "support") and not doc.xpath("//*[@class='final-cta']"):
+            err(f"{rel}: missing final app CTA")
+        if not doc.xpath("//*[@class='skip-link']"):
+            err(f"{rel}: missing skip link")
+    if kind == "guide":
+        if not doc.xpath("//*[@class='article-body']"):
+            err(f"{rel}: guide has no article body")
+        if not doc.xpath("//*[@class='toc']//a"):
+            err(f"{rel}: guide has no table of contents")
+    if kind == "privacy" or kind == "terms":
+        if not doc.xpath("//*[@class='legal-content']//h2"):
+            err(f"{rel}: legal body has no headings")
+        if not doc.xpath("//*[@class='legal-notice']"):
+            err(f"{rel}: legal page has no website notice")
+        if "{email}" in raw:
+            err(f"{rel}: unreplaced email token")
+        source_doc = LEGAL["locales"][page_locale][kind]
+        content_nodes = doc.xpath("//*[@class='legal-content']/*")
+        if len(content_nodes) != len(source_doc["blocks"]):
+            err(f"{rel}: legal body has {len(content_nodes)} blocks, source has {len(source_doc['blocks'])}")
+        for node, block in zip(content_nodes, source_doc["blocks"]):
+            expected_tag = "h2" if block["type"] == "heading" else "p"
+            if node.tag != expected_tag:
+                err(f"{rel}: legal block tag mismatch in {block['text'][:60]!r}")
+            actual_text = "".join(node.itertext()).strip()
+            if actual_text != block["text"]:
+                err(f"{rel}: legal text differs from source in {block['text'][:60]!r}")
+    if doc.xpath("//*[@style]"):
+        err(f"{rel}: inline style attributes found (CSP blocks them)")
+    if not raw.rstrip().endswith("</html>"):
+        err(f"{rel}: document does not end with </html>")
+    if kind not in ("root",):
+        # JSON-LD and structural sanity.
+        scripts = doc.xpath("//script[@type='application/ld+json']/text()")
+        if len(scripts) != 1:
+            err(f"{rel}: expected one JSON-LD block, found {len(scripts)}")
+        else:
+            try:
+                data = json.loads(scripts[0])
+                jsonld_count += 1
+                graph = data.get("@graph", [])
+                types = [node.get("@type") for node in graph]
+                for required in ("Organization", "WebSite", "SoftwareApplication", "WebPage"):
+                    if required not in types:
+                        err(f"{rel}: JSON-LD missing {required}")
+                if kind == "guide" and "Article" not in types:
+                    err(f"{rel}: guide JSON-LD missing Article")
+                if kind not in ("home",) and "BreadcrumbList" not in types:
+                    err(f"{rel}: JSON-LD missing BreadcrumbList")
+                if doc.xpath("//*[@class='faq-item']") and "FAQPage" not in types:
+                    err(f"{rel}: FAQ page missing FAQPage JSON-LD")
+                if "aggregateRating" in json.dumps(data, ensure_ascii=False):
+                    err(f"{rel}: unexpected aggregateRating in JSON-LD")
+            except Exception as exc:
+                err(f"{rel}: invalid JSON-LD: {exc}")
+
+    # Every image needs useful alternative text.
+    for img in doc.xpath("//img"):
+        alt = (img.get("alt") or "").strip()
+        if not alt:
+            err(f"{rel}: image without alt: {img.get('src', '')}")
+        if not img.get("width") or not img.get("height"):
+            err(f"{rel}: image without width/height: {img.get('src', '')}")
+        checked_images += 1
+
+    # Internal links and assets.
+    urls: list[str] = []
+    urls += doc.xpath("//a[@href]/@href")
+    urls += doc.xpath("//link[@href]/@href")
+    urls += doc.xpath("//img[@src]/@src")
+    urls += doc.xpath("//script[@src]/@src")
+    for srcset in doc.xpath("//source[@srcset]/@srcset | //img[@srcset]/@srcset"):
+        for candidate in srcset.split(","):
+            candidate = candidate.strip().split(" ")[0]
+            if candidate:
+                urls.append(candidate)
+    for url in urls:
+        target, fragment, check = local_target(path, url)
+        if not check:
+            continue
+        checked_links += 1
+        if target is None or not target.exists():
+            err(f"{rel}: broken internal target {url!r}")
+            continue
+        if fragment:
+            if target not in ids and str(target).endswith(".html"):
+                err(f"{rel}: fragment {fragment!r} on non-HTML target {url!r}")
+            elif target in ids and fragment not in ids[target]:
+                err(f"{rel}: missing fragment #{fragment} in {url!r}")
+    # External links should carry safe rel attributes.
+    for anchor in doc.xpath("//a[@href]"):
+        href = anchor.get("href")
+        if href.startswith(("http://", "https://")):
+            rels = set((anchor.get("rel") or "").split())
+            if anchor.get("target") == "_blank" and not {"noopener", "noreferrer"} <= rels:
+                err(f"{rel}: external new-tab link without noopener/noreferrer: {href}")
+
+# Home pages should expose the six landing-page links.
+home = parsed.get(ROOT / "modii" / "index.html")
+if home is not None:
+    home_links = " ".join(home.xpath("//a/@href"))
+    for slug in (
+        "recovery-tracker",
+        "hrv-tracker",
+        "apple-watch-sleep-tracker",
+        "readiness-score",
+        "health-trends",
+        "daily-health-goals",
+    ):
+        if slug not in home_links:
+            err(f"home page does not link to {slug}")
+
+# Sitemap checks.
+sitemap_path = ROOT / "modii" / "sitemap.xml"
+if not sitemap_path.exists():
+    err("missing modii/sitemap.xml")
+else:
+    tree = etree.parse(str(sitemap_path))
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "x": "http://www.w3.org/1999/xhtml"}
+    urls = tree.findall("s:url", ns)
+    if len(urls) != 56:
+        err(f"sitemap: expected 56 URLs, found {len(urls)}")
+    seen_locs = set()
+    for item in urls:
+        loc = item.findtext("s:loc", namespaces=ns)
+        seen_locs.add(loc)
+        if not loc or not loc.startswith(ORIGIN + BASE_PATH):
+            err(f"sitemap: URL outside configured origin/base path: {loc}")
+            continue
+        local = ROOT / unquote(urlsplit(loc).path).lstrip("/")
+        if not (local / "index.html").exists():
+            err(f"sitemap: URL has no built page: {loc}")
+        links = item.findall("x:link", ns)
+        if len(links) != 5:
+            err(f"sitemap: {loc} has {len(links)} alternates, expected 5")
+        for link in links:
+            href = link.get("href")
+            if not href or not href.startswith(ORIGIN + BASE_PATH):
+                err(f"sitemap: invalid alternate for {loc}: {href}")
+    localized = {loc for loc in seen_locs if any(token in loc for token in ("/zh-hans/", "/zh-hant/", "/ja/"))}
+    if len(seen_locs) != 56:
+        err(f"sitemap: expected 56 unique URLs, found {len(seen_locs)}")
+
+# Root files.
+root_robots = ROOT / "robots.txt"
+if not root_robots.exists() or f"Sitemap: {ORIGIN}/sitemap.xml" not in root_robots.read_text(encoding="utf-8"):
+    err("robots.txt is missing the sitemap index")
+root_index = ROOT / "index.html"
+if root_index.exists():
+    root_doc = html.fromstring(root_index.read_text(encoding="utf-8"))
+    if "noindex" not in " ".join(root_doc.xpath("//meta[@name='robots']/@content")):
+        err("root index should be noindex")
+    if not root_doc.xpath("//a[contains(@href, '/modii/')]"):
+        err("root index does not link to Modii")
+root_sitemap = ROOT / "sitemap.xml"
+if not root_sitemap.exists():
+    err("missing root sitemap.xml")
+else:
+    tree = etree.parse(str(root_sitemap))
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    if len(tree.findall("s:sitemap", ns)) != 1:
+        err("root sitemap should contain exactly one child sitemap")
+for required in ("404.html", "_headers", "_redirects", "modii/site.webmanifest", "modii/assets/css/site.css"):
+    if not (ROOT / required).exists():
+        err(f"missing root file: {required}")
+
+# Page count by language.
+lang_counts: dict[str, int] = defaultdict(int)
+for path in html_files:
+    if "modii" not in path.parts:
+        continue
+    rel = path.relative_to(ROOT).as_posix()
+    parts = rel.split("/")
+    locales = ("zh-hans", "zh-hant", "ja")
+    loc = parts[1] if len(parts) > 1 and parts[1] in locales else "en"
+    lang_counts[loc] += 1
+if dict(lang_counts) != {"zh-hans": 14, "zh-hant": 14, "ja": 14, "en": 14}:
+    err(f"unexpected per-language page counts: {dict(lang_counts)}")
+
+print(f"Checked {len(html_files)} HTML files, {checked_links} internal links/assets, {checked_images} images, {jsonld_count} JSON-LD blocks.")
+print(f"Pages by language: {dict(lang_counts)}")
+print(f"Titles/descriptions are unique within each language.")
+if warnings:
+    print(f"\n{len(warnings)} non-blocking warnings:")
+    for message in warnings:
+        print("  -", message)
+if errors:
+    print(f"\n{len(errors)} ERRORS:")
+    for message in errors:
+        print("  -", message)
+    raise SystemExit(1)
+print("\nOK: no broken internal links, missing assets or structural SEO errors.")

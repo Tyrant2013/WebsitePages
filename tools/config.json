@@ -1,0 +1,49 @@
+{
+  "origin": "https://example.com",
+  "base_path": "/modii/",
+  "default_locale": "en",
+  "site_name": "Modii",
+  "app_store_url": "https://apps.apple.com/app/id6661028983",
+  "app_store_id": "6661028983",
+  "email": "knowtimefeeback@163.com",
+  "last_modified": "2026-12-29",
+  "proofread_locale": "en",
+  "locales": [
+    {
+      "id": "en",
+      "prefix": "",
+      "html_lang": "en",
+      "hreflang": "en",
+      "og_locale": "en_US",
+      "label": "English",
+      "short_label": "EN"
+    },
+    {
+      "id": "zh-hans",
+      "prefix": "zh-hans/",
+      "html_lang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "og_locale": "zh_CN",
+      "label": "简体中文",
+      "short_label": "简"
+    },
+    {
+      "id": "zh-hant",
+      "prefix": "zh-hant/",
+      "html_lang": "zh-Hant",
+      "hreflang": "zh-Hant",
+      "og_locale": "zh_TW",
+      "label": "繁體中文",
+      "short_label": "繁"
+    },
+    {
+      "id": "ja",
+      "prefix": "ja/",
+      "html_lang": "ja",
+      "hreflang": "ja",
+      "og_locale": "ja_JP",
+      "label": "日本語",
+      "short_label": "日"
+    }
+  ]
+}
