@@ -203,7 +203,7 @@
 - [ ] 运行 `python3 tools/build.py`。
 - [ ] 运行 `python3 tools/check_site.py`，确认 0 error。
 - [ ] 提交并推送 `main`。
-- [ ] 在 Cloudflare Pages 确认生产分支与构建输出目录；绑定正式域名。
+- [ ] 在 Cloudflare 的 `websitepages` 项目确认生产分支与构建输出目录；绑定正式域名。
 - [ ] 打开生产域名，检查 `view-source:` 中 canonical、hreflang、OG URL 已经是正式域名。
 - [ ] 访问 `/robots.txt`、`/sitemap.xml`、`/modii/sitemap.xml`，确认地址与内容正确。
 

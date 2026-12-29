@@ -48,7 +48,7 @@ Modii 官网与仓库根站点的静态网站项目。Modii 位于 `modii/`，�
 WebsitePages/
   index.html, 404.html       根站点索引与 404
   robots.txt, sitemap.xml    根 sitemap 索引
-  _headers, _redirects       Cloudflare Pages 头部与跳转
+  _headers, _redirects       Cloudflare 头部与跳转
   assets/hub.css             根索引样式
   docs/
     SEO-KEYWORDS.md          关键词、意图映射与上线检查
@@ -120,7 +120,7 @@ git commit -m "Configure Modii website origin"
 git push origin main
 ```
 
-5. 在 Cloudflare 自定义域名中绑定同一域名，并确认 Pages 项目使用的是 `main` 分支。
+5. 在 Cloudflare 自定义域名中绑定同一域名，并确认 `websitepages` 项目使用的是 `main` 分支。
 
 域名改变后，至少需要更新的是：页面 canonical、hreflang、`og:url`、JSON-LD 内的绝对 URL、`modii/sitemap.xml`、根 `sitemap.xml`、`robots.txt`。这些都由构建器从 `origin` 重新生成，不要手动改 HTML。
 
@@ -202,17 +202,17 @@ python3 tools/prepare_assets.py \
 
 更详细的关键词映射、内部链接和上线清单见 [docs/SEO-KEYWORDS.md](docs/SEO-KEYWORDS.md)。
 
-## Cloudflare Pages
+## Cloudflare 构建与静态托管（Pages / Workers Static Assets）
 
 这个仓库已经处于“生成后的静态文件可直接托管”的状态。
 
 - Build command：留空即可；内容已提交。
 - Build output directory：仓库根目录 `/`。
 - 生产分支：`main`。
-- 根 `_headers` / `_redirects` 会被 Cloudflare Pages 识别。
-- 如果之后改用构建命令，使用 `python3 tools/build.py`；该脚本只依赖 Python 标准库。`tools/check_site.py` 与 `tools/prepare_assets.py` 不参与构建，无需在 Pages 构建环境中安装它们的依赖。
+- 根 `_headers` / `_redirects` 会被 Cloudflare Pages 或 Workers Static Assets 识别。
+- 如果之后改用构建命令，使用 `python3 tools/build.py`；该脚本只依赖 Python 标准库。`tools/check_site.py` 与 `tools/prepare_assets.py` 不参与构建，无需在 Cloudflare 构建环境中安装它们的依赖。
 
-**本次没有操作 Cloudflare API、域名、DNS 或 Pages 项目设置。** 仓库推到 GitHub 后，需要在 Cloudflare 侧确认 Pages 项目确实从 `main` 自动构建，并添加正式自定义域名。
+**本次没有操作 Cloudflare API、域名、DNS 或项目设置。** 2026-12-29 首次推送后，GitHub 上的 `Workers Builds: websitepages` check 已显示成功；仍需要在 Cloudflare 侧确认该构建实际服务的公开地址、生产分支与自定义域名。
 
 当前缓存策略：
 
@@ -240,7 +240,7 @@ python3 tools/check_site.py
 ## 已知待办
 
 - **必须**：把 `origin` 从 `https://example.com` 改为正式域名并重新构建推送。
-- 在 Cloudflare 确认 Pages 的生产分支、构建输出目录与自定义域名。
+- 在 Cloudflare 确认 websitepages 项目的生产分支、构建输出目录与自定义域名。
 - App Store Connect 里旧的 Support / Privacy 链接仍可能指向旧地址；域名确定后，可把 App Store 的 Support URL、Privacy Policy URL 和 Marketing URL 更新为：
   - `https://<domain>/modii/support/`
   - `https://<domain>/modii/privacy/`
