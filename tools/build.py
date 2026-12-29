@@ -19,6 +19,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "tools" / "config.json").read_text(encoding="utf-8"))
 LEGAL = json.loads((ROOT / "tools" / "legal" / "legal.json").read_text(encoding="utf-8"))
+HUB = json.loads((ROOT / "tools" / "hub.json").read_text(encoding="utf-8"))
 
 ORIGIN = CONFIG["origin"].rstrip("/")
 BASE_PATH = CONFIG["base_path"]
@@ -63,6 +64,12 @@ META_BY_KEY = {meta["key"]: meta for meta in PAGE_META}
 LANDING_KEYS = [meta["key"] for meta in PAGE_META if meta["kind"] == "landing"]
 GUIDE_KEYS = [meta["key"] for meta in PAGE_META if meta["kind"] == "guide"]
 KEY_ORDER = [meta["key"] for meta in PAGE_META]
+
+HUB_LOCALES = ["en", "zh-hans"]
+HUB_PATHS = {"en": "/", "zh-hans": "/zh-hans/"}
+HUB_LANGS = {"en": "en", "zh-hans": "zh-Hans"}
+HUB_OG_LOCALES = {"en": "en_US", "zh-hans": "zh_CN"}
+HEX_COLOR = re.compile(r"^#[0-9a-fA-F]{6}$")
 
 
 def load_module(path: Path, name: str):
@@ -1212,60 +1219,305 @@ def output_path(locale_id: str, slug: str) -> Path:
     return target / "index.html"
 
 
-# Root hub, 404, crawler files and manifest --------------------------------
+# Developer portfolio at the root, 404, crawler files and manifest ----------
 
-def root_hub() -> str:
-    return "\n".join(
-        [
-            "<!doctype html>",
-            '<html lang="en">',
-            "<head>",
-            '<meta charset="utf-8">',
-            '<meta name="viewport" content="width=device-width, initial-scale=1">',
-            "<title>Websites — Modii</title>",
-            '<meta name="description" content="A small home for independent websites, including Modii.">',
-            '<meta name="robots" content="noindex,follow">',
-            '<meta name="theme-color" content="#F1F0EA">',
-            '<link rel="stylesheet" href="/assets/hub.css">',
-            '</head>',
-            '<body class="hub-page">',
-            '<main class="hub-main">',
-            '<header class="hub-header"><p class="hub-kicker">Website index</p>'
-            '<p class="hub-wordmark">websites</p></header>',
-            '<section class="hub-hero">',
-            '<p class="hub-overline">One home, a few useful places</p>',
-            '<h1>Independent sites,<br><em>quietly kept.</em></h1>',
-            '<p class="hub-lede">This is the index for the websites published from this repository. '
-            'Each site lives in its own folder so it can grow, change and be deployed on its own terms.</p>',
-            '</section>',
-            '<section class="hub-list" aria-labelledby="hub-list-heading">',
-            '<h2 id="hub-list-heading" class="hub-section-title">Sites</h2>',
-            '<article class="hub-card">',
-            '<span class="hub-number">01</span>',
-            '<div class="hub-icon"><img src="/modii/assets/icons/app-icon-128.png" width="128" height="128" '
-            'alt="Modii app icon" loading="lazy"></div>',
-            '<div class="hub-card-copy">',
-            '<p class="hub-label">Health &amp; Fitness · iPhone &amp; Apple Watch</p>',
-            '<h3>Modii</h3>',
-            '<p>A quiet instrument for recovery, sleep and the small things that make a day feel whole. '
-            'Read the signals you already track more calmly.</p>',
-            '<p class="hub-link-row"><a class="hub-button" href="/modii/">Visit Modii</a>'
-            '<a class="hub-text-link" href="/modii/support/">Support</a>'
-            '<a class="hub-text-link" href="/modii/privacy/">Privacy</a></p>',
-            '</div>',
-            '</article>',
-            '<p class="hub-note">More sites can be added here without disturbing the ones already live.</p>',
-            '</section>',
-            '</main>',
-            '<footer class="hub-footer"><p>© 2026 Websites. Modii is a product of its independent developer.</p>'
-            '<p>Modii is a wellness tool, not a medical device.</p></footer>',
-            '</body>',
-            '</html>',
-        ]
+HUB_ARROW = (
+    '<svg class="app-card__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">'
+    '<path d="M6 3.5 10.5 8 6 12.5" stroke="currentColor" stroke-width="2" '
+    'stroke-linecap="round" stroke-linejoin="round"/></svg>'
+)
+HUB_LANG_ICON = (
+    '<svg class="studio-lang__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+    'stroke-width="1.6" aria-hidden="true" focusable="false">'
+    '<circle cx="12" cy="12" r="9"/>'
+    '<path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/>'
+    '</svg>'
+)
+
+
+def hub_asset(path: str) -> str:
+    return "/" + path.lstrip("/")
+
+
+def hub_path(locale_id: str) -> str:
+    return HUB_PATHS[locale_id]
+
+
+def hub_absolute(locale_id: str) -> str:
+    return ORIGIN + HUB_PATHS[locale_id]
+
+
+def hub_modii_url(locale_id: str) -> str:
+    return locale_path(locale_id, "")
+
+
+def hub_app_href(app: dict, locale_id: str) -> str:
+    local = app.get("localPath")
+    return local[locale_id] if local else app["storeUrl"]
+
+
+def hub_app_url(app: dict, locale_id: str) -> str:
+    local = app.get("localPath")
+    return ORIGIN + local[locale_id] if local else app["storeUrl"]
+
+
+def hub_brand(locale_id: str) -> str:
+    site = HUB["site"]
+    brand = site["brand"]
+    base, suffix = brand.rsplit(".", 1)
+    return (
+        f'<a class="studio-brand" href="{esc(hub_path(locale_id))}" '
+        f'aria-label="{esc(site["name"][locale_id])}">'
+        f'<img class="studio-brand__mark" src="{esc(hub_asset("assets/img/favicon.svg"))}" '
+        f'width="36" height="36" alt="Xiaowei Dev">'
+        f'<span class="studio-brand__name">{esc(base)}<span class="studio-brand__tld">.{esc(suffix)}</span></span>'
+        '</a>'
     )
 
 
-def root_404() -> str:
+def hub_topbar(locale_id: str) -> str:
+    site = HUB["site"]
+    other = "zh-hans" if locale_id == "en" else "en"
+    nav = site["nav"]
+    return (
+        '<header class="studio-topbar">'
+        + hub_brand(locale_id)
+        + f'<nav class="studio-nav" aria-label="{esc(nav["aria"][locale_id])}">'
+        f'<a href="#apps">{esc(nav["apps"][locale_id])}</a>'
+        f'<a href="{esc(hub_modii_url(locale_id))}">{esc(nav["modii"][locale_id])}</a>'
+        f'<a href="mailto:{esc(site["email"])}">{esc(nav["email"][locale_id])}</a>'
+        '</nav>'
+        f'<a class="studio-lang" href="{esc(hub_path(other))}" hreflang="{esc(HUB_LANGS[other])}" '
+        f'lang="{esc(HUB_LANGS[other])}">{HUB_LANG_ICON}{esc(site["languageSwitch"][locale_id])}</a>'
+        '</header>'
+    )
+
+
+def hub_app_card(app: dict, locale_id: str) -> str:
+    site = HUB["site"]
+    name = app["name"][locale_id]
+    desc = app["desc"][locale_id]
+    href = hub_app_href(app, locale_id)
+    external = "localPath" not in app
+    target = ' target="_blank" rel="noopener noreferrer"' if external else ""
+    classes = f"app-card app-card--{app['id']}" + (" app-card--dark" if app.get("theme") == "dark" else "")
+    cta = app.get("cta", site["cta"])[locale_id]
+    return (
+        f'<article class="{esc(classes)}">'
+        f'<a class="app-card__link" href="{esc(href)}"{target}>'
+        f'<img class="app-card__icon" src="{esc(hub_asset("assets/img/apps/" + app["icon"]))}" '
+        f'width="76" height="76" alt="{esc(name)}" loading="lazy" decoding="async">'
+        f'<h3 class="app-card__name">{esc(name)}</h3>'
+        f'<p class="app-card__desc">{esc(desc)}</p>'
+        f'<span class="app-card__cta">{esc(cta)} {HUB_ARROW}</span>'
+        '</a></article>'
+    )
+
+
+def hub_footer(locale_id: str) -> str:
+    site = HUB["site"]
+    nav = site["nav"]
+    return (
+        '<footer class="studio-footer"><div class="studio-footer__inner">'
+        f'<a href="mailto:{esc(site["email"])}">{esc(site["email"])}</a>'
+        f'<a href="{esc(hub_modii_url(locale_id))}">{esc(nav["modii"][locale_id])}</a>'
+        f'<a href="#apps">{esc(nav["apps"][locale_id])}</a>'
+        f'<p class="studio-footer__copy">© 2026 {esc(site["copyright"][locale_id])}</p>'
+        '</div></footer>'
+    )
+
+
+def hub_color_styles() -> str:
+    lines = ["/* Generated from tools/hub.json by tools/build.py. Do not edit by hand. */", ""]
+    for app in HUB["apps"]:
+        lines.append(
+            f".app-card--{app['id']} {{ --c1: {app['color1']}; --c2: {app['color2']}; }}"
+        )
+    return "\n".join(lines) + "\n"
+
+
+def validate_hub() -> None:
+    site = HUB["site"]
+    for loc in HUB_LOCALES:
+        for key in (
+            "name", "eyebrow", "tagline", "lead", "appsHeading", "appsSub", "cta",
+            "title", "description", "keywords", "languageSwitch", "copyright", "skip",
+        ):
+            if not site.get(key, {}).get(loc):
+                raise SystemExit(f"hub site field missing: {key} [{loc}]")
+        for key in ("aria", "apps", "modii", "email"):
+            if not site.get("nav", {}).get(key, {}).get(loc):
+                raise SystemExit(f"hub nav field missing: {key} [{loc}]")
+    seen = set()
+    for app in HUB["apps"]:
+        app_id = app.get("id", "")
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", app_id):
+            raise SystemExit(f"invalid hub app id: {app_id!r}")
+        if app_id in seen:
+            raise SystemExit(f"duplicate hub app id: {app_id}")
+        seen.add(app_id)
+        if app.get("theme") not in ("light", "dark"):
+            raise SystemExit(f"hub app theme invalid: {app_id}")
+        for key in ("color1", "color2"):
+            if not HEX_COLOR.fullmatch(app.get(key, "")):
+                raise SystemExit(f"hub app color invalid: {app_id} {key}")
+        if not app.get("storeUrl", "").startswith("https://apps.apple.com/"):
+            raise SystemExit(f"hub app store URL invalid: {app_id}")
+        for loc in HUB_LOCALES:
+            for key in ("name", "officialName", "desc"):
+                if not app.get(key, {}).get(loc):
+                    raise SystemExit(f"hub app field missing: {app_id} {key} [{loc}]")
+        if not (ROOT / "assets" / "img" / "apps" / app["icon"]).is_file():
+            raise SystemExit(f"hub app icon missing: {app['icon']}")
+        if app.get("localPath"):
+            for loc in HUB_LOCALES:
+                if not app["localPath"].get(loc, "").startswith("/"):
+                    raise SystemExit(f"hub app local path invalid: {app_id} [{loc}]")
+
+
+def hub_schema(locale_id: str) -> str:
+    site = HUB["site"]
+    home = hub_absolute(locale_id)
+    root = ORIGIN + "/"
+    website_id = root + "#website"
+    person_id = root + "#person"
+    page_id = home + "#webpage"
+    list_id = home + "#apps"
+    og = ORIGIN + hub_asset(f"assets/img/og/portfolio-{locale_id}.jpg")
+    graph = [
+        {
+            "@type": "WebSite",
+            "@id": website_id,
+            "url": root,
+            "name": site["name"][locale_id],
+            "inLanguage": HUB_LANGS[locale_id],
+            "description": site["description"][locale_id],
+            "publisher": {"@id": person_id},
+        },
+        {
+            "@type": "Person",
+            "@id": person_id,
+            "name": site["author"],
+            "url": root,
+        },
+        {
+            "@type": "WebPage",
+            "@id": page_id,
+            "url": home,
+            "name": site["title"][locale_id],
+            "description": site["description"][locale_id],
+            "inLanguage": HUB_LANGS[locale_id],
+            "isPartOf": {"@id": website_id},
+            "about": {"@id": person_id},
+            "primaryImageOfPage": {"@type": "ImageObject", "url": og, "width": 1200, "height": 630},
+            "mainEntity": {"@id": list_id},
+        },
+        {
+            "@type": "ItemList",
+            "@id": list_id,
+            "name": site["appsHeading"][locale_id],
+            "numberOfItems": len(HUB["apps"]),
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": index,
+                    "item": {
+                        "@type": "SoftwareApplication",
+                        "name": app["officialName"][locale_id],
+                        "description": app["desc"][locale_id],
+                        "applicationCategory": app["category"],
+                        "operatingSystem": app["operatingSystem"],
+                        "url": hub_app_url(app, locale_id),
+                        "downloadUrl": app["storeUrl"],
+                        "image": ORIGIN + hub_asset(f"assets/img/apps/{app['icon']}"),
+                        "author": {"@id": person_id},
+                    },
+                }
+                for index, app in enumerate(HUB["apps"], start=1)
+            ],
+        },
+    ]
+    return json_ld({"@context": "https://schema.org", "@graph": graph})
+
+
+def hub_page(locale_id: str) -> str:
+    site = HUB["site"]
+    apps = HUB["apps"]
+    title = site["title"][locale_id]
+    description = site["description"][locale_id]
+    canonical = hub_absolute(locale_id)
+    og_image = ORIGIN + hub_asset(f"assets/img/og/portfolio-{locale_id}.jpg")
+    other = "zh-hans" if locale_id == "en" else "en"
+    alternates = "".join(
+        f'<link rel="alternate" hreflang="{esc(HUB_LANGS[loc])}" href="{esc(hub_absolute(loc))}">\n'
+        for loc in HUB_LOCALES
+    )
+    alternates += f'<link rel="alternate" hreflang="x-default" href="{esc(hub_absolute("en"))}">'
+    cards = "".join(hub_app_card(app, locale_id) for app in apps)
+    head_lines = [
+        "<!doctype html>",
+        f'<html lang="{esc(HUB_LANGS[locale_id])}">',
+        "<head>",
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
+        f"<title>{esc(title)}</title>",
+        f'<meta name="description" content="{esc(description)}">',
+        f'<meta name="keywords" content="{esc(site["keywords"][locale_id])}">',
+        f'<meta name="author" content="{esc(site["author"])}">',
+        '<meta name="robots" content="index,follow,max-image-preview:large">',
+        f'<link rel="canonical" href="{esc(canonical)}">',
+        alternates,
+        '<meta name="theme-color" content="#fbfbfd">',
+        '<meta property="og:type" content="website">',
+        f'<meta property="og:site_name" content="{esc(site["name"][locale_id])}">',
+        f'<meta property="og:title" content="{esc(title)}">',
+        f'<meta property="og:description" content="{esc(description)}">',
+        f'<meta property="og:url" content="{esc(canonical)}">',
+        f'<meta property="og:image" content="{esc(og_image)}">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        '<meta property="og:image:type" content="image/jpeg">',
+        f'<meta property="og:locale" content="{esc(HUB_OG_LOCALES[locale_id])}">',
+        f'<meta property="og:locale:alternate" content="{esc(HUB_OG_LOCALES[other])}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{esc(title)}">',
+        f'<meta name="twitter:description" content="{esc(description)}">',
+        f'<meta name="twitter:image" content="{esc(og_image)}">',
+        f'<link rel="icon" href="{esc(hub_asset("assets/img/favicon.svg"))}" type="image/svg+xml">',
+        f'<link rel="icon" href="{esc(hub_asset("assets/img/favicon.ico"))}" sizes="any">',
+        f'<link rel="icon" href="{esc(hub_asset("assets/img/favicon-32.png"))}" sizes="32x32" type="image/png">',
+        f'<link rel="icon" href="{esc(hub_asset("assets/img/favicon-16.png"))}" sizes="16x16" type="image/png">',
+        f'<link rel="apple-touch-icon" href="{esc(hub_asset("assets/img/apple-touch-icon.png"))}">',
+        f'<link rel="stylesheet" href="{esc(hub_asset("assets/hub.css"))}">',
+        f'<link rel="stylesheet" href="{esc(hub_asset("assets/hub-apps.css"))}">',
+        hub_schema(locale_id),
+        "</head>",
+        '<body class="studio-page">',
+        f'<a class="studio-skip" href="#main">{esc(site["skip"][locale_id])}</a>',
+        '<div class="bg" aria-hidden="true"><span class="bg__blob bg__blob--1"></span>'
+        '<span class="bg__blob bg__blob--2"></span><span class="bg__blob bg__blob--3"></span></div>',
+        hub_topbar(locale_id),
+        '<main id="main">',
+        '<section class="studio-hero" aria-labelledby="studio-title">',
+        f'<p class="studio-hero__eyebrow">{esc(site["eyebrow"][locale_id])}</p>',
+        f'<h1 class="studio-hero__title" id="studio-title">{esc(site["name"][locale_id])}</h1>',
+        f'<p class="studio-hero__tagline">{esc(site["tagline"][locale_id])}</p>',
+        f'<p class="studio-hero__lead">{esc(site["lead"][locale_id])}</p>',
+        '</section>',
+        '<section class="studio-apps" id="apps" aria-labelledby="apps-heading">',
+        f'<h2 class="studio-apps__heading" id="apps-heading">{esc(site["appsHeading"][locale_id])}</h2>',
+        f'<p class="studio-apps__sub">{esc(site["appsSub"][locale_id])}</p>',
+        f'<div class="apps-grid">{cards}</div>',
+        '</section>',
+        '</main>',
+        hub_footer(locale_id),
+        '</body>',
+        '</html>',
+    ]
+    return "\n".join(head_lines)
+
+
+def hub_404() -> str:
     return "\n".join(
         [
             "<!doctype html>",
@@ -1273,23 +1525,32 @@ def root_404() -> str:
             "<head>",
             '<meta charset="utf-8">',
             '<meta name="viewport" content="width=device-width, initial-scale=1">',
-            "<title>Page not found — Websites</title>",
+            "<title>Page not found — xiaoweidev.app</title>",
             '<meta name="robots" content="noindex">',
             '<meta name="description" content="The page you were looking for could not be found.">',
-            '<meta name="theme-color" content="#F1F0EA">',
-            '<link rel="stylesheet" href="/assets/hub.css">',
-            '</head>',
-            '<body class="hub-page hub-page--error">',
-            '<main class="hub-error">',
-            '<p class="hub-kicker">404</p>',
+            '<meta name="theme-color" content="#fbfbfd">',
+            f'<link rel="icon" href="{esc(hub_asset("assets/img/favicon.svg"))}" type="image/svg+xml">',
+            f'<link rel="apple-touch-icon" href="{esc(hub_asset("assets/img/apple-touch-icon.png"))}">',
+            f'<link rel="stylesheet" href="{esc(hub_asset("assets/hub.css"))}">',
+            f'<link rel="stylesheet" href="{esc(hub_asset("assets/hub-apps.css"))}">',
+            "</head>",
+            '<body class="studio-page">',
+            '<div class="bg" aria-hidden="true"><span class="bg__blob bg__blob--1"></span>'
+            '<span class="bg__blob bg__blob--2"></span><span class="bg__blob bg__blob--3"></span></div>',
+            '<header class="studio-topbar">' + hub_brand("en") + "</header>",
+            '<main class="studio-error" id="main">',
+            '<p class="studio-hero__eyebrow">404</p>',
             '<h1>This page is not here.</h1>',
-            '<p class="hub-lede">The address may have changed, or it may have never existed. '
-            'There is still a small index, and Modii is close by.</p>',
-            '<p class="hub-link-row"><a class="hub-button" href="/">The website index</a>'
-            '<a class="hub-text-link" href="/modii/">Visit Modii</a></p>',
-            '</main>',
-            '</body>',
-            '</html>',
+            '<p class="studio-error__lead">The address may have changed, or it may have never existed. '
+            'Head back to the studio index, or visit Modii.<br>'
+            '<span lang="zh-Hans">这个页面不存在，或已经被移动。</span></p>',
+            '<div class="studio-error__actions">'
+            '<a class="studio-button" href="/">Back to home</a>'
+            '<a class="studio-text-link" href="/modii/">Visit Modii</a>'
+            '</div>',
+            "</main>",
+            "</body>",
+            "</html>",
         ]
     )
 
@@ -1331,11 +1592,41 @@ def sitemap_xml() -> tuple[str, str]:
     index = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"  <sitemap>\n    <loc>{esc(ORIGIN)}/sitemap-hub.xml</loc>\n"
+        f"    <lastmod>{esc(LAST_MODIFIED)}</lastmod>\n  </sitemap>\n"
         f"  <sitemap>\n    <loc>{esc(SITE_URL)}sitemap.xml</loc>\n"
         f"    <lastmod>{esc(LAST_MODIFIED)}</lastmod>\n  </sitemap>\n"
         "</sitemapindex>\n"
     )
     return site_map, index
+
+
+def hub_sitemap_xml() -> str:
+    entries = []
+    for locale_id in HUB_LOCALES:
+        alternates = "".join(
+            f'    <xhtml:link rel="alternate" hreflang="{esc(HUB_LANGS[loc])}" '
+            f'href="{esc(hub_absolute(loc))}"/>\n'
+            for loc in HUB_LOCALES
+        )
+        alternates += (
+            f'    <xhtml:link rel="alternate" hreflang="x-default" '
+            f'href="{esc(hub_absolute("en"))}"/>\n'
+        )
+        entries.append(
+            "  <url>\n"
+            f"    <loc>{esc(hub_absolute(locale_id))}</loc>\n"
+            f"    <lastmod>{esc(LAST_MODIFIED)}</lastmod>\n"
+            + alternates
+            + "  </url>\n"
+        )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "".join(entries)
+        + "</urlset>\n"
+    )
 
 
 def headers_file() -> str:
@@ -1418,6 +1709,7 @@ def check_human_copy() -> None:
 
 def build() -> None:
     load_content()
+    validate_hub()
     check_human_copy()
 
     for locale in LOCALES:
@@ -1429,19 +1721,23 @@ def build() -> None:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(document, encoding="utf-8")
 
-    write("index.html", root_hub())
-    write("404.html", root_404())
+    write("index.html", hub_page("en"))
+    write("zh-hans/index.html", hub_page("zh-hans"))
+    write("404.html", hub_404())
     write("robots.txt", robots_txt())
     site_map, sitemap_index = sitemap_xml()
     write("modii/sitemap.xml", site_map)
+    write("sitemap-hub.xml", hub_sitemap_xml())
     write("sitemap.xml", sitemap_index)
     write("_headers", headers_file())
     write("_redirects", redirects_file())
     write("modii/site.webmanifest", manifest_file())
+    write("assets/hub-apps.css", hub_color_styles())
 
     count = len(LOCALES) * len(PAGE_META)
-    print(f"Built {count} localized pages ({len(PAGE_META)} pages × {len(LOCALES)} locales).")
-    print("Built root index, 404, robots.txt, sitemaps, _headers, _redirects and site.webmanifest.")
+    print(f"Built {count} Modii pages ({len(PAGE_META)} pages × {len(LOCALES)} locales).")
+    print(f"Built {len(HUB['apps'])} app cards and 2 developer portfolio pages (en, zh-hans).")
+    print("Built 404, robots.txt, root sitemap index, hub sitemap, Modii sitemap, _headers, _redirects and site.webmanifest.")
     if "example.com" in ORIGIN:
         print("NOTE: origin is still the reserved placeholder https://example.com.")
         print("      Set tools/config.json → origin, then run python3 tools/build.py again.")

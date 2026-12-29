@@ -1,0 +1,263 @@
+{
+  "site": {
+    "author": "Xiaowei Zhuang",
+    "email": "zhuangxiaowei_dev@163.com",
+    "brand": "xiaoweidev.app",
+    "name": {
+      "en": "Xiaowei's Indie Dev Studio",
+      "zh-hans": "我的独立开发小站"
+    },
+    "eyebrow": {
+      "en": "INDIE DEVELOPER",
+      "zh-hans": "独立开发者"
+    },
+    "tagline": {
+      "en": "One developer, a few apps, built with care.",
+      "zh-hans": "一个人，几款 App，认真做产品。"
+    },
+    "lead": {
+      "en": "A small collection of iOS apps I design and build on my own. Each one is actively maintained, hoping to make your day a little simpler.",
+      "zh-hans": "这里收录了我独立开发的 iOS 应用。每一款都在持续更新，希望它们能让你的日常更简单一点。"
+    },
+    "appsHeading": {
+      "en": "My Apps",
+      "zh-hans": "我的作品"
+    },
+    "appsSub": {
+      "en": "Tap a card to explore each app.",
+      "zh-hans": "点击卡片，了解每一款应用。"
+    },
+    "cta": {
+      "en": "View on the App Store",
+      "zh-hans": "在 App Store 查看"
+    },
+    "title": {
+      "en": "Xiaowei's Indie Dev Studio — Indie iOS Apps",
+      "zh-hans": "我的独立开发小站 — 独立开发者 iOS App 作品集"
+    },
+    "description": {
+      "en": "Indie iOS apps by Xiaowei Zhuang: Modii, TaSe, Music-list, HabitKit, HiFocos, PX Clock, MoAppDev and PickPix. View them on the App Store.",
+      "zh-hans": "Xiaowei Zhuang 独立开发的 iOS 应用：Modii、TaSe记账、Music-list、随手点点、HiFocus、破晓时钟、MoAppDev、回声相册。可在 App Store 查看。"
+    },
+    "keywords": {
+      "en": "Xiaowei Zhuang, indie developer, iOS apps, Modii, TaSe, Music-list, HabitKit, HiFocos, PX Clock, MoAppDev, PickPix, App Store",
+      "zh-hans": "Xiaowei Zhuang,独立开发者,iOS应用,Modii,TaSe记账,Music-list,随手点点,HiFocus,破晓时钟,MoAppDev,回声相册,App Store"
+    },
+    "nav": {
+      "aria": {
+        "en": "Primary navigation",
+        "zh-hans": "主导航"
+      },
+      "apps": {
+        "en": "Apps",
+        "zh-hans": "应用"
+      },
+      "modii": {
+        "en": "Modii",
+        "zh-hans": "Modii"
+      },
+      "email": {
+        "en": "Contact",
+        "zh-hans": "联系"
+      }
+    },
+    "languageSwitch": {
+      "en": "中文",
+      "zh-hans": "English"
+    },
+    "copyright": {
+      "en": "xiaoweidev.app",
+      "zh-hans": "xiaoweidev.app"
+    },
+    "skip": {
+      "en": "Skip to content",
+      "zh-hans": "跳到内容"
+    }
+  },
+  "apps": [
+    {
+      "id": "modii",
+      "name": {
+        "en": "Modii",
+        "zh-hans": "Modii"
+      },
+      "officialName": {
+        "en": "Modii",
+        "zh-hans": "Modii"
+      },
+      "desc": {
+        "en": "A quiet instrument for recovery, sleep and the daily rhythm on iPhone and Apple Watch.",
+        "zh-hans": "读懂身体，也读懂一天。把恢复、睡眠与每日节律安静地放在一起。"
+      },
+      "storeUrl": "https://apps.apple.com/app/id6661028983",
+      "localPath": {
+        "en": "/modii/",
+        "zh-hans": "/modii/zh-hans/"
+      },
+      "cta": {
+        "en": "Explore Modii",
+        "zh-hans": "了解 Modii"
+      },
+      "icon": "modii.png",
+      "theme": "dark",
+      "category": "HealthApplication",
+      "operatingSystem": "iOS, watchOS",
+      "color1": "#1F5B49",
+      "color2": "#143C30"
+    },
+    {
+      "id": "tase",
+      "name": {
+        "en": "TaSe",
+        "zh-hans": "TaSe记账"
+      },
+      "officialName": {
+        "en": "TaSe",
+        "zh-hans": "TaSe记账 - 手机里的随身记账本"
+      },
+      "desc": {
+        "en": "Quick bookkeeping to manage income and expenses.",
+        "zh-hans": "快速记账，管理收支，让每一笔开销都清清楚楚。"
+      },
+      "storeUrl": "https://apps.apple.com/app/id1641620172",
+      "icon": "tase.png",
+      "theme": "light",
+      "category": "FinanceApplication",
+      "operatingSystem": "iOS",
+      "color1": "#F7C948",
+      "color2": "#F0A02A"
+    },
+    {
+      "id": "music-list",
+      "name": {
+        "en": "Music-list",
+        "zh-hans": "Music-list"
+      },
+      "officialName": {
+        "en": "Music-list",
+        "zh-hans": "Music-list"
+      },
+      "desc": {
+        "en": "Control music right from a home screen widget.",
+        "zh-hans": "在桌面小组件里直接控制音乐播放，抬手即用。"
+      },
+      "storeUrl": "https://apps.apple.com/app/id6469257865",
+      "icon": "music-list.png",
+      "theme": "light",
+      "category": "MusicApplication",
+      "operatingSystem": "iOS",
+      "color1": "#33B6E5",
+      "color2": "#1E8FD0"
+    },
+    {
+      "id": "habitkit",
+      "name": {
+        "en": "HabitKit",
+        "zh-hans": "随手点点"
+      },
+      "officialName": {
+        "en": "HabitKit",
+        "zh-hans": "随手点点 - 日常自律打卡，时间管理记录"
+      },
+      "desc": {
+        "en": "Track your habits and become a better you.",
+        "zh-hans": "记录习惯，改变自己，做更好的自己。"
+      },
+      "storeUrl": "https://apps.apple.com/app/id6451414190",
+      "icon": "habitkit.png",
+      "theme": "light",
+      "category": "ProductivityApplication",
+      "operatingSystem": "iOS",
+      "color1": "#FF8A5B",
+      "color2": "#F5643C"
+    },
+    {
+      "id": "hifocos",
+      "name": {
+        "en": "HiFocos",
+        "zh-hans": "HiFocus"
+      },
+      "officialName": {
+        "en": "HiFocos",
+        "zh-hans": "HiFocus - 专注就应该简简单单"
+      },
+      "desc": {
+        "en": "Make focus, do better. Keep it simple.",
+        "zh-hans": "越简单，越专注，只需心无旁骛。"
+      },
+      "storeUrl": "https://apps.apple.com/app/id6446201014",
+      "icon": "hifocos.png",
+      "theme": "light",
+      "category": "UtilitiesApplication",
+      "operatingSystem": "iOS",
+      "color1": "#34C7A0",
+      "color2": "#17A67F"
+    },
+    {
+      "id": "px-clock",
+      "name": {
+        "en": "PX Clock",
+        "zh-hans": "破晓时钟"
+      },
+      "officialName": {
+        "en": "PX Clock - See the time",
+        "zh-hans": "破晓时钟 - 让手机变成桌面的时钟摆件"
+      },
+      "desc": {
+        "en": "A simple and easy to use clock.",
+        "zh-hans": "简洁好用的时钟，看一眼就知道时间。"
+      },
+      "storeUrl": "https://apps.apple.com/app/id1596562904",
+      "icon": "px-clock.png",
+      "theme": "light",
+      "category": "LifestyleApplication",
+      "operatingSystem": "iOS",
+      "color1": "#8E7CFF",
+      "color2": "#6A5AE0"
+    },
+    {
+      "id": "moappdev",
+      "name": {
+        "en": "MoAppDev",
+        "zh-hans": "MoAppDev"
+      },
+      "officialName": {
+        "en": "MoAppDev - Sales and Trends",
+        "zh-hans": "MoAppDev - Sales and Trends"
+      },
+      "desc": {
+        "en": "Developer sales and trends report, on the go.",
+        "zh-hans": "随时随地查看 App Store 销售与趋势报告。"
+      },
+      "storeUrl": "https://apps.apple.com/app/id1638682919",
+      "icon": "moappdev.png",
+      "theme": "light",
+      "category": "DeveloperApplication",
+      "operatingSystem": "iOS",
+      "color1": "#6788FF",
+      "color2": "#4A66E0"
+    },
+    {
+      "id": "pickpix",
+      "name": {
+        "en": "PickPix",
+        "zh-hans": "回声相册"
+      },
+      "officialName": {
+        "en": "PickPix - Photo Cleanup",
+        "zh-hans": "回声相册 - 相册整理与照片清理"
+      },
+      "desc": {
+        "en": "Draw photos by group — random, on this day, month, kind, or album — to revisit and tidy up.",
+        "zh-hans": "按随机、彼时此刻、月份、类型、相簿分组抽取照片，回顾并整理相册。"
+      },
+      "storeUrl": "https://apps.apple.com/app/id6798086052",
+      "icon": "pickpix.png",
+      "theme": "light",
+      "category": "MultimediaApplication",
+      "operatingSystem": "iOS",
+      "color1": "#6E93DE",
+      "color2": "#4A78CE"
+    }
+  ]
+}

@@ -1,29 +1,54 @@
 # WebsitePages
 
-Modii 官网与仓库根站点的静态网站项目。Modii 位于 `modii/`，根目录是网站索引入口。
+Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie Dev Studio** 中英双语作品集，收录 8 款应用；Modii 的独立四语官网位于 `modii/`。
 
 当前正式地址：
 
-- 网站索引：<https://xiaoweidev.app/>
-- Modii：<https://xiaoweidev.app/modii/>
+- 开发者作品集（English）：<https://xiaoweidev.app/>
+- 开发者作品集（简体中文）：<https://xiaoweidev.app/zh-hans/>
+- Modii（English / 简体中文 / 繁體中文 / 日本語）：<https://xiaoweidev.app/modii/>
 
 `xiaoweidev.app` 已接入 Cloudflare；`tools/config.json` 中的 `origin` 已是该地址，canonical、`og:url`、JSON-LD、sitemap 和 robots 均按正式域名生成。
 
-![Modii 首页桌面预览](docs/preview/home-desktop.jpg)
+![开发者作品集桌面预览](docs/preview/portfolio-desktop.jpg)
+
+[查看作品集移动端预览](docs/preview/portfolio-mobile.jpg)
 
 ## 现在有什么
 
-- 四种语言：English、简体中文、繁體中文、日本語。
-- 每种语言 14 个页面：首页、6 个关键词落地页、指南首页、2 篇指南、价格、支持、隐私、使用条款。
-- 合计 **56 个本地化页面**，加上根目录站点索引与 404。
-- `modii/` 为英文站，`modii/zh-hans/`、`modii/zh-hant/`、`modii/ja/` 为另外三种语言。
-- 根目录 `index.html` 只列出站点（`noindex`）；根 `robots.txt` 指向 `sitemap.xml` 索引，`modii/sitemap.xml` 包含全部本地化页面和 hreflang 对应关系。
-- 图片、CSS、favicon、PWA 图标、四张 1200×630 OG 图均已生成并随仓库提交。
+- 根目录是**双语开发者作品集**：English（`/`）与简体中文（`/zh-hans/`），共 2 个可收录页面。
+- 作品集收录 **8 款应用**：Modii、TaSe、Music-list、HabitKit、HiFocos、PX Clock、MoAppDev、PickPix；每款都有图标、当前 App Store 名称、简介与跳转。
+- Modii 在作品集中使用深绿色卡片，点击进入它的独立官网；其余应用直接前往 App Store。
+- Modii 品牌官网：四语 **56 个本地化页面**（每语 14 页），位于 `/modii/` 下。
+- 根 `sitemap.xml` 是索引，包含 `sitemap-hub.xml`（2 个作品集 URL）和 `modii/sitemap.xml`（56 个 Modii URL）。
+- 404 页面保持 `noindex`；作品集与 Modii 页面均可被检索。
+- 图片、CSS、favicon、PWA 图标、Modii 四语 OG 图与作品集中英 OG 图均已生成并提交。
 - 站点不设置广告或分析 JavaScript，也不加载第三方字体、CDN 或外部脚本。
 
-当前生成日期：2026-12-29。App Store ID：`6661028983`。联系邮箱：`knowtimefeeback@163.com`。
+当前生成日期：2026-12-29。作品集联系邮箱：`zhuangxiaowei_dev@163.com`。Modii 支持邮箱：`knowtimefeeback@163.com`。
 
-## 页面
+## 开发者作品集
+
+| App | 英文页面名称 | 中文页面名称 | 点击卡片前往 |
+|---|---|---|---|
+| Modii | Modii | Modii | `/modii/` / `/modii/zh-hans/` |
+| TaSe | TaSe | TaSe记账 | App Store |
+| Music-list | Music-list | Music-list | App Store |
+| HabitKit | HabitKit | 随手点点 | App Store |
+| HiFocos | HiFocos | HiFocus | App Store |
+| PX Clock | PX Clock | 破晓时钟 | App Store |
+| MoAppDev | MoAppDev | MoAppDev | App Store |
+| PickPix | PickPix | 回声相册 | App Store |
+
+说明：
+
+- 作品集内容来自 `/Users/zhuangxiaowei/Projects/xiaoweidev-site`（2026-12-29 导入）。导入时按当前 App Store 核对了名称与链接：HiHabit → HabitKit、HiFocus → HiFocos、X Clock → PX Clock、Memory Gacha → PickPix、MoAppDev 的完整商店名称也有更新。
+- **MoTip 已移除**：它的 App Store 链接返回 404，美区、中区、英区、日区均查不到。待它重新上架且有有效链接后再加回。
+- 中文页在应用可于中区商店查到时使用当前中区品牌名；不在中区的应用保留国际名称。
+- 作品集页 JSON-LD 使用各语言更完整的 App Store 名称；卡片显示简洁品牌名。
+- 根页作品集使用当前 App Store 图标；Modii 使用 Quiet Instrument 项目里的新版图标。原始国内站目录未修改。
+
+## Modii 官网页面
 
 各语言使用相同 slug：
 
@@ -44,38 +69,49 @@ Modii 官网与仓库根站点的静态网站项目。Modii 位于 `modii/`，�
 | Privacy | `/modii/privacy/` | App 内隐私政策原文 + 本网站说明 |
 | Terms | `/modii/terms/` | App 内使用条款原文 + 本网站说明 |
 
-其他语言把 `/modii/` 换成 `/modii/zh-hans/`、`/modii/zh-hant/` 或 `/modii/ja/`。根目录的 `index.html` 是另一个站点索引页，不属于 Modii 的 sitemap。
+其他语言把 `/modii/` 换成 `/modii/zh-hans/`、`/modii/zh-hant/` 或 `/modii/ja/`。根目录的作品集是另一组页面，不属于 Modii 的 sitemap。
+
+![Modii 官网桌面预览](docs/preview/home-desktop.jpg)
 
 ## 目录结构
 
 ```text
 WebsitePages/
-  index.html, 404.html       根站点索引与 404
+  index.html                 开发者作品集（English）
+  zh-hans/index.html         开发者作品集（简体中文）
+  404.html                   404，noindex
   robots.txt, sitemap.xml    根 sitemap 索引
+  sitemap-hub.xml            作品集 sitemap
   _headers, _redirects       Cloudflare 头部与跳转
-  assets/hub.css             根索引样式
+  assets/
+    hub.css                  作品集样式
+    hub-apps.css             由 tools/build.py 根据 hub.json 生成
+    img/apps/                各 App 图标
+    img/og/portfolio-*.jpg   作品集中英 OG 图
+    img/favicon*、apple-touch-icon.png
   docs/
     SEO-KEYWORDS.md          关键词、意图映射与上线检查
     preview/                 README 用截图
   modii/
     index.html               英文首页
-    ...                      其余语言与页面
-    sitemap.xml              56 个页面的多语言 sitemap
+    ...
+    sitemap.xml              56 个 Modii 页面的多语言 sitemap
     site.webmanifest
     assets/
       css/site.css
       img/screens/<locale>/  页面与画廊截图（WebP）
       img/hero/<locale>/     首页裁切设备图、Watch 卡片
-      img/og/<locale>.jpg    OG 分享图
+      img/og/<locale>.jpg    Modii OG 分享图
       icons/                 favicon、PWA、Apple Touch 图标
   tools/
     build.py                 静态站生成器
     check_site.py            链接、SEO、JSON-LD、sitemap 检查
     prepare_assets.py        从 Modii 上架图生成网页素材
     extract_legal.py         从 Swift 源提取八篇法务文案
-    config.json              origin、base path、邮箱、四语配置
-    content/                 四语内容（en / zh_hans / zh_hant / ja）
-    legal/legal.json         四语隐私政策与使用条款原文
+    config.json              Modii origin、base path、邮箱、四语配置
+    hub.json                 作品集文案、应用列表、颜色、链接
+    content/                 Modii 四语内容（en / zh_hans / zh_hant / ja）
+    legal/legal.json         Modii 四语隐私政策与使用条款原文
 ```
 
 `_redirects` 把 `/tools/*`、`/docs/*` 和 `/README.md` 指向 `/modii/`，避免部署后把生成器与说明当作页面直接浏览。它们仍可在 GitHub 仓库中查看。
@@ -92,6 +128,8 @@ python3 -m http.server 8099 --bind 127.0.0.1
 
 然后打开：
 
+- `http://127.0.0.1:8099/` — 作品集 English
+- `http://127.0.0.1:8099/zh-hans/` — 作品集简体中文
 - `http://127.0.0.1:8099/modii/`
 - `http://127.0.0.1:8099/modii/zh-hans/`
 - `http://127.0.0.1:8099/modii/zh-hant/`
@@ -103,12 +141,12 @@ python3 -m http.server 8099 --bind 127.0.0.1
 python3 -m pip install --user lxml
 ```
 
-检查范围包括 58 个 HTML 文件、内部链接和资源、图片宽高与 alt、标题与描述、hreflang、JSON-LD、FAQ、sitemap、法务原文一致性和根文件。当前版本通过；另外在 Chrome 引擎中按 390 / 768 / 1440 px 宽度实测全部 56 个页面，无横向溢出。
+检查范围包括 59 个 HTML 文件、内部链接和资源、图片宽高与 alt、标题与描述、hreflang、JSON-LD、FAQ、两份 sitemap、法务原文一致性和根文件。当前版本通过；另外在 Chrome 引擎中按 390 / 768 / 1440 px 宽度实测全部 59 个页面，无横向溢出。
 
 ## 更换域名（以后）
 
 1. 打开 `tools/config.json`，把 `origin` 改为新地址，例如 `https://newdomain.com`。不要加路径，不要以 `/` 结尾。
-2. 保留 `"base_path": "/modii/"`；站点结构就是按 Modii 子目录设计的。
+2. 保留 `"base_path": "/modii/"`；Modii 的路径结构按这个子目录设计；根作品集与域名根目录对应。
 3. 重新生成并检查：
 
 ```bash
@@ -120,17 +158,43 @@ python3 tools/check_site.py
 
 ```bash
 git add -A
-git commit -m "Configure Modii website origin"
+git commit -m "Update website origin"
 git push origin main
 ```
 
 5. 在 Cloudflare 自定义域名中绑定新域名，并确认 `websitepages` 项目使用的是 `main` 分支。
 
-域名改变后，至少需要更新的是：页面 canonical、hreflang、`og:url`、JSON-LD 内的绝对 URL、`modii/sitemap.xml`、根 `sitemap.xml`、`robots.txt`。这些都由构建器从 `origin` 重新生成，不要手动改 HTML。
+域名改变后，至少需要更新的是：根作品集与 Modii 页面的 canonical、hreflang、`og:url`、JSON-LD 内的绝对 URL、`sitemap-hub.xml`、`modii/sitemap.xml`、根 `sitemap.xml`、`robots.txt`。这些都由构建器从 `origin` 重新生成，不要手动改 HTML。
 
 ## 修改与维护
 
-### 四语内容
+### 开发者作品集
+
+唯一数据源是 [`tools/hub.json`](tools/hub.json)：
+
+- `site`：作品集名称、文案、导航、联系邮箱、两种语言的 title/description、语言切换。
+- `apps`：8 款应用的 `id`、显示名称、完整商店名称、简介、App Store 链接、本地路径、图标、主题与品牌色。
+- 修改后运行 `python3 tools/build.py`，会重新生成：
+  - `/index.html` 与 `/zh-hans/index.html`
+  - `/assets/hub-apps.css`
+  - `/sitemap-hub.xml`
+  - 根 `sitemap.xml` 的子 sitemap 列表
+  - `_headers` 等根文件
+
+新增或移除应用时：
+
+- 把图标放到 `assets/img/apps/`，并核对 `icon` 字段；
+- 确认 App Store 链接当前有效，名称是海外商店的当前名称；
+- `MoTip` 目前没有有效商店页，不要在没有新链接的情况下加回；
+- 修改后重新生成、检查、提交推送。卡片名称、颜色、跳转与 JSON-LD 都会从数据生成。
+
+注意：
+
+- App Store 名称、价格、可用地区会变化；每次更新作品集前应重新核对。当前文案与图标按 2026-12-29 的商店信息更新。
+- 若 `xiaoweidev.cn` 继续以相同语言内容在线，两个域名会产生重复作品集页面。若希望 `.cn` 继续作为中文主站、`.app` 只做海外入口，建议后续在 Cloudflare 或 `.cn` 侧设置 canonical / 301 或跨域 hreflang，避免两边抢同一批词。
+- 根作品集当前是 `index,follow`，并且已加入 `sitemap-hub.xml`。如果之后只希望它做导航入口，可把它改成 `noindex` 并从 sitemap 移除。
+
+### Modii 四语内容
 
 - `tools/content/en.py`
 - `tools/content/zh_hans.py`
@@ -139,20 +203,20 @@ git push origin main
 
 每个模块包含：
 
-- `UI`：全站共享的按钮、导航、页脚、无障碍与提示文案。
+- `UI`：Modii 全站共享的按钮、导航、页脚、无障碍与提示文案。
 - `PAGES`：14 个页面的 title、description、H1、正文、FAQ、关联页面等。
 
-`tools/build.py` 会检查四个文件拥有相同的 UI keys 与页面集合。修改文案时不要只改一种语言。若需要新增页面，要同时修改 `tools/build.py` 的 `PAGE_META`、四份内容模块，并在 `docs/SEO-KEYWORDS.md` 补充关键词与链接计划。
+`tools/build.py` 会检查四个文件拥有相同的 UI keys 与页面集合。修改文案时不要只改一种语言。若需要新增 Modii 页面，要同时修改 `tools/build.py` 的 `PAGE_META`、四份内容模块，并在 `docs/SEO-KEYWORDS.md` 补充关键词与链接计划。
 
 内容护栏：
 
 - Modii 是 wellness 工具，不是医疗器械；不写诊断、治疗或医疗效果。
 - 不写未验证的 App Store 评分、评论数、用户数、精确价格、免费试用或“最好/第一”等说法。
-- 当前版本**没有免费试用**；有关订阅和一次性购买的说明必须保留月订阅、年订阅、终身版、自动续订、取消、删除 App 不影响订阅、恢复购买以及“价格以 App Store 购买页为准”。
+- 当前 Modii 版本**没有免费试用**；有关订阅和一次性购买的说明必须保留月订阅、年订阅、终身版、自动续订、取消、删除 App 不影响订阅、恢复购买以及“价格以 App Store 购买页为准”。
 - 当前版本不要求账号，健康数据在本机处理，不上传到 Modii 服务器；涉及隐私的表述必须以 `tools/legal/legal.json` 为准。
-- 不使用真实用户数据、伪造证言或未经授权的品牌素材。
+- 作品集只列出有有效链接的应用；不要加入已下架或不存在的 App。
 
-### 法务页面
+### Modii 法务页面
 
 隐私政策与使用条款的正文来自 Modii App 的 `QuietLegalView.swift`，不是网站另写的版本。重新提取：
 
@@ -166,9 +230,9 @@ python3 tools/check_site.py
 
 ### 图片
 
-已生成的 WebP/PNG/JPG 都提交在 `modii/assets/`。原始 App Store PNG 体积约 149 MB，不应加入仓库。
+已生成的 WebP/PNG/JPG 都提交在仓库中。Modii 的原始 App Store PNG 体积约 149 MB，不应加入仓库。
 
-如需从上架图重新生成页面图片：
+Modii 图片如需从上架图重新生成：
 
 ```bash
 python3 tools/prepare_assets.py \
@@ -181,26 +245,35 @@ python3 tools/prepare_assets.py \
 - 每语 5 张 iPhone 上架截图的 720px WebP；
 - 每语 2 张 Duo 的 900px WebP；
 - 每语 2 张 Watch 的 422×514 WebP；
-- 首页无标题 iPhone 裁切图（640 / 960px）与透明 Watch 卡片；
-- 1200×630 OG 图、favicon、PWA 图标。
+- Modii 首页无标题 iPhone 裁切图（640 / 960px）与透明 Watch 卡片；
+- Modii 1200×630 OG 图、favicon、PWA 图标。
 
-`tools/prepare_assets.py` 里的默认路径指向本机的 Modii 仓库，仅用于方便重跑；图片已在仓库中，正常构建不需要这些源文件。
+作品集图片：
 
-### 支持邮箱
+- `assets/img/apps/*.png`：从各 App 当前 App Store 条目下载的图标，已在网页中作为应用卡片图标使用；
+- `assets/img/favicon.svg`、`apple-touch-icon.png`：来自 `xiaoweidev-site` 的 X 品牌图标；
+- `assets/img/og/portfolio-en.jpg`、`portfolio-zh-hans.jpg`：作品集中英 OG 图。
 
-`tools/config.json` 的 `email` 统一控制支持按钮、联系邮箱、隐私/条款里的 `{email}` token 以及结构化数据外的页面文本。当前为 `knowtimefeeback@163.com`。
+`tools/prepare_assets.py` 只负责 Modii 图片，不重建作品集图标与 OG；替换这些文件后直接重新运行构建即可。
+
+### 联系邮箱
+
+- 作品集联系邮箱：`tools/hub.json` 的 `site.email`，当前为 `zhuangxiaowei_dev@163.com`。
+- Modii 支持邮箱：`tools/config.json` 的 `email`，当前为 `knowtimefeeback@163.com`；它同时控制 Modii 支持按钮、隐私/条款里的 `{email}` token 等页面文本。
 
 ## SEO 与实现
 
 - 每页独立 `<title>`、meta description、canonical 和唯一 H1。
-- `en` / `zh-Hans` / `zh-Hant` / `ja` 四种 hreflang，并设置 `x-default` 指向英文。
+- Modii：`en` / `zh-Hans` / `zh-Hant` / `ja` 四种 hreflang，`x-default` 指向英文。
+- 开发者作品集：`en` / `zh-Hans` 两种 hreflang，`x-default` 指向英文。
 - sitemap 同时为每个 URL 输出语言 alternate。
-- JSON-LD：`Organization`、`WebSite`、`SoftwareApplication`、`WebPage`、`BreadcrumbList`、`FAQPage`；指南再加 `Article`。
+- Modii JSON-LD：`Organization`、`WebSite`、`SoftwareApplication`、`WebPage`、`BreadcrumbList`、`FAQPage`；指南再加 `Article`。
+- 作品集 JSON-LD：`WebSite`、`Person`、`WebPage`、`ItemList`，其中按顺序列出 8 个 `SoftwareApplication`。
 - 不输出 `aggregateRating`、评论、虚构报价或优惠。
-- Open Graph 与 Twitter Card 使用每语 1200×630 图。
-- 根索引 `noindex`；404 `noindex`；两者都不进入 sitemap。
-- 页面无 JavaScript；语言菜单、移动菜单与 FAQ 使用原生 `<details>`。
-- 图片使用 WebP、显式宽高、首屏图片 eager、其余 lazy；不使用第三方请求。
+- Open Graph 与 Twitter Card 使用对应的 1200×630 分享图。
+- 根作品集与 Modii 页面均可收录；404 为 `noindex`。
+- 页面无 JavaScript；语言切换、Modii 移动菜单与 FAQ 使用原生 `<details>`。
+- Modii 图片使用 WebP；作品集使用 PNG 图标与原尺寸 OG JPG。图片均有显式宽高；作品集图标使用 lazy loading。
 - CSS 包含系统字体、响应式布局、减少动效支持与较完整的键盘焦点样式。
 - CSP、缓存与安全头在 `_headers`；`_redirects` 负责目录跳转。
 
@@ -216,7 +289,7 @@ python3 tools/prepare_assets.py \
 - 根 `_headers` / `_redirects` 会被 Cloudflare Pages 或 Workers Static Assets 识别。
 - 如果之后改用构建命令，使用 `python3 tools/build.py`；该脚本只依赖 Python 标准库。`tools/check_site.py` 与 `tools/prepare_assets.py` 不参与构建，无需在 Cloudflare 构建环境中安装它们的依赖。
 
-**本次没有操作 Cloudflare API、DNS 或项目设置。** `https://xiaoweidev.app` 域名由项目所有者接入；2026-12-29 首次推送后的 `Workers Builds: websitepages` 检查成功，正式域名已能返回站点。后续更换域名时仍需按上面的步骤更新配置文件并重新生成。
+**本次没有操作 Cloudflare API、DNS 或项目设置。** `https://xiaoweidev.app` 域名由项目所有者接入；`Workers Builds: websitepages` 检查已运行成功。后续更换域名时仍需按上面的步骤更新配置文件并重新生成。
 
 当前缓存策略：
 
@@ -233,26 +306,31 @@ python3 tools/check_site.py
 
 当前检查结果（2026-12-29）：
 
-- 58 个 HTML 文件：56 个本地化页面 + 根索引 + 404。
-- 2,880 个内部链接/资源引用，无缺失。
-- 101 张页面图片，均有 alt 与宽高。
-- 56 个 JSON-LD 块，类型完整。
-- 56 个 sitemap URL，每 URL 5 个 hreflang（含 x-default）。
-- 4 种语言的隐私/条款正文与 `legal.json` 逐段一致。
+- 59 个 HTML 文件：56 个 Modii 本地化页面 + 2 个作品集页面 + 404。
+- 2,928 个内部链接/资源引用，无缺失。
+- 119 张页面图片，均有 alt 与宽高。
+- 58 个 JSON-LD 块，类型完整。
+- 根 sitemap 有 2 个子 sitemap：`sitemap-hub.xml` 与 `modii/sitemap.xml`。
+- 作品集 sitemap：2 个 URL，各 3 个 hreflang。
+- Modii sitemap：56 个 URL，每 URL 5 个 hreflang（含 x-default）。
+- 4 种语言的 Modii 隐私/条款正文与 `legal.json` 逐段一致。
 - 每语唯一 title / description；无横向溢出（Chrome，390 / 768 / 1440 px 实测）。
+- 根作品集页检查：8 张应用卡片、正确目标、应用名称与 `hub.json` 一致、JSON-LD 应用数量一致。
 
 ## 已知待办
 
-- App Store Connect 里旧的 Support / Privacy 链接仍可能指向旧地址；可把 App Store 的 Support URL、Privacy Policy URL 和 Marketing URL 更新为：
+- App Store Connect 里旧的 Support / Privacy 链接仍可能指向旧地址；可把 Modii 的 Support URL、Privacy Policy URL 和 Marketing URL 更新为：
   - `https://xiaoweidev.app/modii/support/`
   - `https://xiaoweidev.app/modii/privacy/`
   - `https://xiaoweidev.app/modii/`
 - 在 Google Search Console 和 Bing Webmaster Tools 验证正式域名，并提交 `https://xiaoweidev.app/sitemap.xml`。
-- 目前指南为 2 篇；内容规划建议可继续增加到 2–4 篇，但新增页面需要先补关键词与内部链接。
+- 目前 Modii 指南为 2 篇；内容规划建议可继续增加到 2–4 篇，但新增页面需要先补关键词与内部链接。
+- 如果 `xiaoweidev.cn` 以同样内容继续在线，需要处理它与 `xiaoweidev.app` 作品集的重复内容关系。
 - 若未来加入分析、广告或客服工具，需要同步修改隐私声明、CSP 和相关 Cookie 行为。
 - Modii App 本身不在本仓库中；这里只负责官网内容。
 
 ## 联系
 
-支持与隐私问题：`knowtimefeeback@163.com`。<br>
+开发者 / 作品集：`zhuangxiaowei_dev@163.com`<br>
+Modii 支持与隐私：`knowtimefeeback@163.com`<br>
 App Store：[Modii](https://apps.apple.com/app/id6661028983)

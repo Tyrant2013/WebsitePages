@@ -1,8 +1,11 @@
-# Modii 官网 SEO 关键词与页面规划
+# Xiaowei Dev 作品集与 Modii 官网 SEO 关键词与页面规划
 
 规划日期：2026-12-29
 
-适用范围：`modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网，共 56 个本地化页面。
+适用范围：
+
+- 根域名 `xiaoweidev.app` 的中英双语开发者作品集（2 个页面）；
+- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（56 个本地化页面）。
 
 当前正式域名为 `https://xiaoweidev.app`，canonical、hreflang、OG URL、JSON-LD 和 sitemap 已按该域名生成。以后如果更换域名，修改 `tools/config.json` 的 `origin`，重新运行 `python3 tools/build.py` 和 `python3 tools/check_site.py`，再提交推送。
 
@@ -15,14 +18,17 @@
 1. 六个功能落地页分别对应一个独立主题和搜索意图，不互相替换，也不做“同一关键词多城市/多型号”的 doorway pages。
 2. 两个指南页承接信息型搜索，分别解释 HRV 和 recovery/readiness 的区别，再自然连接到产品页。
 3. 首页承接品牌词与“recovery + sleep + daily rhythm”这一类组合认知，并作为全站链接中枢。
-4. Pricing、Support、Privacy、Terms 不当作关键词页，主要承担转化、信任和合规功能。
-5. 四语不是英文页的机械复制：标题、H1、描述、FAQ 与正文按语言重写，但每个语言的页面职责、slug 和互链关系一致。
-6. 不写“best / 最好 / 第一 / 最高”等排名声明，因为当前没有可验证的第三方排名依据。也不写精确价格、评级、评论数、用户数或免费试用。
+4. 根域名是“开发者 + 应用作品集”的品牌页，承接 Xiaowei Zhuang 个人品牌与各 App 名称；它不替代各应用的 App Store 页面。
+5. Pricing、Support、Privacy、Terms 不当作关键词页，主要承担转化、信任和合规功能。
+6. 四语不是英文页的机械复制：标题、H1、描述、FAQ 与正文按语言重写，但每个语言的页面职责、slug 和互链关系一致。
+7. 不写“best / 最好 / 第一 / 最高”等排名声明，因为当前没有可验证的第三方排名依据。也不写精确价格、评级、评论数、用户数或免费试用。
 
 ## 2. 站点架构与搜索意图
 
 | 页面 | 英文 URL | 主要意图 | 页面承诺 |
 |---|---|---|---|
+| Developer portfolio | `/` | 开发者品牌 / 作品集 | Xiaowei 的独立应用作品集，导览 8 款应用 |
+| Developer portfolio (zh-Hans) | `/zh-hans/` | 中文开发者品牌 / 作品集 | 同一作品集的中文入口；应用名跟随当前中区商店 |
 | Home | `/modii/` | 品牌、组合认知 | 一天里的恢复、睡眠和小节奏，被安静地读成一个整体 |
 | Recovery tracker | `/modii/recovery-tracker/` | 商业调查 / 功能理解 | 一个恢复分数，以及分数背后的信号和当天行动提示 |
 | HRV tracker | `/modii/hrv-tracker/` | 商业调查 / 知识补充 | HRV 要与睡眠、静息心率和自身基线一起读 |
@@ -37,13 +43,21 @@
 | Support | `/modii/support/` | 导航 / 售后 | 邮箱、购买恢复、Apple Health 权限与常见问题 |
 | Privacy / Terms | `/modii/privacy/`、`/modii/terms/` | 信任 / 合规 | App 法务原文 + 网站自身说明 |
 
-根目录 `index.html` 是网站索引，`noindex`，不进入 sitemap，也不参与关键词排名。
+根作品集当前为 `index,follow`，并进入 `sitemap-hub.xml`；404 页面仍为 `noindex`。
 
 ## 3. 关键词映射
 
 以下关键词是“目标方向”，不是搜索量报告。真实搜索词和语言差异应在上线后通过 Search Console、Bing Webmaster Tools 和站点搜索数据再校正。
 
-### Home
+### Developer portfolio（根域名）
+
+- 主方向：Xiaowei Zhuang、Xiaowei Dev、indie iOS developer、iOS app portfolio、独立开发者、iOS 应用作品集、独立开发小站。
+- 应用词：Modii、TaSe、Music-list、HabitKit、HiFocos、PX Clock、MoAppDev、PickPix，以及中文名 TaSe记账、随手点点、HiFocus、破晓时钟、回声相册。
+- 页面事实：8 款应用卡片、每款当前名称与图标、App Store 链接、Modii 独立官网链接；中文页在可查到时使用中区商店品牌名。
+- 内容边界：只列当前有效且可核实的 App；MoTip 的 App Store 页面 404，因此不列入，也不在结构化数据中出现。
+- 结构化数据：`WebSite` + `Person` + `WebPage` + 带 8 个 `SoftwareApplication` 的 `ItemList`。
+
+### Home（Modii）
 
 - 品牌词：`Modii`、`Modii app`、`Modii recovery`、`Modii Apple Watch`。
 - 组合方向：recovery and sleep app、daily health rhythm、Apple Health daily readiness。
@@ -140,7 +154,9 @@
 
 当前内部链接路径：
 
-- 全站 header：Features（首页功能区）、Guides、Pricing、Support。
+- 根作品集：顶部导航的 Apps / Modii / Contact；Modii 深绿色卡片指向 `/modii/`（中文页指向 `/modii/zh-hans/`）；其余卡片指向 App Store；中文/英文切换。
+- 根作品集与 Modii 之间目前是作品集 → Modii 的单向入口；未来如果希望从 Modii 页面回到作品集，可在 Modii 全站导航增加 “Studio” 链接。
+- Modii 全站 header：Features（首页功能区）、Guides、Pricing、Support。
 - 全站 footer：6 个功能页、Guides、Pricing、Support、App Store、Privacy、Terms。
 - 首页功能卡片：分别指向 6 个功能页。
 - 首页 FAQ、Pro 区块、隐私区块：分别指向 Pricing、Privacy 等信任页面。
@@ -152,18 +168,19 @@
 
 ## 6. 页面与结构化数据
 
-56 个页面均已输出：
+Modii 的 56 个页面与根作品集的 2 个页面均已输出：
 
 - 唯一 `<title>` 与 meta description；
 - 单一 H1，以及按内容层级组织的 H2/H3；
 - 自引用 canonical；
-- 4 个语言 alternate + `x-default`；
-- WebPage / Organization / WebSite / SoftwareApplication 基础结构化数据；
+- Modii：4 个语言 alternate + `x-default`；作品集：`en`、`zh-Hans` + `x-default`；
+- Modii 页面：WebPage / Organization / WebSite / SoftwareApplication 基础结构化数据；
+- 作品集：WebSite / Person / WebPage / ItemList（8 个 SoftwareApplication）；
 - 有 FAQ 的页面输出 FAQPage；
-- 面包屑 URL、BreadcrumbList；
+- 面包屑 URL、BreadcrumbList（Modii）；作品集通过顶部导航与卡片链接导览；
 - 指南页额外输出 Article，带发布日期与修改日期；
-- 图片有本地化 alt、显式宽高；
-- sitemap 中的每个 URL 包含 5 个 alternate。
+- 图片有 alt、显式宽高；
+- Modii sitemap 每个 URL 包含 5 个 alternate；作品集每个 URL 包含 3 个。
 
 有意不输出：
 
@@ -174,10 +191,11 @@
 
 ## 7. 技术 SEO 与索引
 
-- 英文站为默认 `/modii/`；简体 `/modii/zh-hans/`；繁體 `/modii/zh-hant/`；日文 `/modii/ja/`。
+- Modii 英文站为 `/modii/`；简体 `/modii/zh-hans/`；繁體 `/modii/zh-hant/`；日文 `/modii/ja/`。
+- 根作品集：英文 `/`，简体 `/zh-hans/`。
 - 每种语言自引用 canonical，不同语言通过 hreflang 互指，`x-default` 指英文。
-- `modii/sitemap.xml` 有 56 个 URL；根 `sitemap.xml` 是索引；根 `robots.txt` 指向根索引。
-- 根索引和 404 不进入 sitemap，且标记 `noindex`。
+- `modii/sitemap.xml` 有 56 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含这两份子 sitemap 的索引；根 `robots.txt` 指向根索引。
+- 404 不进入 sitemap，且标记 `noindex`；作品集的两个页面均可收录。
 - 未设置基于 IP 或浏览器语言的强制跳转；语言切换由用户选择。
 - 页面默认不加载 JavaScript；不依赖客户端渲染。内容在 HTML 源码中即可读取。
 - 站点无广告/分析 Cookie；隐私声明已说明托管服务商可能处理普通技术日志。
@@ -193,6 +211,8 @@
 - 不在网站正文重新发明法务条款；Privacy / Terms 的 App 部分来自源码提取并逐段校验。
 - 不用同一个模板批量生成不同关键词页面。六个功能页在 H1、主体段落、FAQ、截图组合与数据信号上均不同。
 - 不在 Page title、H1、FAQ 或正文中强行重复主关键词；以解释清楚问题为先。
+- 作品集只使用当前有效的 App Store 名称与链接；MoTip 因商店页 404 移除。名称、价格和可用地区会变化，更新前重新核对。
+- 如果 `xiaoweidev.cn` 继续以相同语言内容在线，需要决定两个域名的 canonical / 301 或跨域整合，避免重复作品集互相竞争。
 
 ## 9. 上线检查清单
 
@@ -205,7 +225,7 @@
 - [x] 提交并推送 `main`。
 - [x] 已接入 `https://xiaoweidev.app`；在 Cloudflare 的 `websitepages` 项目确认生产分支与构建输出目录。
 - [ ] 打开生产域名，检查 `view-source:` 中 canonical、hreflang、OG URL 已经是正式域名。
-- [ ] 访问 `/robots.txt`、`/sitemap.xml`、`/modii/sitemap.xml`，确认地址与内容正确。
+- [ ] 访问 `/robots.txt`、`/sitemap.xml`、`/sitemap-hub.xml`、`/modii/sitemap.xml`，确认地址与内容正确。
 
 ### 发布后
 

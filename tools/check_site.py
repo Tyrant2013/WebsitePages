@@ -14,6 +14,7 @@ from lxml import etree, html
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "tools" / "config.json").read_text(encoding="utf-8"))
 LEGAL = json.loads((ROOT / "tools" / "legal" / "legal.json").read_text(encoding="utf-8"))
+HUB = json.loads((ROOT / "tools" / "hub.json").read_text(encoding="utf-8"))
 ORIGIN = CONFIG["origin"].rstrip("/")
 BASE_PATH = CONFIG["base_path"]
 if not BASE_PATH.startswith("/"):
@@ -88,9 +89,11 @@ def expected_url(locale: str, slug: str) -> str:
     return f"{ORIGIN}{BASE_PATH}{prefix}{tail}"
 
 
-html_files = sorted((ROOT / "modii").rglob("index.html")) + [ROOT / "index.html", ROOT / "404.html"]
-if len(html_files) != 58:
-    err(f"expected 58 HTML files (56 localized pages + root index + 404), found {len(html_files)}")
+html_files = sorted((ROOT / "modii").rglob("index.html")) + [ROOT / "index.html", ROOT / "zh-hans" / "index.html", ROOT / "404.html"]
+if len(html_files) != 59:
+    err(f"expected 59 HTML files (56 Modii pages + 2 portfolio pages + 404), found {len(html_files)}")
+
+PORTFOLIO_PATHS = {ROOT / "index.html": "en", ROOT / "zh-hans" / "index.html": "zh-hans"}
 
 parsed: dict[Path, html.HtmlElement] = {}
 ids: dict[Path, set[str]] = {}
@@ -127,7 +130,10 @@ for path in html_files:
     body_class = " ".join(doc.xpath("//body/@class"))
     kind_match = re.search(r"page--([a-z_]+)", body_class)
     kind = kind_match.group(1) if kind_match else "root"
-    if path.parent == ROOT:
+    if path in PORTFOLIO_PATHS:
+        kind = "portfolio"
+        page_locale = PORTFOLIO_PATHS[path]
+    elif path == ROOT / "404.html":
         kind = "root"
 
     # Required metadata.
@@ -212,6 +218,66 @@ for path in html_files:
             err(f"{rel}: missing final app CTA")
         if not doc.xpath("//*[@class='skip-link']"):
             err(f"{rel}: missing skip link")
+    if kind == "portfolio":
+        expected_lang = {"en": "en", "zh-hans": "zh-Hans"}[page_locale]
+        expected_home = ORIGIN + ("/" if page_locale == "en" else "/zh-hans/")
+        if lang != expected_lang:
+            err(f"{rel}: portfolio html lang is {lang}, expected {expected_lang}")
+        canonical_nodes = doc.xpath("//link[@rel='canonical']")
+        if len(canonical_nodes) != 1 or canonical_nodes[0].get("href") != expected_home:
+            err(f"{rel}: portfolio canonical is wrong")
+        robots = " ".join(doc.xpath("//meta[@name='robots']/@content"))
+        if "noindex" in robots or "index" not in robots:
+            err(f"{rel}: portfolio page should be indexable")
+        if doc.xpath("//meta[@property='og:url']/@content") != [expected_home]:
+            err(f"{rel}: portfolio og:url does not match canonical")
+        og_images = doc.xpath("//meta[@property='og:image']/@content")
+        if len(og_images) != 1 or not og_images[0].startswith(ORIGIN + "/assets/"):
+            err(f"{rel}: portfolio og:image is missing or has the wrong base")
+        elif not (ROOT / unquote(urlsplit(og_images[0]).path).lstrip("/")).exists():
+            err(f"{rel}: portfolio og:image file is missing")
+        if title_nodes and doc.xpath("//title/text()")[0].strip() != HUB["site"]["title"][page_locale]:
+            err(f"{rel}: portfolio title does not match hub.json")
+        if desc_nodes and desc_nodes[0].strip() != HUB["site"]["description"][page_locale]:
+            err(f"{rel}: portfolio description does not match hub.json")
+        alternates = {
+            link.get("hreflang"): link.get("href")
+            for link in doc.xpath("//link[@rel='alternate'][@hreflang]")
+        }
+        expected_alternates = {
+            "en": ORIGIN + "/",
+            "zh-Hans": ORIGIN + "/zh-hans/",
+            "x-default": ORIGIN + "/",
+        }
+        if alternates != expected_alternates:
+            err(f"{rel}: portfolio hreflang mapping is wrong")
+        if not doc.xpath("//*[@class='studio-skip']"):
+            err(f"{rel}: portfolio page has no skip link")
+        if not doc.xpath("//link[@rel='stylesheet'][contains(@href,'/assets/hub.css')]"):
+            err(f"{rel}: portfolio page does not load hub.css")
+        if not doc.xpath("//link[@rel='stylesheet'][contains(@href,'/assets/hub-apps.css')]"):
+            err(f"{rel}: portfolio page does not load generated hub-apps.css")
+        cards = doc.xpath("//*[contains(concat(' ', normalize-space(@class), ' '), ' app-card ')]")
+        if len(cards) != len(HUB["apps"]):
+            err(f"{rel}: portfolio shows {len(cards)} app cards, expected {len(HUB['apps'])}")
+        for card, app in zip(cards, HUB["apps"]):
+            links = card.xpath(".//a[contains(concat(' ', normalize-space(@class), ' '), ' app-card__link ')]")
+            expected_href = app["localPath"][page_locale] if app.get("localPath") else app["storeUrl"]
+            if len(links) != 1 or links[0].get("href") != expected_href:
+                err(f"{rel}: wrong destination for app {app['id']}")
+                continue
+            if app.get("localPath"):
+                if links[0].get("target") is not None:
+                    err(f"{rel}: internal Modii card should not open a new tab")
+            else:
+                rels = set((links[0].get("rel") or "").split())
+                if links[0].get("target") != "_blank" or not {"noopener", "noreferrer"} <= rels:
+                    err(f"{rel}: external App Store card {app['id']} needs a safe new-tab link")
+            names = [name.strip() for name in card.xpath(".//h3[contains(@class,'app-card__name')]/text()")]
+            if names != [app["name"][page_locale]]:
+                err(f"{rel}: app card name mismatch for {app['id']}: {names}")
+        if not doc.xpath("//a[contains(@href,'/modii/')]"):
+            err(f"{rel}: portfolio does not link to Modii")
     if kind == "guide":
         if not doc.xpath("//*[@class='article-body']"):
             err(f"{rel}: guide has no article body")
@@ -250,15 +316,26 @@ for path in html_files:
                 jsonld_count += 1
                 graph = data.get("@graph", [])
                 types = [node.get("@type") for node in graph]
-                for required in ("Organization", "WebSite", "SoftwareApplication", "WebPage"):
-                    if required not in types:
-                        err(f"{rel}: JSON-LD missing {required}")
-                if kind == "guide" and "Article" not in types:
-                    err(f"{rel}: guide JSON-LD missing Article")
-                if kind not in ("home",) and "BreadcrumbList" not in types:
-                    err(f"{rel}: JSON-LD missing BreadcrumbList")
-                if doc.xpath("//*[@class='faq-item']") and "FAQPage" not in types:
-                    err(f"{rel}: FAQ page missing FAQPage JSON-LD")
+                if kind == "portfolio":
+                    for required in ("WebSite", "Person", "WebPage", "ItemList"):
+                        if required not in types:
+                            err(f"{rel}: portfolio JSON-LD missing {required}")
+                    item_list = next((node for node in graph if node.get("@type") == "ItemList"), None)
+                    if item_list is not None:
+                        if len(item_list.get("itemListElement", [])) != len(HUB["apps"]):
+                            err(f"{rel}: portfolio JSON-LD app count does not match hub.json")
+                        if item_list.get("numberOfItems") != len(HUB["apps"]):
+                            err(f"{rel}: portfolio JSON-LD numberOfItems is wrong")
+                else:
+                    for required in ("Organization", "WebSite", "SoftwareApplication", "WebPage"):
+                        if required not in types:
+                            err(f"{rel}: JSON-LD missing {required}")
+                    if kind == "guide" and "Article" not in types:
+                        err(f"{rel}: guide JSON-LD missing Article")
+                    if kind not in ("home",) and "BreadcrumbList" not in types:
+                        err(f"{rel}: JSON-LD missing BreadcrumbList")
+                    if doc.xpath("//*[@class='faq-item']") and "FAQPage" not in types:
+                        err(f"{rel}: FAQ page missing FAQPage JSON-LD")
                 if "aggregateRating" in json.dumps(data, ensure_ascii=False):
                     err(f"{rel}: unexpected aggregateRating in JSON-LD")
             except Exception as exc:
@@ -358,19 +435,45 @@ if not root_robots.exists() or f"Sitemap: {ORIGIN}/sitemap.xml" not in root_robo
 root_index = ROOT / "index.html"
 if root_index.exists():
     root_doc = html.fromstring(root_index.read_text(encoding="utf-8"))
-    if "noindex" not in " ".join(root_doc.xpath("//meta[@name='robots']/@content")):
-        err("root index should be noindex")
+    robots = " ".join(root_doc.xpath("//meta[@name='robots']/@content"))
+    if "noindex" in robots or "index" not in robots:
+        err("portfolio root should be indexable")
     if not root_doc.xpath("//a[contains(@href, '/modii/')]"):
-        err("root index does not link to Modii")
+        err("portfolio root does not link to Modii")
+    if not root_doc.xpath("//a[@href='/zh-hans/']"):
+        err("portfolio root does not link to its Chinese version")
 root_sitemap = ROOT / "sitemap.xml"
 if not root_sitemap.exists():
     err("missing root sitemap.xml")
 else:
     tree = etree.parse(str(root_sitemap))
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    if len(tree.findall("s:sitemap", ns)) != 1:
-        err("root sitemap should contain exactly one child sitemap")
-for required in ("404.html", "_headers", "_redirects", "modii/site.webmanifest", "modii/assets/css/site.css"):
+    children = tree.findall("s:sitemap", ns)
+    child_locs = {child.findtext("s:loc", namespaces=ns) for child in children}
+    expected_children = {ORIGIN + "/sitemap-hub.xml", ORIGIN + "/modii/sitemap.xml"}
+    if len(children) != 2 or child_locs != expected_children:
+        err(f"root sitemap children should be {sorted(expected_children)}, found {sorted(child_locs)}")
+
+hub_sitemap_path = ROOT / "sitemap-hub.xml"
+if not hub_sitemap_path.exists():
+    err("missing sitemap-hub.xml")
+else:
+    tree = etree.parse(str(hub_sitemap_path))
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "x": "http://www.w3.org/1999/xhtml"}
+    hub_urls = tree.findall("s:url", ns)
+    if len(hub_urls) != 2:
+        err(f"hub sitemap: expected 2 URLs, found {len(hub_urls)}")
+    hub_locs = {item.findtext("s:loc", namespaces=ns) for item in hub_urls}
+    if hub_locs != {ORIGIN + "/", ORIGIN + "/zh-hans/"}:
+        err(f"hub sitemap has unexpected URLs: {sorted(hub_locs)}")
+    for item in hub_urls:
+        if len(item.findall("x:link", ns)) != 3:
+            err(f"hub sitemap: {item.findtext('s:loc', namespaces=ns)} should have 3 language alternates")
+
+for required in (
+    "404.html", "_headers", "_redirects", "sitemap-hub.xml", "assets/hub.css",
+    "assets/hub-apps.css", "modii/site.webmanifest", "modii/assets/css/site.css",
+):
     if not (ROOT / required).exists():
         err(f"missing root file: {required}")
 
