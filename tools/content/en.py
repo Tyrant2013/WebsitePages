@@ -41,7 +41,7 @@ UI = {
     "final_eyebrow": "A quieter way to begin",
     "final_title": "Read your body a little better.",
     "final_text": "Download Modii on the App Store. Start with one number, then let the day unfold at its own pace.",
-    "app_description": "A quiet health and fitness app for recovery, sleep and daily rhythm on iPhone and Apple Watch, using signals from Apple Health.",
+    "app_description": "A quiet health and fitness app for recovery, sleep and daily rhythm on iPhone and Apple Watch, using HRV, resting heart rate and sleep signals from Apple Health.",
     "guides_label": "Guides",
     "support_label": "Support",
     "pricing_label": "Modii Pro",
@@ -349,6 +349,10 @@ PAGES["hrv-tracker"] = {
         {
             "q": "Can I see HRV over a longer period?",
             "a": "Insights shows seven days. Modii Pro extends the view to 30, 90 and 365 days, along with a longer personal baseline and advanced night-time vitals.",
+        },
+        {
+            "q": "Is there a slower introduction to HRV?",
+            "a": "Yes. Read [HRV, read slowly](page:reading-hrv) in the Modii Vlog for a gentler, story-led introduction to the signal and how Modii shows it.",
         },
     ],
     "related": ["recovery-tracker", "readiness-score", "what-is-hrv"],
@@ -879,6 +883,7 @@ PAGES["vlog"] = {
         "title": "A number becomes a sentence.",
         "text": "Modii reads HRV, sleep and resting heart rate as one calm daily picture. Download it on the App Store and read your own rhythm.",
     },
+    "related": ["hrv-tracker", "recovery-tracker", "what-is-hrv"],
 }
 
 PAGES["reading-hrv"] = {
@@ -937,7 +942,7 @@ PAGES["reading-hrv"] = {
             "h2": "HRV is one voice, not the whole conversation.",
             "paragraphs": [
                 "HRV becomes more useful beside sleep and resting heart rate. A lower reading after a short night means something different from the same reading after a full one. And a higher reading in a demanding week is no reason to dismiss how tired you feel.",
-                "That is why Modii does not turn HRV into a grade. It lets HRV contribute to the daily Recovery picture, and lets sleep, resting heart rate and your own sense of the day supply the rest of the sentence. The aim is a calmer decision about today, not a score to chase.",
+                "That is why Modii does not turn HRV into a grade. It lets HRV contribute to the [daily Recovery picture](page:recovery-tracker), and lets sleep, resting heart rate and your own sense of the day supply the rest of the sentence. The aim is a calmer decision about today, not a score to chase.",
             ],
             "bullets": [
                 "Measure in similar conditions where you can — overnight or on waking, for example.",
@@ -950,11 +955,40 @@ PAGES["reading-hrv"] = {
             "eyebrow": "Inside Modii",
             "h2": "See your HRV. Then read the whole day.",
             "paragraphs": [
-                "Modii can show this data. Once you allow access to Apple Health, today's HRV appears on the Today screen beside resting heart rate and sleep, as part of the daily Recovery picture. Open Recovery to read it against your recent rhythm instead of as an isolated number.",
+                "Modii can show this data. Once you allow access to Apple Health, today's HRV appears on the Today screen beside resting heart rate and sleep, as part of the daily Recovery picture. Open Recovery to read it against your recent rhythm instead of as an isolated number. You can see the product view of that idea on the [HRV tracker page](page:hrv-tracker).",
                 "When you want to look a little further, HRV becomes a clue for noticing change. Not to chase a higher value, but to understand what is happening between rest, effort and the rest of your life.",
             ],
         },
     ],
+    "keywords": [
+        "HRV",
+        "heart rate variability",
+        "HRV tracker",
+        "recovery",
+        "personal baseline",
+        "sleep",
+        "Apple Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "What is HRV in simple terms?",
+            "a": "HRV is the small variation in the time between heartbeats. It is not heart rate, and it is not a grade. It reflects how the autonomic nervous system is adjusting to the moment.",
+        },
+        {
+            "q": "Where can I see HRV in Modii?",
+            "a": "With access to Apple Health, Modii shows HRV on the Today screen beside resting heart rate and sleep. Open Recovery to read it against your recent rhythm; it also contributes to the daily Recovery score.",
+        },
+        {
+            "q": "Is a higher HRV always better?",
+            "a": "No. One number is rarely a verdict. Your own range over time, alongside sleep, training, stress and how you feel, is more useful than chasing a higher value.",
+        },
+        {
+            "q": "Does Modii diagnose anything from HRV?",
+            "a": "No. Modii is a wellness tool, not a medical device. It helps you notice patterns; speak with a qualified professional about any health concern.",
+        },
+    ],
+    "related": ["hrv-tracker", "what-is-hrv", "recovery-tracker"],
     "final": {
         "eyebrow": "Modii · HRV",
         "title": "Start with your HRV.\nStay for the context.",

@@ -159,6 +159,7 @@
 - Vlog hub：`/modii/vlog/`，四语同 slug；页面展示按时间排列的 Vlog 列表，导航、面包屑与页脚均可达。
 - 首篇：`/modii/vlog/reading-hrv/`，标题为 *慢读 HRV：心跳之间，身体在说什么*。它与 `guides/what-is-hrv/` 分工不同：指南是参考资料，Vlog 用更慢的第一人称阅读视角，把 HRV 放回睡眠、用力与日常情境。
 - 文章结尾明确说明 Modii 可以查看 HRV（在「今天」页与恢复详情中），随后进入带 App Store 下载按钮的结尾区块。图中与页面都不写医疗诊断结论。
+- SEO 结构：文章正文用描述性锚文本链接到 `hrv-tracker` 与 `recovery-tracker`，下方有 FAQ 与相关阅读；`hrv-tracker` 的 FAQ 再回链文章。文章输出 `BlogPosting`（`about` 指向 Modii 应用、带 `keywords`）和 `FAQPage`，列表页也增加相关阅读入口。
 - 以后新增 Vlog 时，在四语内容模块中增加 `vlog_post` 页面、更新 `PAGE_META`，列表会自动按 `VLOG_POST_KEYS` 生成。
 
 ## 5. 内部链接设计
@@ -174,6 +175,7 @@
 - 每个功能页底部有 3 个相关页面卡片，包含 HRV、Readiness、Trends、Sleep、Goals 及指南之间的交叉链接。
 - 每篇指南有目录、3 个相关页面卡片、指南 hub 面包屑和全站 footer。
 - Vlog hub 展示 Vlog 列表与首篇内容卡片；Vlog 文章有目录、面包屑、健康提示与结尾 App Store CTA。
+- 主题集群：Vlog 文章正文 → HRV tracker / Recovery tracker；HRV tracker FAQ → Vlog 文章；全站导航与页脚 → Vlog hub。既有信息型入口，也有商业调查入口。
 - 注意：相关卡片和功能卡片是“补充路径”，正文仍然必须独立回答本页问题，不能只靠链接堆词。
 
 当前锚文本是描述性的，避免全站重复同一个 “click here”。四语各自本地化，不把英文页的导航词直接复制到中日文页面。
@@ -187,10 +189,11 @@ Modii 的 64 个页面与根作品集的 2 个页面均已输出：
 - 自引用 canonical；
 - Modii：4 个语言 alternate + `x-default`；作品集：`en`、`zh-Hans` + `x-default`；
 - Modii 页面：WebPage / Organization / WebSite / SoftwareApplication 基础结构化数据；
+- Modii 的 `SoftwareApplication` 带 `featureList`（Recovery、HRV、Sleep、Readiness、Insights、Daily goals）；`app_description` 同时写清 HRV、静息心率与睡眠，让应用实体与健康主题在站内多处一致出现；
 - 作品集：WebSite / Person / WebPage / ItemList（8 个 SoftwareApplication）；
 - 有 FAQ 的页面输出 FAQPage；
 - 面包屑 URL、BreadcrumbList（Modii）；作品集通过顶部导航与卡片链接导览；
-- 指南页额外输出 Article，Vlog 文章额外输出 BlogPosting，均带发布日期与修改日期；
+- 指南页额外输出 Article，Vlog 文章额外输出 BlogPosting（`about` 指向 Modii 应用、带 `keywords`），均带发布日期与修改日期；
 - 图片有 alt、显式宽高；
 - Modii sitemap 每个 URL 包含 5 个 alternate；作品集每个 URL 包含 3 个。
 
@@ -223,6 +226,7 @@ Modii 的 64 个页面与根作品集的 2 个页面均已输出：
 - 不写固定价格、折扣、免费试用或“限时”；价格与条款始终交给 App Store 购买页。
 - 不在网站正文重新发明法务条款；Privacy / Terms 的 App 部分来自源码提取并逐段校验。
 - 不用同一个模板批量生成不同关键词页面。六个功能页在 H1、主体段落、FAQ、截图组合与数据信号上均不同。
+- 与 Modii 的关联通过真实的正文、FAQ 和产品功能发生，不用隐藏文字、关键词堆砌或无关的站群链接；Vlog 文章也保留「不是医疗设备」的边界说明。
 - 不在 Page title、H1、FAQ 或正文中强行重复主关键词；以解释清楚问题为先。
 - 作品集只使用当前有效的 App Store 名称与链接；MoTip 因商店页 404 移除。名称、价格和可用地区会变化，更新前重新核对。
 - 如果 `xiaoweidev.cn` 继续以相同语言内容在线，需要决定两个域名的 canonical / 301 或跨域整合，避免重复作品集互相竞争。

@@ -405,6 +405,20 @@ for path in html_files:
                         err(f"{rel}: JSON-LD missing BreadcrumbList")
                     if doc.xpath("//*[@class='faq-item']") and "FAQPage" not in types:
                         err(f"{rel}: FAQ page missing FAQPage JSON-LD")
+                    if spec and spec["id"] == "modii":
+                        app_node = next((node for node in graph if node.get("@type") == "SoftwareApplication"), {})
+                        if "HRV" not in app_node.get("featureList", []):
+                            err(f"{rel}: SoftwareApplication featureList does not connect Modii with HRV")
+                        if kind == "vlog_post":
+                            article_node = next((node for node in graph if node.get("@type") == "BlogPosting"), {})
+                            if article_node.get("about", {}).get("@id") != ORIGIN + BASE_PATH + "#app":
+                                err(f"{rel}: Vlog article is not connected to the Modii app in JSON-LD")
+                            if not article_node.get("keywords"):
+                                err(f"{rel}: Vlog article JSON-LD has no keywords")
+                            article_links = doc.xpath("//article[contains(@class,'article-body')]//a/@href")
+                            for slug in ("hrv-tracker", "recovery-tracker"):
+                                if not any(f"/{slug}/" in href for href in article_links):
+                                    err(f"{rel}: Vlog article does not link to {slug}")
                 if "aggregateRating" in json.dumps(data, ensure_ascii=False):
                     err(f"{rel}: unexpected aggregateRating in JSON-LD")
             except Exception as exc:

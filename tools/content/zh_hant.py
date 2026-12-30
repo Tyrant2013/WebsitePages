@@ -41,7 +41,7 @@ UI = {
     "final_eyebrow": "更安靜的開始方式",
     "final_title": "更懂自己的身體一點。",
     "final_text": "在 App Store 下載 Modii。從一個數字開始，再讓一天依自己的節奏展開。",
-    "app_description": "一款安靜的健康與體適能 App，在 iPhone 與 Apple Watch 上呈現恢復度、睡眠與日常節奏，訊號來自 Apple 健康。",
+    "app_description": "一款安靜的健康與體適能 App，在 iPhone 與 Apple Watch 上呈現恢復度、睡眠與日常節奏，訊號來自 Apple 健康中的 HRV、靜息心率與睡眠等資料。",
     "guides_label": "指南",
     "support_label": "支援",
     "pricing_label": "Modii Pro",
@@ -349,6 +349,10 @@ PAGES["hrv-tracker"] = {
         {
             "q": "我可以查看更長期的 HRV 嗎？",
             "a": "「洞察」顯示七天。Modii Pro 將視野延伸至 30、90 與 365 天，並提供更長期的個人基準與進階夜間生命徵象。",
+        },
+        {
+            "q": "有沒有更慢一點的 HRV 入門？",
+            "a": "有。可以讀 Vlog 裡的[慢讀 HRV](page:reading-hrv)，從心跳之間的變化讀起，再看 Modii 如何呈現它。",
         },
     ],
     "related": ["recovery-tracker", "readiness-score", "what-is-hrv"],
@@ -879,6 +883,7 @@ PAGES["vlog"] = {
         "title": "數字，才會更像一句話。",
         "text": "Modii 把 HRV、睡眠與靜息心率放在同一張日常圖景裡。在 App Store 下載 Modii，讀一讀自己的節奏。",
     },
+    "related": ["hrv-tracker", "recovery-tracker", "what-is-hrv"],
 }
 
 PAGES["reading-hrv"] = {
@@ -937,7 +942,7 @@ PAGES["reading-hrv"] = {
             "h2": "HRV 是一個聲部，不是整段對話。",
             "paragraphs": [
                 "當 HRV 和睡眠、靜息心率放在一起，它會變得更有用。一夜沒睡好之後的較低讀數，和睡得很充足之後同樣的讀數，意思並不相同；反過來，在辛苦的一週裡看到更高的 HRV，也不需要因此否定自己的疲憊。",
-                "所以 Modii 沒有把 HRV 變成一個等級。它讓 HRV 參與每日恢復度的構成，再由睡眠、靜息心率與你的感受補上剩下的那句話。目標不是給今天打分，而是更平靜地決定今天該怎麼過。",
+                "所以 Modii 沒有把 HRV 變成一個等級。它讓 HRV 參與[每日恢復度](page:recovery-tracker)的構成，再由睡眠、靜息心率與你的感受補上剩下的那句話。目標不是給今天打分，而是更平靜地決定今天該怎麼過。",
             ],
             "bullets": [
                 "盡量在相近的條件下測量，例如夜間或剛醒來時。",
@@ -950,11 +955,41 @@ PAGES["reading-hrv"] = {
             "eyebrow": "在 Modii 裡",
             "h2": "看看你的 HRV，再讀回一整天。",
             "paragraphs": [
-                "Modii 可以查看這個資料。允許 Modii 讀取 Apple 健康後，今天的 HRV 會和靜息心率、睡眠一起出現在「今天」頁，作為每日恢復圖景的一部分。點開恢復詳情，你還能把它放回自己的近期節奏裡，而不是只盯著一個孤立的數字。",
+                "Modii 可以查看這個資料。允許 Modii 讀取 Apple 健康後，今天的 HRV 會和靜息心率、睡眠一起出現在「今天」頁，作為每日恢復圖景的一部分。點開恢復詳情，你還能把它放回自己的近期節奏裡，而不是只盯著一個孤立的數字。你也可以從產品角度了解 Modii 的 [HRV 追蹤](page:hrv-tracker)。",
                 "當你願意看得更長一點，HRV 也會成為觀察自己變化的一條線索：不是為了追一個更高的值，而是為了看懂休息、用力與生活之間，正在發生什麼。",
             ],
         },
     ],
+    "keywords": [
+        "HRV",
+        "心率變異性",
+        "HRV 追蹤",
+        "恢復度",
+        "個人基線",
+        "靜息心率",
+        "睡眠",
+        "Apple 健康",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "HRV 用一句話怎麼說？",
+            "a": "HRV 是心率變異性，描述每一次心跳之間時間的細微變化。它不是心率，也不是一份健康評分；它與自律神經系統如何適應當下狀態有關。",
+        },
+        {
+            "q": "在 Modii 裡哪裡可以查看 HRV？",
+            "a": "允許讀取 Apple 健康後，「今天」頁會把 HRV 與靜息心率、睡眠放在一起；點開恢復詳情，可以看到它與近期節奏的關係，HRV 也參與每日恢復度的構成。",
+        },
+        {
+            "q": "HRV 越高越好嗎？",
+            "a": "不一定。單次數字很少能給出結論；比起追求更高的數值，自己的近期範圍、睡眠、訓練、壓力和感受通常更有參考價值。",
+        },
+        {
+            "q": "Modii 會用 HRV 診斷疾病嗎？",
+            "a": "不會。Modii 是健康與日常節奏工具，不是醫療器材；它用來幫助你留意自己的規律。如有健康疑慮，請諮詢合格的專業人士。",
+        },
+    ],
+    "related": ["hrv-tracker", "what-is-hrv", "recovery-tracker"],
     "final": {
         "eyebrow": "Modii · HRV",
         "title": "看見你的 HRV，\n也看見它所處的節奏。",

@@ -125,6 +125,13 @@ def inline(text: str, line_breaks: bool = False) -> str:
     value = esc(text)
     value = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", value)
     value = email_link(value)
+    def page_link(match: re.Match[str]) -> str:
+        label, key = match.group(1), match.group(2)
+        meta = META_BY_KEY.get(key)
+        if meta is None:
+            return match.group(0)
+        return f'<a href="{esc(locale_path(CURRENT_LOCALE, meta["slug"]))}">{label}</a>'
+    value = re.sub(r"\[([^\]\n]+)\]\(page:([a-z0-9-]+)\)", page_link, value)
     if line_breaks:
         value = value.replace("\n", "<br>")
     return value
@@ -303,6 +310,10 @@ def schema(locale_id: str, meta: dict, page: dict, kind: str) -> str:
             "operatingSystem": "iOS, watchOS",
             "inLanguage": locale_lang(locale_id),
             "description": ui["app_description"],
+            "featureList": [
+                plain(PAGES_BY_LOCALE[locale_id][key].get("nav_label", PAGES_BY_LOCALE[locale_id][key]["h1"]))
+                for key in LANDING_KEYS
+            ],
             "image": {"@type": "ImageObject", "url": og_image, "width": 1200, "height": 630},
             "publisher": {"@id": org_id},
         },
@@ -326,23 +337,25 @@ def schema(locale_id: str, meta: dict, page: dict, kind: str) -> str:
         webpage["mainEntity"] = {"@id": canonical + "#article"}
     graph.append(webpage)
     if article:
-        graph.append(
-            {
-                "@type": article_type,
-                "@id": canonical + "#article",
-                "headline": plain(page["h1"]),
-                "description": page["description"],
-                "inLanguage": locale_lang(locale_id),
-                "datePublished": page["published"],
-                "dateModified": page["updated"],
-                "author": {"@id": org_id},
-                "publisher": {"@id": org_id},
-                "image": {"@type": "ImageObject", "url": og_image, "width": 1200, "height": 630},
-                "mainEntityOfPage": {"@id": page_id},
-                "isPartOf": {"@id": site_id},
-                "articleSection": ui["nav_vlog"] if kind == "vlog_post" else ui["guides_label"],
-            }
-        )
+        article_node = {
+            "@type": article_type,
+            "@id": canonical + "#article",
+            "headline": plain(page["h1"]),
+            "description": page["description"],
+            "inLanguage": locale_lang(locale_id),
+            "datePublished": page["published"],
+            "dateModified": page["updated"],
+            "author": {"@id": org_id},
+            "publisher": {"@id": org_id},
+            "image": {"@type": "ImageObject", "url": og_image, "width": 1200, "height": 630},
+            "mainEntityOfPage": {"@id": page_id},
+            "isPartOf": {"@id": site_id},
+            "about": {"@id": app_id},
+            "articleSection": ui["nav_vlog"] if kind == "vlog_post" else ui["guides_label"],
+        }
+        if page.get("keywords"):
+            article_node["keywords"] = ", ".join(page["keywords"])
+        graph.append(article_node)
     if crumbs:
         graph.append(
             {
@@ -1115,7 +1128,14 @@ def render_vlog_hub(locale_id: str, meta: dict, page: dict) -> str:
         f'<ol class="vlog-list">{cards}</ol>'
         '</div></section>'
     )
-    return "".join([hero, list_section, final_cta(locale_id, page, "vlog_hub")])
+    return "".join(
+        [
+            hero,
+            list_section,
+            related_section(locale_id, page, heading=ui["related_title"]),
+            final_cta(locale_id, page, "vlog_hub"),
+        ]
+    )
 
 
 def render_vlog_post(locale_id: str, meta: dict, page: dict) -> str:
@@ -1158,7 +1178,13 @@ def render_vlog_post(locale_id: str, meta: dict, page: dict) -> str:
         f'<article class="article-body">{article_sections}</article>'
         '</div></div></section>'
     )
-    parts += [article, wellness_note(locale_id), final_cta(locale_id, page, "vlog_post")]
+    parts += [
+        article,
+        wellness_note(locale_id),
+        faq_section(locale_id, page),
+        related_section(locale_id, page),
+        final_cta(locale_id, page, "vlog_post"),
+    ]
     return "".join(parts)
 
 

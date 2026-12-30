@@ -73,6 +73,8 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 
 其他语言把 `/modii/` 换成 `/modii/zh-hans/`、`/modii/zh-hant/` 或 `/modii/ja/`。根目录的作品集是另一组页面，不属于 Modii 的 sitemap。
 
+Vlog 的 HRV 文章把主题与产品串联起来：正文链接到 HRV 与恢复度页面，结尾提供 FAQ、相关阅读和 App Store 下载；HRV 追踪页的 FAQ 也回链到 Vlog 文章。所有 Modii 页面的 `SoftwareApplication` 结构化数据列出 Recovery、HRV、Sleep、Readiness、Insights、Daily goals，`description` 明确包含 HRV、静息心率与睡眠；文章使用 `BlogPosting`，并关联 Modii 应用与关键词。
+
 ![Modii 官网桌面预览](docs/preview/home-desktop.jpg)
 
 ![Modii Vlog 桌面预览](docs/preview/vlog-desktop.jpg)
@@ -214,6 +216,8 @@ git push origin main
 
 `tools/build.py` 会检查四个文件拥有相同的 UI keys 与页面集合。修改文案时不要只改一种语言。若需要新增 Modii 页面，要同时修改 `tools/build.py` 的 `PAGE_META`、四份内容模块，并在 `docs/SEO-KEYWORDS.md` 补充关键词与链接计划。
 
+正文支持 `*斜体*`，也支持 `[页面名](page:key)` 形式的内部链接；`key` 必须是 `PAGE_META` 中已有的页面。构建器会按照当前语言生成正确前缀的 URL，例如 `[HRV 追踪](page:hrv-tracker)`。
+
 内容护栏：
 
 - Modii 是 wellness 工具，不是医疗器械；不写诊断、治疗或医疗效果。
@@ -313,7 +317,7 @@ python3 tools/check_site.py
 当前检查结果（2026-12-30）：
 
 - 246 个 HTML 文件：64 个 Modii 本地化页面、7 个独立 App 的官网页面、2 个作品集页面与 404。
-- 8,822 个内部链接/资源引用，无缺失。
+- 8,882 个内部链接/资源引用，无缺失。
 - 993 张页面图片，均有 alt 与宽高。
 - 245 个 JSON-LD 块，类型完整。
 - 根 sitemap 为索引，包含作品集、Modii 与 7 个独立 App 站点的 sitemap。

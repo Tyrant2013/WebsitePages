@@ -1,7 +1,7 @@
 {
   "name": "Modii",
   "short_name": "Modii",
-  "description": "A quiet health and fitness app for recovery, sleep and daily rhythm on iPhone and Apple Watch, using signals from Apple Health.",
+  "description": "A quiet health and fitness app for recovery, sleep and daily rhythm on iPhone and Apple Watch, using HRV, resting heart rate and sleep signals from Apple Health.",
   "lang": "en",
   "start_url": "/modii/",
   "scope": "/modii/",
