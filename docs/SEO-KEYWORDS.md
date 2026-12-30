@@ -1,11 +1,11 @@
 # Xiaowei Dev 作品集与各 App 官网 SEO 关键词与页面规划
 
-规划日期：2026-12-29
+规划日期：2026-12-29；2026-12-30 新增四语 Vlog 与首篇 HRV 文章
 
 适用范围：
 
 - 根域名 `xiaoweidev.app` 的中英双语开发者作品集（2 个页面）；
-- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（56 个本地化页面）；
+- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（64 个本地化页面）；
 - `tase/` 与 `px-clock/` 下按同一模式生成的独立 App 官网，后续 App 使用同一套生成器。
 
 当前正式域名为 `https://xiaoweidev.app`，canonical、hreflang、OG URL、JSON-LD 和 sitemap 已按该域名生成。以后如果更换域名，修改 `tools/config.json` 的 `origin`，重新运行 `python3 tools/build.py` 和 `python3 tools/check_site.py`，再提交推送。
@@ -18,11 +18,12 @@
 
 1. 六个功能落地页分别对应一个独立主题和搜索意图，不互相替换，也不做“同一关键词多城市/多型号”的 doorway pages。
 2. 两个指南页承接信息型搜索，分别解释 HRV 和 recovery/readiness 的区别，再自然连接到产品页。
-3. 首页承接品牌词与“recovery + sleep + daily rhythm”这一类组合认知，并作为全站链接中枢。
-4. 根域名是“开发者 + 应用作品集”的品牌页，承接 Xiaowei Zhuang 个人品牌与各 App 名称；它不替代各应用的 App Store 页面。
-5. Pricing、Support、Privacy、Terms 不当作关键词页，主要承担转化、信任和合规功能。
-6. 四语不是英文页的机械复制：标题、H1、描述、FAQ 与正文按语言重写，但每个语言的页面职责、slug 和互链关系一致。
-7. 不写“best / 最好 / 第一 / 最高”等排名声明，因为当前没有可验证的第三方排名依据。也不写精确价格、评级、评论数、用户数或免费试用。
+3. Vlog 是快读之外的另一条内容线：以更慢的叙事讲一条身体信号，首篇用 HRV 入门承接情绪、日常情境与 Modii 的查看方式。
+4. 首页承接品牌词与“recovery + sleep + daily rhythm”这一类组合认知，并作为全站链接中枢。
+5. 根域名是“开发者 + 应用作品集”的品牌页，承接 Xiaowei Zhuang 个人品牌与各 App 名称；它不替代各应用的 App Store 页面。
+6. Pricing、Support、Privacy、Terms 不当作关键词页，主要承担转化、信任和合规功能。
+7. 四语不是英文页的机械复制：标题、H1、描述、FAQ 与正文按语言重写，但每个语言的页面职责、slug 和互链关系一致。
+8. 不写“best / 最好 / 第一 / 最高”等排名声明，因为当前没有可验证的第三方排名依据。也不写精确价格、评级、评论数、用户数或免费试用。
 
 ## 2. 站点架构与搜索意图
 
@@ -40,6 +41,8 @@
 | Guides | `/modii/guides/` | 信息入口 | 用更安静的方式理解身体信号 |
 | What is HRV? | `/modii/guides/what-is-hrv/` | 信息型 | HRV 的定义、变化原因、基线与正确读法 |
 | Recovery vs. readiness | `/modii/guides/recovery-vs-readiness/` | 信息型比较 | 两个标签的相同点、差异与比较对象 |
+| Vlog | `/modii/vlog/` | 编辑型内容入口 | 慢读 HRV、恢复与日常节奏，先进入一期内容 |
+| Reading HRV | `/modii/vlog/reading-hrv/` | 信息型 / 编辑型 | HRV 入门、为什么看自己的基线，以及如何在 Modii 查看 HRV |
 | Pricing | `/modii/pricing/` | 导航 / 购买前确认 | 三种购买方式与完整订阅披露，不写死价格 |
 | Support | `/modii/support/` | 导航 / 售后 | 邮箱、购买恢复、Apple Health 权限与常见问题 |
 | Privacy / Terms | `/modii/privacy/`、`/modii/terms/` | 信任 / 合规 | App 法务原文 + 网站自身说明 |
@@ -151,25 +154,33 @@
 - 更新 `PAGE_META`、四份内容文件和内部链接；
 - 不把指南 hub 当作关键词堆砌页。
 
+### Vlog 与首篇 HRV 文章
+
+- Vlog hub：`/modii/vlog/`，四语同 slug；页面展示按时间排列的 Vlog 列表，导航、面包屑与页脚均可达。
+- 首篇：`/modii/vlog/reading-hrv/`，标题为 *慢读 HRV：心跳之间，身体在说什么*。它与 `guides/what-is-hrv/` 分工不同：指南是参考资料，Vlog 用更慢的第一人称阅读视角，把 HRV 放回睡眠、用力与日常情境。
+- 文章结尾明确说明 Modii 可以查看 HRV（在「今天」页与恢复详情中），随后进入带 App Store 下载按钮的结尾区块。图中与页面都不写医疗诊断结论。
+- 以后新增 Vlog 时，在四语内容模块中增加 `vlog_post` 页面、更新 `PAGE_META`，列表会自动按 `VLOG_POST_KEYS` 生成。
+
 ## 5. 内部链接设计
 
 当前内部链接路径：
 
 - 根作品集：顶部导航的 Apps / Modii / Contact；Modii 深绿色卡片指向 `/modii/`（中文页指向 `/modii/zh-hans/`）；其余卡片指向 App Store；中文/英文切换。
 - 根作品集与 Modii 之间目前是作品集 → Modii 的单向入口；未来如果希望从 Modii 页面回到作品集，可在 Modii 全站导航增加 “Studio” 链接。
-- Modii 全站 header：Features（首页功能区）、Guides、Pricing、Support。
-- 全站 footer：6 个功能页、Guides、Pricing、Support、App Store、Privacy、Terms。
+- Modii 全站 header：Features（首页功能区）、Vlog、Guides、Pricing、Support。
+- 全站 footer：6 个功能页、Vlog、Guides、Pricing、Support、App Store、Privacy、Terms。
 - 首页功能卡片：分别指向 6 个功能页。
 - 首页 FAQ、Pro 区块、隐私区块：分别指向 Pricing、Privacy 等信任页面。
 - 每个功能页底部有 3 个相关页面卡片，包含 HRV、Readiness、Trends、Sleep、Goals 及指南之间的交叉链接。
 - 每篇指南有目录、3 个相关页面卡片、指南 hub 面包屑和全站 footer。
+- Vlog hub 展示 Vlog 列表与首篇内容卡片；Vlog 文章有目录、面包屑、健康提示与结尾 App Store CTA。
 - 注意：相关卡片和功能卡片是“补充路径”，正文仍然必须独立回答本页问题，不能只靠链接堆词。
 
 当前锚文本是描述性的，避免全站重复同一个 “click here”。四语各自本地化，不把英文页的导航词直接复制到中日文页面。
 
 ## 6. 页面与结构化数据
 
-Modii 的 56 个页面与根作品集的 2 个页面均已输出：
+Modii 的 64 个页面与根作品集的 2 个页面均已输出：
 
 - 唯一 `<title>` 与 meta description；
 - 单一 H1，以及按内容层级组织的 H2/H3；
@@ -179,7 +190,7 @@ Modii 的 56 个页面与根作品集的 2 个页面均已输出：
 - 作品集：WebSite / Person / WebPage / ItemList（8 个 SoftwareApplication）；
 - 有 FAQ 的页面输出 FAQPage；
 - 面包屑 URL、BreadcrumbList（Modii）；作品集通过顶部导航与卡片链接导览；
-- 指南页额外输出 Article，带发布日期与修改日期；
+- 指南页额外输出 Article，Vlog 文章额外输出 BlogPosting，均带发布日期与修改日期；
 - 图片有 alt、显式宽高；
 - Modii sitemap 每个 URL 包含 5 个 alternate；作品集每个 URL 包含 3 个。
 
@@ -195,7 +206,7 @@ Modii 的 56 个页面与根作品集的 2 个页面均已输出：
 - Modii 英文站为 `/modii/`；简体 `/modii/zh-hans/`；繁體 `/modii/zh-hant/`；日文 `/modii/ja/`。
 - 根作品集：英文 `/`，简体 `/zh-hans/`。
 - 每种语言自引用 canonical，不同语言通过 hreflang 互指，`x-default` 指英文。
-- `modii/sitemap.xml` 有 56 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含作品集、Modii 与各 App sitemap 的索引；根 `robots.txt` 指向根索引。
+- `modii/sitemap.xml` 有 64 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含作品集、Modii 与各 App sitemap 的索引；根 `robots.txt` 指向根索引。
 - 每个 App 站点输出自己的 `/<id>/sitemap.xml`，每条 URL 带该 App 语言集合的 alternates 与 `x-default`。
 - 404 不进入 sitemap，且标记 `noindex`；作品集的两个页面均可收录。
 - 未设置基于 IP 或浏览器语言的强制跳转；语言切换由用户选择。
@@ -405,4 +416,3 @@ Modii 的 56 个页面与根作品集的 2 个页面均已输出：
 3. 运行 `prepare_app_assets.py`、`build.py`、`check_site.py`；
 4. 在 `tools/hub.json` 增加 `localPath`（en / zh-hans）与 `cta`，并更新本文件的页面映射与语言范围；
 5. 每个语言的 title 与 description 必须在该语言全站唯一，title ≤70 字符、description ≤180 字符。
-

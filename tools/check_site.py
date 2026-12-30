@@ -130,7 +130,7 @@ def expected_url(spec: dict, locale: str, slug: str) -> str:
 
 def expected_pages(spec: dict) -> int:
     if spec["id"] == "modii":
-        return 14
+        return 16
     return len(spec["pages"])
 
 
@@ -141,7 +141,7 @@ modii_html_files = sorted((ROOT / "modii").rglob("index.html"))
 portfolio_files = [ROOT / "index.html", ROOT / "zh-hans" / "index.html"]
 html_files = modii_html_files + app_html_files + portfolio_files + [ROOT / "404.html"]
 
-expected_html = 56 + sum(expected_pages(spec) * len(spec["locales"]) for spec in APP_SPECS.values()) + 3
+expected_html = 64 + sum(expected_pages(spec) * len(spec["locales"]) for spec in APP_SPECS.values()) + 3
 if len(html_files) != expected_html:
     err(f"expected {expected_html} HTML files, found {len(html_files)}")
 
@@ -219,7 +219,7 @@ for path in html_files:
     if len(doc.xpath("//h1")) != 1:
         err(f"{rel}: expected exactly one h1, found {len(doc.xpath('//h1'))}")
 
-    if spec and kind in ("home", "landing", "guides_hub", "guide", "pricing", "support", "privacy", "terms"):
+    if spec and kind in ("home", "landing", "guides_hub", "guide", "vlog_hub", "vlog_post", "pricing", "support", "privacy", "terms"):
         expected_lang = spec["langs"][page_locale]
         expected_canonical = expected_url(spec, page_locale, page_slug)
         if lang != expected_lang:
@@ -267,7 +267,7 @@ for path in html_files:
             err(f"{rel}: missing stylesheet")
         if kind != "home" and not doc.xpath("//*[@class='breadcrumb']"):
             err(f"{rel}: missing visible breadcrumb")
-        if kind in ("home", "landing", "guide", "pricing", "support") and not doc.xpath("//*[@class='final-cta']"):
+        if kind in ("home", "landing", "guide", "vlog_hub", "vlog_post", "pricing", "support") and not doc.xpath("//*[@class='final-cta']"):
             err(f"{rel}: missing final app CTA")
         if not doc.xpath("//*[@class='skip-link']"):
             err(f"{rel}: missing skip link")
@@ -336,11 +336,13 @@ for path in html_files:
             if app.get("localPath") and not doc.xpath(f"//a[@href='{app['localPath'][page_locale]}']"):
                 err(f"{rel}: portfolio does not link to {app['id']}")
 
-    if kind == "guide":
+    if kind in ("guide", "vlog_post"):
         if not doc.xpath("//*[@class='article-body']"):
-            err(f"{rel}: guide has no article body")
+            err(f"{rel}: article has no article body")
         if not doc.xpath("//*[@class='toc']//a"):
-            err(f"{rel}: guide has no table of contents")
+            err(f"{rel}: article has no table of contents")
+    if kind == "vlog_hub" and not doc.xpath("//*[@class='vlog-list']//a"):
+        err(f"{rel}: Vlog hub has no article links")
 
     if spec and spec["id"] == "modii" and kind in ("privacy", "terms"):
         if not doc.xpath("//*[@class='legal-content']//h2"):
@@ -397,6 +399,8 @@ for path in html_files:
                             err(f"{rel}: JSON-LD missing {required}")
                     if kind == "guide" and "Article" not in types:
                         err(f"{rel}: guide JSON-LD missing Article")
+                    if kind == "vlog_post" and "BlogPosting" not in types:
+                        err(f"{rel}: Vlog article JSON-LD missing BlogPosting")
                     if kind != "home" and "BreadcrumbList" not in types:
                         err(f"{rel}: JSON-LD missing BreadcrumbList")
                     if doc.xpath("//*[@class='faq-item']") and "FAQPage" not in types:
@@ -455,6 +459,7 @@ if home is not None:
         "readiness-score",
         "health-trends",
         "daily-health-goals",
+        "vlog",
     ):
         if slug not in home_links:
             err(f"home page does not link to {slug}")

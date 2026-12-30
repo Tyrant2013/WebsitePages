@@ -11,6 +11,7 @@ UI = {
     "home": "Home",
     "breadcrumb": "Breadcrumb",
     "nav_features": "Features",
+    "nav_vlog": "Vlog",
     "nav_guides": "Guides",
     "nav_pricing": "Pricing",
     "nav_support": "Support",
@@ -18,9 +19,11 @@ UI = {
     "store_label": "App Store",
     "learn_more": "Learn more",
     "read_guide": "Read the guide",
+    "read_vlog": "Read the story",
     "quick_answer": "The short version",
     "signals_title": "Signals Modii reads",
     "in_this_guide": "In this guide",
+    "in_this_vlog": "In this story",
     "faq_title": "Questions, answered",
     "related_title": "Keep reading",
     "wellness_title": "A wellness tool, not a medical device",
@@ -855,6 +858,108 @@ PAGES["recovery-vs-readiness"] = {
     "nav_label": "Recovery vs. readiness",
     "card_title": "Recovery vs. readiness",
     "card_text": "What the labels mean and why the comparison matters more.",
+}
+
+# Vlog ----------------------------------------------------------------------
+
+PAGES["vlog"] = {
+    "title": "Vlog — HRV, recovery and the quiet side of health | Modii",
+    "description": "The Modii Vlog is a slower kind of health reading: plain-language stories about HRV, recovery, sleep and the everyday signals behind them.",
+    "eyebrow": "Vlog",
+    "h1": "The body,\n*read slowly.*",
+    "lede": "Vlog is Modii's slow-reading journal. Each entry starts with one signal — an HRV curve, a night of sleep, the rhythm of a day — and leaves room for the life around it.",
+    "issue_label": "Issue",
+    "issue_number": "01",
+    "issue_topic": "HRV",
+    "issue_note": "Heart rate variability",
+    "list_eyebrow": "All entries",
+    "list_title": "From one signal.",
+    "final": {
+        "eyebrow": "A little more context",
+        "title": "A number becomes a sentence.",
+        "text": "Modii reads HRV, sleep and resting heart rate as one calm daily picture. Download it on the App Store and read your own rhythm.",
+    },
+}
+
+PAGES["reading-hrv"] = {
+    "title": "Slow read: HRV and the signal between heartbeats | Modii",
+    "description": "A slower introduction to HRV: what it measures, why it changes, why your own baseline matters, and how to see HRV in Modii beside sleep and resting heart rate.",
+    "eyebrow": "Vlog · HRV",
+    "h1": "HRV, read slowly.\n*What lives between heartbeats.*",
+    "lede": "A single HRV number can look like a verdict. It is closer to a sentence being written in the background: one line about sleep, one about effort, one about everything else the day brought. This is a slow introduction to reading it — and to knowing when to stop reading.",
+    "nav_label": "Slow read: HRV",
+    "card_title": "HRV, read slowly: the signal between heartbeats",
+    "card_text": "A slower introduction to the signal between heartbeats — and to the context that makes it useful.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "iphone-today",
+    "hero_alt": "Modii's Today screen showing Recovery 82 with HRV 68 ms alongside resting heart rate and sleep.",
+    "key_points": [
+        "HRV describes the small change in the time between heartbeats — not how fast the heart beats.",
+        "It is connected to how the autonomic nervous system is adjusting to the moment, and shifts with sleep, effort, stress and measurement conditions.",
+        "One reading is a snapshot; your own pattern over several days is usually more useful.",
+        "Modii can place HRV beside resting heart rate and sleep, inside the daily Recovery picture.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Start here",
+            "h2": "A heart is not a metronome.",
+            "paragraphs": [
+                "Heart rate variability is the change in the time between one heartbeat and the next. At rest, your heart might average 60 beats a minute, yet the gaps are rarely exactly one second. Sometimes 0.94 seconds; sometimes 1.06. HRV is the measure of that small variation.",
+                "It is not the same as heart rate. Heart rate counts beats; HRV looks at their spacing. Those intervals are adjusted continuously by the autonomic nervous system as it balances activity and rest. HRV offers a window into how that adjustment is shifting.",
+            ],
+            "bullets": [
+                "HRV is not heart rate, and it is not a health grade.",
+                "It is not a number for ranking yourself against other people.",
+                "It is not a medical test and cannot diagnose a condition.",
+            ],
+        },
+        {
+            "eyebrow": "Why it changes",
+            "h2": "Behind the number is an ordinary day.",
+            "paragraphs": [
+                "HRV is sensitive to context. A late night, a harder workout, a glass of wine, a fever, a hot room or a stretch of stress can all move it. The time of day and the way you measure can shift what you see, too.",
+                "So a lower reading is not automatically a warning. It is closer to a clue that asks for context: How did you sleep? What did yesterday ask of you? Might you be coming down with something? How do you feel right now? A single reading rarely answers those questions alone.",
+            ],
+        },
+        {
+            "eyebrow": "Your baseline",
+            "h2": "The better comparison is recent you.",
+            "paragraphs": [
+                "There is no HRV target that applies to everyone. Age, genetics, the device you use and the way a reading is taken all influence the number. Comparing it with someone else's says much less than comparing it with your own recent range.",
+                "A baseline is simply that recent you. Several days begin to show a pattern; a longer record gives the reference line more steadiness. The question becomes: is today's HRV higher, lower or about the same as usual — and is there something today that helps explain it? In Modii, the daily Recovery read is set against your own recent rhythm, not a stranger's average.",
+            ],
+        },
+        {
+            "eyebrow": "Read it together",
+            "h2": "HRV is one voice, not the whole conversation.",
+            "paragraphs": [
+                "HRV becomes more useful beside sleep and resting heart rate. A lower reading after a short night means something different from the same reading after a full one. And a higher reading in a demanding week is no reason to dismiss how tired you feel.",
+                "That is why Modii does not turn HRV into a grade. It lets HRV contribute to the daily Recovery picture, and lets sleep, resting heart rate and your own sense of the day supply the rest of the sentence. The aim is a calmer decision about today, not a score to chase.",
+            ],
+            "bullets": [
+                "Measure in similar conditions where you can — overnight or on waking, for example.",
+                "Look at a week before deciding a change is a pattern.",
+                "Bring sleep, training, stress and how you feel into the reading.",
+                "Let how you feel have a vote.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "See your HRV. Then read the whole day.",
+            "paragraphs": [
+                "Modii can show this data. Once you allow access to Apple Health, today's HRV appears on the Today screen beside resting heart rate and sleep, as part of the daily Recovery picture. Open Recovery to read it against your recent rhythm instead of as an isolated number.",
+                "When you want to look a little further, HRV becomes a clue for noticing change. Not to chase a higher value, but to understand what is happening between rest, effort and the rest of your life.",
+            ],
+        },
+    ],
+    "final": {
+        "eyebrow": "Modii · HRV",
+        "title": "Start with your HRV.\nStay for the context.",
+        "text": "Modii can show your HRV: with access to Apple Health, today's HRV sits beside resting heart rate and sleep, and Recovery gives it context. Download Modii on the App Store and begin reading your own rhythm.",
+    },
 }
 
 # Pricing -------------------------------------------------------------------

@@ -19,13 +19,13 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 - 根目录是**双语开发者作品集**：English（`/`）与简体中文（`/zh-hans/`），共 2 个可收录页面。
 - 作品集收录 **8 款应用**：Modii、TaSe、Music-list、HabitKit、HiFocos、PX Clock、MoAppDev、PickPix；每款都有图标、当前 App Store 名称、简介与跳转。
 - Modii 在作品集中使用深绿色卡片，点击进入它的独立官网；其余应用直接前往 App Store。
-- Modii 品牌官网：四语 **56 个本地化页面**（每语 14 页），位于 `/modii/` 下。
-- 根 `sitemap.xml` 是索引，包含 `sitemap-hub.xml`（2 个作品集 URL）和 `modii/sitemap.xml`（56 个 Modii URL）。
+- Modii 品牌官网：四语 **64 个本地化页面**（每语 16 页），位于 `/modii/` 下。
+- 根 `sitemap.xml` 是索引，包含 `sitemap-hub.xml`（2 个作品集 URL）、`modii/sitemap.xml`（64 个 Modii URL）与 7 个独立 App 站点的 sitemap。
 - 404 页面保持 `noindex`；作品集与 Modii 页面均可被检索。
 - 图片、CSS、favicon、PWA 图标、Modii 四语 OG 图与作品集中英 OG 图均已生成并提交。
 - 站点不设置广告或分析 JavaScript，也不加载第三方字体、CDN 或外部脚本。
 
-当前生成日期：2026-12-29。作品集联系邮箱：`zhuangxiaowei_dev@163.com`。Modii 支持邮箱：`knowtimefeeback@163.com`。
+当前生成日期：2026-12-30。作品集联系邮箱：`zhuangxiaowei_dev@163.com`。Modii 支持邮箱：`knowtimefeeback@163.com`。
 
 ## 开发者作品集
 
@@ -54,7 +54,7 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 
 | 页面 | 英文地址 | 说明 |
 |---|---|---|
-| Home | `/modii/` | 品牌首页，连接 6 个功能页与指南 |
+| Home | `/modii/` | 品牌首页，连接 6 个功能页、Vlog 与指南 |
 | Recovery tracker | `/modii/recovery-tracker/` | 恢复分数、Apple Health 信号、个人基线 |
 | HRV tracker | `/modii/hrv-tracker/` | HRV 与睡眠、静息心率、趋势的关系 |
 | Apple Watch sleep tracker | `/modii/apple-watch-sleep-tracker/` | 睡眠时长、评分、阶段、夜间体征、七晚节奏 |
@@ -64,6 +64,8 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 | Guides | `/modii/guides/` | 指南首页 |
 | What is HRV? | `/modii/guides/what-is-hrv/` | HRV 入门指南 |
 | Recovery vs. readiness | `/modii/guides/recovery-vs-readiness/` | 两个概念的区别 |
+| Vlog | `/modii/vlog/` | Vlog 列表，慢读身体信号 |
+| Reading HRV | `/modii/vlog/reading-hrv/` | Vlog 首篇：HRV 入门、个人基线，以及如何在 Modii 查看 HRV |
 | Pricing | `/modii/pricing/` | Monthly / Annual / Lifetime，无硬编码价格 |
 | Support | `/modii/support/` | 联系邮箱与常见问题 |
 | Privacy | `/modii/privacy/` | App 内隐私政策原文 + 本网站说明 |
@@ -72,6 +74,8 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 其他语言把 `/modii/` 换成 `/modii/zh-hans/`、`/modii/zh-hant/` 或 `/modii/ja/`。根目录的作品集是另一组页面，不属于 Modii 的 sitemap。
 
 ![Modii 官网桌面预览](docs/preview/home-desktop.jpg)
+
+![Modii Vlog 桌面预览](docs/preview/vlog-desktop.jpg)
 
 ## 目录结构
 
@@ -95,7 +99,9 @@ WebsitePages/
   modii/
     index.html               英文首页
     ...
-    sitemap.xml              56 个 Modii 页面的多语言 sitemap
+    sitemap.xml              64 个 Modii 页面的多语言 sitemap
+    vlog/index.html          Vlog 列表（每语一份）
+    vlog/reading-hrv/index.html  首篇 Vlog：慢读 HRV（每语一份）
     site.webmanifest
     assets/
       css/site.css
@@ -141,7 +147,7 @@ python3 -m http.server 8099 --bind 127.0.0.1
 python3 -m pip install --user lxml
 ```
 
-检查范围包括 59 个 HTML 文件、内部链接和资源、图片宽高与 alt、标题与描述、hreflang、JSON-LD、FAQ、两份 sitemap、法务原文一致性和根文件。当前版本通过；另外在 Chrome 引擎中按 390 / 768 / 1440 px 宽度实测全部 59 个页面，无横向溢出。
+检查范围包括 246 个 HTML 文件、内部链接和资源、图片宽高与 alt、标题与描述、hreflang、JSON-LD、FAQ、sitemap、法务原文一致性和根文件。当前版本通过；新增首页导航与四语 Vlog 页面另在 Chrome 引擎中复核，390 / 768 / 1024 / 1440 px 下无横向溢出。
 
 ## 更换域名（以后）
 
@@ -204,7 +210,7 @@ git push origin main
 每个模块包含：
 
 - `UI`：Modii 全站共享的按钮、导航、页脚、无障碍与提示文案。
-- `PAGES`：14 个页面的 title、description、H1、正文、FAQ、关联页面等。
+- `PAGES`：16 个页面的 title、description、H1、正文、FAQ、关联页面等。
 
 `tools/build.py` 会检查四个文件拥有相同的 UI keys 与页面集合。修改文案时不要只改一种语言。若需要新增 Modii 页面，要同时修改 `tools/build.py` 的 `PAGE_META`、四份内容模块，并在 `docs/SEO-KEYWORDS.md` 补充关键词与链接计划。
 
@@ -304,17 +310,17 @@ python3 tools/build.py
 python3 tools/check_site.py
 ```
 
-当前检查结果（2026-12-29）：
+当前检查结果（2026-12-30）：
 
-- 59 个 HTML 文件：56 个 Modii 本地化页面 + 2 个作品集页面 + 404。
-- 2,928 个内部链接/资源引用，无缺失。
-- 119 张页面图片，均有 alt 与宽高。
-- 58 个 JSON-LD 块，类型完整。
-- 根 sitemap 有 2 个子 sitemap：`sitemap-hub.xml` 与 `modii/sitemap.xml`。
+- 246 个 HTML 文件：64 个 Modii 本地化页面、7 个独立 App 的官网页面、2 个作品集页面与 404。
+- 8,822 个内部链接/资源引用，无缺失。
+- 993 张页面图片，均有 alt 与宽高。
+- 245 个 JSON-LD 块，类型完整。
+- 根 sitemap 为索引，包含作品集、Modii 与 7 个独立 App 站点的 sitemap。
 - 作品集 sitemap：2 个 URL，各 3 个 hreflang。
-- Modii sitemap：56 个 URL，每 URL 5 个 hreflang（含 x-default）。
+- Modii sitemap：64 个 URL，每 URL 5 个 hreflang（含 x-default）。
 - 4 种语言的 Modii 隐私/条款正文与 `legal.json` 逐段一致。
-- 每语唯一 title / description；无横向溢出（Chrome，390 / 768 / 1440 px 实测）。
+- 每语唯一 title / description；首页与四语 Vlog 页面在 390 / 768 / 1024 / 1440 px 下无横向溢出（Chrome 引擎复核）。
 - 根作品集页检查：8 张应用卡片、正确目标、应用名称与 `hub.json` 一致、JSON-LD 应用数量一致。
 
 ## 已知待办

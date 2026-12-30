@@ -57,6 +57,8 @@ PAGE_META = [
     {"key": "guides", "slug": "guides", "kind": "guides_hub"},
     {"key": "what-is-hrv", "slug": "guides/what-is-hrv", "kind": "guide"},
     {"key": "recovery-vs-readiness", "slug": "guides/recovery-vs-readiness", "kind": "guide"},
+    {"key": "vlog", "slug": "vlog", "kind": "vlog_hub"},
+    {"key": "reading-hrv", "slug": "vlog/reading-hrv", "kind": "vlog_post"},
     {"key": "pricing", "slug": "pricing", "kind": "pricing"},
     {"key": "support", "slug": "support", "kind": "support"},
     {"key": "privacy", "slug": "privacy", "kind": "privacy"},
@@ -65,6 +67,7 @@ PAGE_META = [
 META_BY_KEY = {meta["key"]: meta for meta in PAGE_META}
 LANDING_KEYS = [meta["key"] for meta in PAGE_META if meta["kind"] == "landing"]
 GUIDE_KEYS = [meta["key"] for meta in PAGE_META if meta["kind"] == "guide"]
+VLOG_POST_KEYS = [meta["key"] for meta in PAGE_META if meta["kind"] == "vlog_post"]
 KEY_ORDER = [meta["key"] for meta in PAGE_META]
 
 HUB_LOCALES = ["en", "zh-hans"]
@@ -175,7 +178,8 @@ def head(locale_id: str, meta: dict, page: dict, kind: str) -> str:
     ui = UI_BY_LOCALE[locale_id]
     slug = meta["slug"]
     canonical = absolute(locale_id, slug)
-    og_type = "article" if kind == "guide" else "website"
+    article_kind = kind in ("guide", "vlog_post")
+    og_type = "article" if article_kind else "website"
     og_image = image_abs(f"assets/img/og/{locale_id}.jpg")
     title = esc(page["title"])
     description = esc(page["description"])
@@ -214,7 +218,7 @@ def head(locale_id: str, meta: dict, page: dict, kind: str) -> str:
     for other in LOCALES:
         if other["id"] != locale_id:
             lines.append(f'<meta property="og:locale:alternate" content="{esc(other["og_locale"])}">')
-    if kind == "guide":
+    if article_kind:
         lines += [
             f'<meta property="article:published_time" content="{esc(page["published"])}">',
             f'<meta property="article:modified_time" content="{esc(page["updated"])}">',
@@ -242,6 +246,11 @@ def breadcrumb_items(locale_id: str, meta: dict, page: dict, kind: str) -> list[
         items.append((page.get("nav_label", plain(page["h1"])), absolute(locale_id, slug)))
     elif kind == "guides_hub":
         items.append((ui["nav_guides"], absolute(locale_id, slug)))
+    elif kind == "vlog_post":
+        items.append((ui["nav_vlog"], absolute(locale_id, META_BY_KEY["vlog"]["slug"])))
+        items.append((page.get("nav_label", plain(page["h1"])), absolute(locale_id, slug)))
+    elif kind == "vlog_hub":
+        items.append((ui["nav_vlog"], absolute(locale_id, slug)))
     elif kind == "landing":
         items.append((page.get("nav_label", plain(page["h1"])), absolute(locale_id, slug)))
     elif kind == "pricing":
@@ -265,7 +274,8 @@ def schema(locale_id: str, meta: dict, page: dict, kind: str) -> str:
     app_id = SITE_URL + "#app"
     og_image = image_abs(f"assets/img/og/{locale_id}.jpg")
     icon = image_abs("assets/icons/icon-512.png")
-    article = kind == "guide"
+    article = kind in ("guide", "vlog_post")
+    article_type = "BlogPosting" if kind == "vlog_post" else "Article"
     date_modified = page.get("updated", LAST_MODIFIED) if article else LAST_MODIFIED
     graph = [
         {
@@ -318,7 +328,7 @@ def schema(locale_id: str, meta: dict, page: dict, kind: str) -> str:
     if article:
         graph.append(
             {
-                "@type": "Article",
+                "@type": article_type,
                 "@id": canonical + "#article",
                 "headline": plain(page["h1"]),
                 "description": page["description"],
@@ -330,7 +340,7 @@ def schema(locale_id: str, meta: dict, page: dict, kind: str) -> str:
                 "image": {"@type": "ImageObject", "url": og_image, "width": 1200, "height": 630},
                 "mainEntityOfPage": {"@id": page_id},
                 "isPartOf": {"@id": site_id},
-                "articleSection": ui["guides_label"],
+                "articleSection": ui["nav_vlog"] if kind == "vlog_post" else ui["guides_label"],
             }
         )
     if crumbs:
@@ -469,6 +479,7 @@ def header(locale_id: str, meta: dict, page: dict, kind: str) -> str:
     current_key = meta["key"]
     nav_links = [
         (ui["nav_features"], locale_path(locale_id, "") + "#features", False),
+        (ui["nav_vlog"], locale_path(locale_id, META_BY_KEY["vlog"]["slug"]), kind in ("vlog_hub", "vlog_post")),
         (ui["nav_guides"], locale_path(locale_id, META_BY_KEY["guides"]["slug"]), kind in ("guide", "guides_hub")),
         (ui["nav_pricing"], locale_path(locale_id, META_BY_KEY["pricing"]["slug"]), kind == "pricing"),
         (ui["nav_support"], locale_path(locale_id, META_BY_KEY["support"]["slug"]), kind == "support"),
@@ -526,6 +537,7 @@ def footer(locale_id: str, meta: dict, page: dict, kind: str) -> str:
         for key in LANDING_KEYS
     )
     modii_links = [
+        (ui["nav_vlog"], locale_path(locale_id, META_BY_KEY["vlog"]["slug"])),
         (ui["nav_guides"], locale_path(locale_id, META_BY_KEY["guides"]["slug"])),
         (ui["nav_pricing"], locale_path(locale_id, META_BY_KEY["pricing"]["slug"])),
         (ui["nav_support"], locale_path(locale_id, META_BY_KEY["support"]["slug"])),
@@ -680,7 +692,7 @@ def final_cta(locale_id: str, page: dict, kind: str) -> str:
         "text": ui["final_text"],
     }
     secondary = ""
-    if kind != "pricing":
+    if kind not in ("pricing", "vlog_post"):
         secondary = (
             f'<a class="text-link text-link--light" href="{esc(locale_path(locale_id, META_BY_KEY["pricing"]["slug"]))}">'
             f'{esc(ui["explore_pro"])}{icon_svg("arrow", "icon icon--arrow")}</a>'
@@ -1041,6 +1053,115 @@ def render_guide(locale_id: str, meta: dict, page: dict) -> str:
     return "".join(parts)
 
 
+def vlog_card(locale_id: str, key: str, index: int) -> str:
+    ui = UI_BY_LOCALE[locale_id]
+    page = PAGES_BY_LOCALE[locale_id][key]
+    meta = META_BY_KEY[key]
+    href = locale_path(locale_id, meta["slug"])
+    return (
+        '<li class="vlog-list-item">'
+        '<article class="vlog-card">'
+        '<div class="vlog-card-copy">'
+        '<div class="vlog-card-top">'
+        f'<span class="vlog-card-index" aria-hidden="true">{index:02d}</span>'
+        f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
+        '</div>'
+        f'<h3><a href="{esc(href)}">{inline(page.get("card_title", plain(page["h1"])))}</a></h3>'
+        f'<p class="vlog-card-text">{inline(page.get("card_text", page["description"]))}</p>'
+        f'<p class="vlog-card-meta"><span>{esc(page["reading_time"])}</span><span aria-hidden="true">·</span>'
+        f'<span>{esc(page["updated_display"])}</span></p>'
+        f'<a class="text-link" href="{esc(href)}">{esc(ui["read_vlog"])}{icon_svg("arrow", "icon icon--arrow")}</a>'
+        '</div>'
+        f'<a class="vlog-card-art" href="{esc(href)}" tabindex="-1" aria-hidden="true">'
+        '<span class="vlog-card-orbit">' + knot_svg("vlog-orbit-mark") + '</span>'
+        + screen_img(locale_id, page["hero_screen"], page["hero_alt"], css_class="vlog-card-img")
+        + '</a></article></li>'
+    )
+
+
+def render_vlog_hub(locale_id: str, meta: dict, page: dict) -> str:
+    ui = UI_BY_LOCALE[locale_id]
+    hero = (
+        '<section class="hero hero--simple vlog-hero">'
+        '<div class="container simple-hero-inner">'
+        '<div class="simple-hero-copy">'
+        + breadcrumb(locale_id, meta, page, "vlog_hub")
+        + f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
+        f'<h1>{inline(page["h1"], line_breaks=True)}</h1>'
+        f'<p class="lede">{inline(page["lede"])}</p>'
+        '</div>'
+        '<div class="vlog-hero-art" aria-hidden="true">'
+        '<span class="vlog-hero-orbit">' + knot_svg("vlog-hero-knot") + '</span>'
+        '<div class="vlog-cover">'
+        f'<div class="vlog-cover-top"><span>MODII</span><span>{esc(ui["nav_vlog"])}</span></div>'
+        f'<p class="vlog-cover-kicker">{esc(page["issue_label"])}</p>'
+        f'<div class="vlog-cover-number">{esc(page["issue_number"])}</div>'
+        '<div class="vlog-cover-bottom">'
+        f'<span class="vlog-cover-topic">{esc(page["issue_topic"])}</span>'
+        f'<span class="vlog-cover-note">{esc(page["issue_note"])}</span>'
+        '</div>'
+        '</div>'
+        '</div>'
+        '</div></section>'
+    )
+    cards = "".join(vlog_card(locale_id, key, index) for index, key in enumerate(VLOG_POST_KEYS, 1))
+    list_section = (
+        '<section class="vlog-list-section" id="vlog-list" aria-labelledby="vlog-list-heading">'
+        '<div class="container">'
+        '<div class="vlog-list-head">'
+        f'<div><p class="eyebrow">{esc(page["list_eyebrow"])}</p>'
+        f'<h2 id="vlog-list-heading">{esc(page["list_title"])}</h2></div>'
+        '</div>'
+        f'<ol class="vlog-list">{cards}</ol>'
+        '</div></section>'
+    )
+    return "".join([hero, list_section, final_cta(locale_id, page, "vlog_hub")])
+
+
+def render_vlog_post(locale_id: str, meta: dict, page: dict) -> str:
+    ui = UI_BY_LOCALE[locale_id]
+    meta_html = (
+        '<p class="article-meta">'
+        f'<span>{esc(page["reading_time"])}</span><span aria-hidden="true">·</span>'
+        f'<span>{esc(ui["updated_label"])} <time datetime="{esc(page["updated"])}">{esc(page["updated_display"])}</time></span>'
+        '</p>'
+    )
+    hero = (
+        '<section class="hero hero--page hero--article">'
+        '<div class="container hero-grid">'
+        '<div class="hero-copy">'
+        + breadcrumb(locale_id, meta, page, "vlog_post")
+        + f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
+        f'<h1>{inline(page["h1"], line_breaks=True)}</h1>'
+        f'<p class="lede">{inline(page["lede"])}</p>'
+        + meta_html
+        + '</div>'
+        + hero_art(locale_id, page["hero_screen"], page["hero_alt"])
+        + '</div></section>'
+    )
+    parts = [hero, quick_band(locale_id, page["key_points"])]
+    toc_items = "".join(
+        f'<li><a href="#section-{index}">{inline(section["h2"])}</a></li>'
+        for index, section in enumerate(page["sections"], 1)
+    )
+    article_sections = "".join(
+        f'<section class="article-section" id="section-{index}">'
+        + section_header(section.get("eyebrow", ""), section["h2"])
+        + '<div class="prose">' + paragraphs_html(section["paragraphs"]) + bullets_html(section.get("bullets", [])) + '</div>'
+        '</section>'
+        for index, section in enumerate(page["sections"], 1)
+    )
+    article = (
+        '<section class="article-wrap"><div class="container"><div class="article-layout">'
+        '<aside class="article-aside"><nav class="toc" aria-label="' + esc(ui["in_this_vlog"]) + '">'
+        f'<p class="eyebrow">{esc(ui["in_this_vlog"])}</p><ol>{toc_items}</ol></nav></aside>'
+        f'<article class="article-body">{article_sections}</article>'
+        '</div></div></section>'
+    )
+    parts += [article, wellness_note(locale_id), final_cta(locale_id, page, "vlog_post")]
+    return "".join(parts)
+
+
 def render_pricing(locale_id: str, meta: dict, page: dict) -> str:
     ui = UI_BY_LOCALE[locale_id]
     hero = simple_hero(locale_id, meta, page, "pricing", actions=store_button(ui))
@@ -1190,6 +1311,10 @@ def render_page(locale_id: str, meta: dict, page: dict) -> str:
         main = render_guides_hub(locale_id, meta, page)
     elif kind == "guide":
         main = render_guide(locale_id, meta, page)
+    elif kind == "vlog_hub":
+        main = render_vlog_hub(locale_id, meta, page)
+    elif kind == "vlog_post":
+        main = render_vlog_post(locale_id, meta, page)
     elif kind == "pricing":
         main = render_pricing(locale_id, meta, page)
     elif kind == "support":
@@ -1568,7 +1693,7 @@ def sitemap_xml(apps: list | None = None) -> tuple[str, str]:
         for locale in LOCALES:
             locale_id = locale["id"]
             page = PAGES_BY_LOCALE[locale_id][meta["key"]]
-            lastmod = page.get("updated", LAST_MODIFIED) if meta["kind"] == "guide" else LAST_MODIFIED
+            lastmod = page.get("updated", LAST_MODIFIED) if meta["kind"] in ("guide", "vlog_post") else LAST_MODIFIED
             alternates = "".join(
                 f'    <xhtml:link rel="alternate" hreflang="{esc(item["hreflang"])}" '
                 f'href="{esc(absolute(item["id"], meta["slug"]))}"/>\n'

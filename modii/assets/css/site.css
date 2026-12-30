@@ -1938,6 +1938,302 @@ html:lang(ja) .signal-strip ul {
   color: var(--pine-deep);
 }
 
+/* Vlog --------------------------------------------------------------------- */
+
+.vlog-hero {
+  background:
+    radial-gradient(38rem 30rem at 84% 32%, rgba(212, 169, 100, 0.16), transparent 66%),
+    linear-gradient(180deg, rgba(251, 250, 245, 0.6), rgba(241, 240, 234, 0) 78%);
+}
+
+.vlog-hero .simple-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 350px);
+  gap: clamp(2.4rem, 6vw, 5.5rem);
+  align-items: center;
+}
+
+.vlog-hero .simple-hero-copy {
+  min-width: 0;
+  max-width: 760px;
+}
+
+html:lang(ja) .page--vlog_post .hero--article h1 {
+  font-size: clamp(2.1rem, 3.05vw, 2.9rem);
+  line-height: 1.15;
+}
+
+.vlog-hero-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 455px;
+  isolation: isolate;
+}
+
+.vlog-hero-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(138%, 500px);
+  color: rgba(31, 91, 73, 0.09);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.vlog-hero-knot,
+.vlog-orbit-mark {
+  width: 100%;
+  height: auto;
+}
+
+.vlog-cover {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  width: min(76%, 320px);
+  aspect-ratio: 4 / 5;
+  padding: 1.65rem 1.65rem 1.5rem;
+  overflow: hidden;
+  border-radius: 28px;
+  color: var(--cream);
+  background:
+    radial-gradient(24rem 18rem at 86% 8%, rgba(212, 169, 100, 0.22), transparent 58%),
+    linear-gradient(140deg, #1c4c3a, #0d2b23);
+  box-shadow: 0 30px 64px rgba(20, 60, 48, 0.25), 0 4px 14px rgba(20, 60, 48, 0.1);
+  transform: rotate(2.2deg);
+}
+
+.vlog-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0.8rem;
+  border: 1px solid rgba(212, 169, 100, 0.28);
+  border-radius: 20px;
+  pointer-events: none;
+}
+
+.vlog-cover-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.05rem;
+  border-bottom: 1px solid rgba(212, 169, 100, 0.3);
+  color: var(--brass-bright);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.vlog-cover-kicker {
+  position: relative;
+  z-index: 1;
+  margin: 1.3rem 0 0;
+  color: var(--brass-bright);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.vlog-cover-number {
+  position: relative;
+  z-index: 1;
+  margin: auto 0 -0.2rem;
+  color: var(--cream);
+  font-family: var(--serif);
+  font-size: clamp(8rem, 21vw, 12rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 0.78;
+}
+
+.vlog-cover-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(212, 169, 100, 0.3);
+}
+
+.vlog-cover-topic {
+  font-family: var(--serif);
+  font-size: 2.15rem;
+  line-height: 1;
+  color: var(--brass-bright);
+}
+
+.vlog-cover-note {
+  max-width: 8rem;
+  color: rgba(244, 240, 230, 0.62);
+  font-size: 0.71rem;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-align: right;
+}
+
+.vlog-list-section {
+  padding-top: clamp(2.8rem, 5vw, 4rem);
+  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+}
+
+.vlog-list-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.vlog-list-head .eyebrow {
+  margin-bottom: 0.4rem;
+}
+
+.vlog-list-head h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  line-height: 1.1;
+}
+
+.vlog-list {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vlog-list-item {
+  min-width: 0;
+}
+
+.vlog-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  align-items: stretch;
+  gap: clamp(1.4rem, 4vw, 3.4rem);
+  overflow: hidden;
+  padding: clamp(1.1rem, 2.4vw, 2rem);
+  border: 1px solid var(--line-soft);
+  border-radius: 30px;
+  background: linear-gradient(135deg, rgba(251, 250, 245, 0.92), rgba(235, 231, 219, 0.58));
+  transition: box-shadow 220ms var(--ease), transform 220ms var(--ease);
+}
+
+.vlog-card:hover {
+  box-shadow: 0 24px 55px rgba(20, 60, 48, 0.08);
+  transform: translateY(-2px);
+}
+
+.vlog-card-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(0.5rem, 1.5vw, 1rem) 0;
+}
+
+.vlog-card-top {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.7rem;
+}
+
+.vlog-card-index {
+  color: var(--brass);
+  font-family: var(--serif);
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+}
+
+.vlog-card-top .eyebrow {
+  margin: 0;
+  font-size: 0.64rem;
+}
+
+.vlog-card-copy h3 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.05rem, 3.4vw, 3.2rem);
+  line-height: 1.06;
+}
+
+.vlog-card-copy h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.vlog-card-copy h3 a:hover {
+  color: var(--pine);
+}
+
+.vlog-card-text {
+  max-width: 34rem;
+  margin-bottom: 1.15rem;
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.vlog-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.55rem;
+  margin-bottom: 1.15rem;
+  color: var(--ink-muted);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.vlog-card-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(430px, 46vw, 545px);
+  overflow: hidden;
+  border-radius: 22px;
+  background:
+    radial-gradient(28rem 24rem at 72% 20%, rgba(212, 169, 100, 0.16), transparent 62%),
+    linear-gradient(150deg, #eee8d9, #e5decb);
+  text-decoration: none;
+}
+
+.vlog-card-orbit {
+  position: absolute;
+  width: min(116%, 500px);
+  color: rgba(31, 91, 73, 0.085);
+  pointer-events: none;
+}
+
+.vlog-card-img {
+  position: relative;
+  z-index: 1;
+  width: min(50%, 245px);
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 30px 52px rgba(20, 60, 48, 0.22);
+  transform: rotate(1.6deg);
+  transition: transform 240ms var(--ease);
+}
+
+.vlog-card-art:hover .vlog-card-img {
+  transform: rotate(0) scale(1.012);
+}
+
 /* Guides and article ------------------------------------------------------ */
 
 .guides-section {
@@ -3017,6 +3313,84 @@ html:lang(ja) .signal-strip ul {
   }
 }
 
+@media (max-width: 940px) {
+  .vlog-hero .simple-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 2.6rem;
+  }
+  .vlog-hero-art {
+    min-height: 0;
+    padding: 0.2rem 0 1rem;
+  }
+  .vlog-cover {
+    width: min(68vw, 300px);
+  }
+  .vlog-card {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .vlog-card-art {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vlog-cover {
+    width: min(66vw, 260px);
+    padding: 1.35rem;
+  }
+  .vlog-cover-number {
+    font-size: clamp(7rem, 27vw, 10rem);
+  }
+  .vlog-cover-kicker {
+    margin-top: 1rem;
+  }
+  .vlog-cover-topic {
+    font-size: 1.85rem;
+  }
+  .vlog-card {
+    padding: 1rem;
+    border-radius: 24px;
+  }
+  .vlog-card-copy h3 {
+    font-size: clamp(1.8rem, 8vw, 2.45rem);
+  }
+  .vlog-card-text {
+    font-size: 0.94rem;
+  }
+  .vlog-card-meta {
+    font-size: 0.62rem;
+  }
+  .vlog-card-art {
+    min-height: 360px;
+  }
+  .vlog-card-img {
+    width: min(56%, 220px);
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 440px) {
+  .vlog-cover {
+    width: min(64vw, 235px);
+    padding: 1.2rem;
+  }
+  .vlog-cover-number {
+    font-size: clamp(6.5rem, 26vw, 8.5rem);
+  }
+  .vlog-cover-note {
+    max-width: 6.5rem;
+    font-size: 0.62rem;
+  }
+  .vlog-cover-top {
+    font-size: 0.56rem;
+    letter-spacing: 0.16em;
+  }
+  .vlog-card-art {
+    min-height: 340px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -3032,6 +3406,8 @@ html:lang(ja) .signal-strip ul {
   .related-card:hover,
   .plan-card:hover,
   .guide-card:hover,
+  .vlog-card:hover,
+  .vlog-card-art:hover .vlog-card-img,
   .gallery-card:hover .gallery-media,
   .store-button:hover,
   .button:hover {
