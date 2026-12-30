@@ -1,11 +1,12 @@
-# Xiaowei Dev 作品集与 Modii 官网 SEO 关键词与页面规划
+# Xiaowei Dev 作品集与各 App 官网 SEO 关键词与页面规划
 
 规划日期：2026-12-29
 
 适用范围：
 
 - 根域名 `xiaoweidev.app` 的中英双语开发者作品集（2 个页面）；
-- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（56 个本地化页面）。
+- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（56 个本地化页面）；
+- `tase/` 与 `px-clock/` 下按同一模式生成的独立 App 官网，后续 App 使用同一套生成器。
 
 当前正式域名为 `https://xiaoweidev.app`，canonical、hreflang、OG URL、JSON-LD 和 sitemap 已按该域名生成。以后如果更换域名，修改 `tools/config.json` 的 `origin`，重新运行 `python3 tools/build.py` 和 `python3 tools/check_site.py`，再提交推送。
 
@@ -194,7 +195,8 @@ Modii 的 56 个页面与根作品集的 2 个页面均已输出：
 - Modii 英文站为 `/modii/`；简体 `/modii/zh-hans/`；繁體 `/modii/zh-hant/`；日文 `/modii/ja/`。
 - 根作品集：英文 `/`，简体 `/zh-hans/`。
 - 每种语言自引用 canonical，不同语言通过 hreflang 互指，`x-default` 指英文。
-- `modii/sitemap.xml` 有 56 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含这两份子 sitemap 的索引；根 `robots.txt` 指向根索引。
+- `modii/sitemap.xml` 有 56 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含作品集、Modii 与各 App sitemap 的索引；根 `robots.txt` 指向根索引。
+- 每个 App 站点输出自己的 `/<id>/sitemap.xml`，每条 URL 带该 App 语言集合的 alternates 与 `x-default`。
 - 404 不进入 sitemap，且标记 `noindex`；作品集的两个页面均可收录。
 - 未设置基于 IP 或浏览器语言的强制跳转；语言切换由用户选择。
 - 页面默认不加载 JavaScript；不依赖客户端渲染。内容在 HTML 源码中即可读取。
@@ -259,3 +261,148 @@ Modii 的 56 个页面与根作品集的 2 个页面均已输出：
 - 法务事实来自 App 的 `QuietLegalView.swift`；
 - 没有把竞品功能、价格或评分写进 Modii 页面；
 - 没有制作搜索量、难度、流量或排名预测。
+
+## 11. 独立 App 站点（多 App 生成器）
+
+从 TaSe 开始，App 官网不再复制 Modii 的生成脚本，而是共用 `tools/appsite.py`：
+
+- `tools/apps/<id>/app.json` 定义 App 元信息、语言集合、路径前缀、页面清单、主题色与截图尺寸；
+- `tools/apps/<id>/content/<locale>.py` 提供该语言的 UI 文案与每页文案；
+- `tools/apps/<id>/assets.json` 记录图标、截屏来源与 OG 底色；
+- `python3 tools/prepare_app_assets.py <id>` 生成图标、WebP 截图与 1200×630 OG 图；
+- `python3 tools/build.py` 生成 `/<id>/` 全站与 `/<id>/sitemap.xml`；`tools/check_site.py` 自动发现所有 App，不再写死页面数。
+
+页面结构固定为一页首页、每个关键词一页落地页、Support 与 Privacy。落地页之间互相链接，首页功能区分别指向五/六个落地页，页脚列出全部落地页。
+
+### TaSe（`/tase/`）
+
+- 语言：English `/tase/`、简体 `/tase/zh-hans/`、繁體 `/tase/zh-hant/`；共 24 页。
+- 关键词页：`expense-tracker`、`budget-tracker`、`spending-statistics`、`bookkeeping-widget`、`periodic-bookkeeping`。
+
+### PX Clock / 破晓时钟（`/px-clock/`）
+
+- 语言：English `/px-clock/`、简体 `/px-clock/zh-hans/`、繁體 `/px-clock/zh-hant/`、日本語 `/px-clock/ja/`、Deutsch `/px-clock/de/`；共 40 页。
+- 语言依据：项目内 `en`、`de`、`zh-Hans`、`zh-HK`、`ja` 五套本地化；App Store 当前 listings 列出英/德/简/繁，日语是 App 已支持但商店页尚未列出，因此站点保留 `/ja/`，并在文案中使用 App 内的日文名称。
+- 页面映射：
+
+| 页面 | 英文 URL | 主要意图 | 页面承诺 |
+|---|---|---|---|
+| Home | `/px-clock/` | 品牌 / 组合认知 | 手机变成全屏时钟：19 块表盘、小组件与三件时间小工具 |
+| Full-screen clock | `/px-clock/full-screen-clock/` | 功能理解 / 桌面场景 | 表盘铺满屏幕、入口长在表盘里、常亮设置 |
+| Clock faces | `/px-clock/clock-faces/` | 功能调查 / 风格选择 | 19 块表盘、6 个分组、面板切换与 Pro 锁定 |
+| Clock widgets | `/px-clock/clock-widgets/` | 设备场景 / 桌面美化 | 多尺寸小组件、锁屏形态、24 小时制、透明背景与位置、待机版式 |
+| Time tools | `/px-clock/time-tools/` | 功能调查 | 秒表（计次/最快最慢）、倒计时、倒数日提醒 |
+| Nightstand clock | `/px-clock/standby-clock/` | 场景 / 横向与待机 | 横屏重排、待机与 CarPlay 布局、夜间设置 |
+| Support | `/px-clock/support/` | 售后 / 购买恢复 | 邮件支持、Pro 恢复、小组件与表盘锁定说明 |
+| Privacy | `/px-clock/privacy/` | 信任 / 合规 | 数据留在设备、无账号无广告、网络仅用于购买 |
+
+- 内容边界：表盘数量与名称来自 `LCClockCatalog`；工具行为来自 `Shell/Tools`；小组件能力来自各 Widget 与 `DigitalConfiguration`；隐私段落改写自 App 内 `LegalPrivacy*` 文案。不写价格、评分或“最佳”。
+- 作品集：`tools/hub.json` 的 `px-clock` 卡片已指向 `/px-clock/` 与 `/px-clock/zh-hans/`。
+
+### HabitKit / 随手点点·隨手點點（`/habitkit/`）
+
+- 语言：English `/habitkit/`、简体 `/habitkit/zh-hans/`、繁體 `/habitkit/zh-hant/`、日本語 `/habitkit/ja/`；共 36 页。
+- 语言依据：App 3.0.0 与小组件均为 13 套本地化，站点先覆盖英、简、繁、日四种；`site_names` 在简繁页面显示「随手点点 / 隨手點點」，其余显示 HabitKit。
+- 页面映射：
+
+| 页面 | 英文 URL | 主要意图 | 页面承诺 |
+|---|---|---|---|
+| Home | `/habitkit/` | 品牌 / 组合认知 | 习惯、待办、专注三合一：目标、连续、活力值、小组件 |
+| Habit tracker | `/habitkit/habit-tracker/` | 功能调查 / 工具选型 | 每日目标、每天/工作日/周末/自选星期、标签、时段、暂停 |
+| Habit widgets | `/habitkit/habit-widgets/` | 桌面场景 / 交互 | 单个习惯、今日待办（小中大、App Intent 直接勾选）、本周趋势、当天概览 |
+| Habit statistics | `/habitkit/habit-statistics/` | 数据复盘 | 完成/失败天数、完成率、连续记录、当月日历与历史条 |
+| Habit reminders | `/habitkit/habit-reminders/` | 提醒需求 | 一个习惯多个提醒时间、只在重复日触发、权限提示 |
+| Streaks & badges | `/habitkit/habit-streaks/` | 动机 / 规则理解 | 四条计数规则、7/30/180/360 天徽章、暂停冻结 |
+| Focus timer | `/habitkit/focus-timer/` | 专注场景 | 专注/短休/长休、背景音、简单/严格/许可名单模式 |
+| Support | `/habitkit/support/` | 售后 / 恢复购买 | 邮件支持、专业版恢复、iCloud、提醒与小组件排查 |
+| Privacy | `/habitkit/privacy/` | 信任 / 合规 | 数据在设备与 iCloud、无广告无账号、订阅状态服务说明 |
+
+- 内容边界：目标次数与三类目标、重复星期、时段、提醒、暂停、连续规则、徽章名称、活力值与奖励、统计四指标、四种小组件与尺寸均来自 3.0.0 源码；隐私段落改写自 App 内 `PrivacyLocalizable.xcstrings`，并补充 RevenueCat 订阅状态、通知、照片、屏幕使用时间权限，不写价格与评分。
+- 作品集：`tools/hub.json` 的 `habitkit` 卡片已指向 `/habitkit/` 与 `/habitkit/zh-hans/`。
+
+### HiFocos / HiFocus（`/hifocus/`）
+
+- 语言：English `/hifocus/`、简体 `/hifocus/zh-hans/`、繁體 `/hifocus/zh-hant/`、日本語 `/hifocus/ja/`；共 28 页。
+- 语言依据：App 1.0.4 与小组件均提供英、简、繁、日四套本地化，与 App Store 语言列表一致；品牌名统一使用商店名 HiFocos。
+- 页面映射：
+
+| 页面 | 英文 URL | 主要意图 | 页面承诺 |
+|---|---|---|---|
+| Home | `/hifocus/` | 品牌 / 组合认知 | 扣下开始、锁应用、三种模式、统计与月热力图组件 |
+| Flip focus lock | `/hifocus/flip-focus-lock/` | 核心差异化 / 场景 | 运动传感器确认扣下姿态、屏幕使用时间锁、拿起记为失守 |
+| Focus timer | `/hifocus/focus-timer/` | 计时 / 休息 | 每个标签自带时长、短休长休节奏、背景噪声与结束提示 |
+| Focus modes | `/hifocus/focus-modes/` | 严格程度选择 | 简单可随时停止、困难不许离开应用、白名单仅保留选中的应用 |
+| Focus statistics | `/hifocus/focus-statistics/` | 数据复盘 | 日/周/月/年、专注与放弃、拿起热力图、首次拿起前耐心 |
+| Support | `/hifocus/support/` | 售后 / 恢复购买 | 邮件支持、运动与屏幕使用时间权限、iCloud、恢复买断 |
+| Privacy | `/hifocus/privacy/` | 信任 / 合规 | 数据在应用与 iCloud、运动/屏幕时间/通知权限用途、无广告无账号 |
+
+- 内容边界：扣机流程、1.5 秒稳定窗口、例外应用与系统应用不可锁、失守统计、三种模式说明、标签时长与提醒、短休 5 分钟/长休 30 分钟/4 次短休、白噪音与提示音、日/月/年统计与月热力大组件、免费 3 标签与 3 任务、买断解锁 iCloud 与白名单，均来自 1.0.4 源码；不写价格与评分。
+- 截图：英文与简体为 App 真机界面截图（顶部语录区已裁掉），模式与统计取自官方 App Store 上架截图并裁去营销标题与设备边框；繁體与日文使用英文截图回退。
+- 作品集：`tools/hub.json` 的 `hifocos` 卡片已指向 `/hifocus/` 与 `/hifocus/zh-hans/`。
+
+### MoAppDev（`/moappdev/`）
+
+- 语言：English `/moappdev/`、简体 `/moappdev/zh-hans/`；共 12 页。
+- 语言依据：App 3.0.1 与 Mac 版仅提供英、简两套本地化（`Localizable.xcstrings` 的 en / zh-Hans），App Store 语言列表也仅 EN / ZH。
+- 页面映射：
+
+| 页面 | 英文 URL | 主要意图 | 页面承诺 |
+|---|---|---|---|
+| Home | `/moappdev/` | 品牌 / 工具认知 | API 密钥接 App Store Connect、每款应用一屏、趋势与小组件 |
+| Sales overview | `/moappdev/sales-overview/` | 日常看数 | 一天/七天/30 天/本周/本月、日期切换、应用卡片与内购 |
+| App detail | `/moappdev/app-detail/` | 单款应用复盘 | 总览/收入/下载/设备/趋势、上一区间变化、地区 TOP |
+| Downloads and updates | `/moappdev/downloads-updates/` | 渠道与版本 | 首次下载/重新下载/更新拆分、日均、国家地图与排名 |
+| Support | `/moappdev/support/` | 配置与排障 | API 密钥字段与角色、Vendor Number、报告为空、请求额度 |
+| Privacy | `/moappdev/privacy/` | 信任 | 密钥存本机钥匙串、数据不上传、小组件读取本地摘要 |
+
+- 内容边界：Issuer ID / Key ID / .p8 / Vendor Number 字段与 Admin、Sales and Reports 角色、五个区间、四个合计（收入/下载/更新/内购）、五个详情标签、地区摘要、趋势的日/周/月版本、下载页三视图与国家地图、small/medium 小组件、Mac 版，均来自 3.0.1 源码与官方上架截图；不写价格与评分。
+- 截图：三张官方 App Store 上架截图裁去营销标题与设备边框；简体沿用英文截图。
+- 作品集：`tools/hub.json` 的 `moappdev` 卡片已指向 `/moappdev/` 与 `/moappdev/zh-hans/`。
+
+### Music-list（`/music-list/`）
+
+- 语言：English `/music-list/`、简体 `/music-list/zh-hans/`、繁體 `/music-list/zh-hant/`；共 18 页。
+- 语言依据：App 1.1.2 的 `Localizable.xcstrings` 与 App Store 语言列表均为英、简、繁三套；无日文。
+- 页面映射：
+
+| 页面 | 英文 URL | 主要意图 | 页面承诺 |
+|---|---|---|---|
+| Home | `/music-list/` | 品牌 / 场景 | 大号数字时钟、Apple Music 播放、两种小组件与买断会员 |
+| Flip clock | `/music-list/flip-clock/` | 时钟 / 桌面场景 | 日期星期、逐秒刷新、封面模糊背景、隐藏状态栏 |
+| Music widget | `/music-list/music-widget/` | 小组件 / 桌面控制 | Default 与 Colorful、三种尺寸、小组件内播放控制 |
+| Now playing | `/music-list/now-playing/` | 播放 / 歌单 | MusicKit 连接说明、上一首/播放暂停/下一首、喜欢、最近与推荐歌单 |
+| Support | `/music-list/support/` | 排障 / 恢复购买 | 音乐权限、队列为空、试用结束、小组件刷新、恢复买断 |
+| Privacy | `/music-list/privacy/` | 信任 | MusicKit 访问范围、系统播放器、无账号、购买经 Apple |
+
+- 内容边界：内置数字时钟字体与逐秒刷新、日期与星期、封面模糊背景、隐藏状态栏、MusicKit 连接页文案、系统播放器、最近播放回退到个人推荐、心形走 Apple Music ratings 接口、Default/Colorful 小组件各支持 small/medium/large、MusicControlIntent、试用按收听次数与一次性买断 `com.indie.musicist.lifetime`，均来自 1.1.2 源码；不写价格与评分。
+- 截图：取自 `2026-12-04/appstore-asc-final12/iPhone` 的三张 6.9 英寸界面图，裁去模拟设备边框；三种语言共用简体界面截图（`screen_fallback: zh-hans`）。
+- 作品集：`tools/hub.json` 的 `music-list` 卡片已指向 `/music-list/` 与 `/music-list/zh-hans/`。
+
+### PickPix 回声相册（`/pickpix/`）
+
+- 语言：English `/pickpix/`、简体 `/pickpix/zh-hans/`、Tiếng Việt `/pickpix/vi/`；共 21 页。
+- 语言依据：App 2.4.0 的 `knownRegions` 与两份 `xcstrings` 只有 en、zh-Hans、vi，App Store 语言列表亦为 EN / ZH / VI；不做繁体页面。
+- 页面映射：
+
+| 页面 | 英文 URL | 主要意图 | 页面承诺 |
+|---|---|---|---|
+| Home | `/pickpix/` | 品牌 / 场景 | 随机抽一组、滑动保留删除、空白相簿与连拍、相关照片 |
+| Photo cleanup | `/pickpix/photo-cleanup/` | 核心整理动作 | 一组照片、两向滑动、保留撤销、收藏确认、空白与连拍清理 |
+| Random review | `/pickpix/random-photo-review/` | 回顾入口 | 随机/今日/月份/类型/相簿五组、月份未回顾数量、回顾日历与年份进度 |
+| Photo albums | `/pickpix/photo-albums/` | 相簿管理 | 全部/连拍/空白三入口、每个相簿的回顾进度、加入相簿或新建 |
+| Related photos | `/pickpix/related-photos/` | 近重复清理 | 同一天或同一地点聚合、连拍留一删其余、地点在地图中打开 |
+| Support | `/pickpix/support/` | 排障 | 相册权限、iCloud 下载、每日免费组数、恢复 Pro、最近删除 |
+| Privacy | `/pickpix/privacy/` | 信任 | PhotoKit 读写范围、iCloud 按需下载、删除走系统、买断经 Apple |
+
+- 内容边界：随机抽取与去重采样、每轮张数配置、左滑保留与滑动删除、收藏删除确认、震动反馈、五类回顾分组、按月份与相簿的未回顾数量、回顾日历与按拍摄年份进度、连拍组「留一删其余」、空白相簿批量删除、相簿搜索与新建、地点回顾与地图打开、每日免费组数与 `com.photoorganizer.pro.lifetime` 买断，均来自 2.4.0 源码与 `Localizable.xcstrings`；不写价格与评分。
+- 截图：取自 `screenshots/6.9inch/{en,zh-Hans,vi}` 的真实界面；越南语缺 albums/albumDetail/albumsEmpty/unfiled 四张，按 `screen_fallback: en` 回退。
+- 作品集：`tools/hub.json` 的 `pickpix` 卡片已指向 `/pickpix/` 与 `/pickpix/zh-hans/`。
+
+### 新 App 接入清单
+
+1. 在 `tools/apps/<id>/` 写 `app.json`、`assets.json` 与各语言 `content/*.py`，`base_path` 必须是 `/<id>/`；
+2. 截图统一缩放到 720 宽并登记 `screens` 的宽高；所有 `img` 必须有 alt 与 width/height；
+3. 运行 `prepare_app_assets.py`、`build.py`、`check_site.py`；
+4. 在 `tools/hub.json` 增加 `localPath`（en / zh-hans）与 `cta`，并更新本文件的页面映射与语言范围；
+5. 每个语言的 title 与 description 必须在该语言全站唯一，title ≤70 字符、description ≤180 字符。
+

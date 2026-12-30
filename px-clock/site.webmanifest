@@ -1,0 +1,25 @@
+{
+  "name": "PX Clock",
+  "short_name": "PX Clock",
+  "description": "Turn an iPhone or iPad into a full-screen clock: nineteen faces, Home Screen and lock screen widgets, a stopwatch, countdowns and day counts.",
+  "lang": "en",
+  "start_url": "/px-clock/",
+  "scope": "/px-clock/",
+  "display": "standalone",
+  "background_color": "#F5F3EE",
+  "theme_color": "#F2A03D",
+  "icons": [
+    {
+      "src": "/px-clock/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/px-clock/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

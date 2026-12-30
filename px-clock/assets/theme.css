@@ -1,0 +1,15 @@
+/* Generated from tools/apps/px-clock/app.json. Do not edit by hand. */
+:root {
+  --bg: #F5F3EE;
+  --bg_alt: #ECE8DF;
+  --surface: #FFFFFF;
+  --ink: #151A22;
+  --muted: #5A6270;
+  --brand: #F2A03D;
+  --brand_deep: #8A4E0C;
+  --brand_soft: #FBE4C2;
+  --accent: #E4572E;
+  --line: rgba(21, 26, 34, 0.14);
+  --radius: 20px;
+  --shadow: 0 22px 50px rgba(44, 35, 22, 0.16);
+}

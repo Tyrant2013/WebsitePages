@@ -1,0 +1,15 @@
+/* Generated from tools/apps/hifocus/app.json. Do not edit by hand. */
+:root {
+  --bg: #FBEDD2;
+  --bg_alt: #F6E3C0;
+  --surface: #FFFAEE;
+  --ink: #3B2A0E;
+  --muted: #7B6845;
+  --brand: #8A6A22;
+  --brand_deep: #5C4412;
+  --brand_soft: #F3E2BD;
+  --accent: #EE9C6B;
+  --line: rgba(59, 42, 14, 0.16);
+  --radius: 22px;
+  --shadow: 0 22px 50px rgba(93, 70, 33, 0.16);
+}

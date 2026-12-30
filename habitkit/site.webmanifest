@@ -1,0 +1,25 @@
+{
+  "name": "HabitKit",
+  "short_name": "HabitKit",
+  "description": "Track daily habits with targets, tags and reminders, follow streaks and monthly statistics, and check in from the Home Screen — habits, todos and focus in one app.",
+  "lang": "en",
+  "start_url": "/habitkit/",
+  "scope": "/habitkit/",
+  "display": "standalone",
+  "background_color": "#FBF4E7",
+  "theme_color": "#9DB33E",
+  "icons": [
+    {
+      "src": "/habitkit/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/habitkit/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

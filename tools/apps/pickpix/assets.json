@@ -1,0 +1,51 @@
+{
+  "icon": "/Users/zhuangxiaowei/Projects/PhotoOrganizer/PhotoOrganizer/Assets.xcassets/AppIcon.appiconset/图标.png",
+  "og_background": [239, 231, 216],
+  "og_accent": "#C98A5C",
+  "screens": {
+    "en": {
+      "dir": "/Users/zhuangxiaowei/Projects/PhotoOrganizer/screenshots/6.9inch/en",
+      "files": {
+        "home": "home",
+        "menu": "menu",
+        "related": "related",
+        "albums": "albums",
+        "organize": "organize",
+        "month-picker": "monthPicker",
+        "album-detail": "albumDetail",
+        "add-to-album": "addToAlbum",
+        "albums-empty": "albumsEmpty",
+        "album-picker": "albumPicker",
+        "unfiled": "unfiled"
+      }
+    },
+    "zh-hans": {
+      "dir": "/Users/zhuangxiaowei/Projects/PhotoOrganizer/screenshots/6.9inch/zh-Hans",
+      "files": {
+        "home": "home",
+        "menu": "menu",
+        "related": "related",
+        "albums": "albums",
+        "organize": "organize",
+        "month-picker": "monthPicker",
+        "album-detail": "albumDetail",
+        "add-to-album": "addToAlbum",
+        "albums-empty": "albumsEmpty",
+        "album-picker": "albumPicker",
+        "unfiled": "unfiled"
+      }
+    },
+    "vi": {
+      "dir": "/Users/zhuangxiaowei/Projects/PhotoOrganizer/screenshots/6.9inch/vi",
+      "files": {
+        "home": "home",
+        "menu": "menu",
+        "related": "related",
+        "organize": "organize",
+        "month-picker": "monthPicker",
+        "add-to-album": "addToAlbum",
+        "album-picker": "albumPicker"
+      }
+    }
+  }
+}

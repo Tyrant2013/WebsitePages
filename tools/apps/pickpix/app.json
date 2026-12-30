@@ -1,0 +1,148 @@
+{
+  "id": "pickpix",
+  "origin": "https://xiaoweidev.app",
+  "base_path": "/pickpix/",
+  "site_name": "PickPix",
+  "site_names": {
+    "en": "PickPix",
+    "zh-hans": "回声相册",
+    "vi": "PickPix"
+  },
+  "app_store_url": "https://apps.apple.com/app/id6798086052",
+  "app_store_id": "6798086052",
+  "email": "knowtimefeeback@163.com",
+  "last_modified": "2026-12-30",
+  "operating_system": "iOS, iPadOS",
+  "category": "PhotoVideoApplication",
+  "default_locale": "en",
+  "screen_fallback": "en",
+  "locales": [
+    {
+      "id": "en",
+      "prefix": "",
+      "html_lang": "en",
+      "hreflang": "en",
+      "og_locale": "en_US",
+      "label": "English",
+      "short_label": "EN",
+      "content": "en.py"
+    },
+    {
+      "id": "zh-hans",
+      "prefix": "zh-hans/",
+      "html_lang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "og_locale": "zh_CN",
+      "label": "简体中文",
+      "short_label": "简",
+      "content": "zh_hans.py"
+    },
+    {
+      "id": "vi",
+      "prefix": "vi/",
+      "html_lang": "vi",
+      "hreflang": "vi",
+      "og_locale": "vi_VN",
+      "label": "Tiếng Việt",
+      "short_label": "VI",
+      "content": "vi.py"
+    }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "slug": "",
+      "kind": "home"
+    },
+    {
+      "key": "photo-cleanup",
+      "slug": "photo-cleanup",
+      "kind": "landing"
+    },
+    {
+      "key": "random-photo-review",
+      "slug": "random-photo-review",
+      "kind": "landing"
+    },
+    {
+      "key": "photo-albums",
+      "slug": "photo-albums",
+      "kind": "landing"
+    },
+    {
+      "key": "related-photos",
+      "slug": "related-photos",
+      "kind": "landing"
+    },
+    {
+      "key": "support",
+      "slug": "support",
+      "kind": "support"
+    },
+    {
+      "key": "privacy",
+      "slug": "privacy",
+      "kind": "privacy"
+    }
+  ],
+  "theme": {
+    "bg": "#F6F1E6",
+    "bg_alt": "#EFE7D8",
+    "surface": "#FFFCF6",
+    "ink": "#322E27",
+    "muted": "#6E6659",
+    "brand": "#6E8B63",
+    "brand_deep": "#47603F",
+    "brand_soft": "#E4EBDB",
+    "accent": "#C98A5C",
+    "line": "rgba(50, 46, 39, 0.16)",
+    "radius": "22px",
+    "shadow": "0 22px 50px rgba(80, 70, 50, 0.15)"
+  },
+  "screens": {
+    "home": {
+      "width": 720,
+      "height": 1565
+    },
+    "menu": {
+      "width": 720,
+      "height": 1565
+    },
+    "related": {
+      "width": 720,
+      "height": 1565
+    },
+    "albums": {
+      "width": 720,
+      "height": 1565
+    },
+    "organize": {
+      "width": 720,
+      "height": 1565
+    },
+    "month-picker": {
+      "width": 720,
+      "height": 1565
+    },
+    "album-detail": {
+      "width": 720,
+      "height": 1565
+    },
+    "add-to-album": {
+      "width": 720,
+      "height": 1565
+    },
+    "albums-empty": {
+      "width": 720,
+      "height": 1565
+    },
+    "album-picker": {
+      "width": 720,
+      "height": 1565
+    },
+    "unfiled": {
+      "width": 720,
+      "height": 1565
+    }
+  }
+}

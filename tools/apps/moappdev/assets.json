@@ -1,0 +1,15 @@
+{
+  "icon": "/Users/zhuangxiaowei/Projects/MoAppConnectInfo/MoAppConnectInfo/Assets.xcassets/AppIcon.appiconset/1024.png",
+  "og_background": [232, 237, 246],
+  "og_accent": "#3F6FE0",
+  "screens": {
+    "en": {
+      "dir": "/Users/zhuangxiaowei/Projects/MoAppConnectInfo/Design/site-shots",
+      "files": {
+        "overview": "overview",
+        "app-detail": "app-detail",
+        "downloads": "downloads"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "icon": "/Users/zhuangxiaowei/Projects/MDTracker/Shared/Assets.xcassets/AppIcon.appiconset/1024.png",
+  "og_background": [247, 238, 219],
+  "og_accent": "#F0B429",
+  "screens": {
+    "en": {
+      "dir": "/Users/zhuangxiaowei/Projects/MDTracker/design/appstore-shots/raw/iphone/en",
+      "files": {
+        "home": "home-0",
+        "budget": "home-1",
+        "balance": "home-2",
+        "calendar": "home-3",
+        "jar": "home-4",
+        "cats": "home-5",
+        "entry": "entry",
+        "trend": "trend"
+      }
+    },
+    "zh-hans": {
+      "dir": "/Users/zhuangxiaowei/Projects/MDTracker/design/appstore-shots/raw/iphone/zh-Hans",
+      "files": {
+        "home": "home-0",
+        "budget": "home-1",
+        "balance": "home-2",
+        "calendar": "home-3",
+        "jar": "home-4",
+        "cats": "home-5",
+        "entry": "entry",
+        "trend": "trend"
+      }
+    },
+    "zh-hant": {
+      "dir": "/Users/zhuangxiaowei/Projects/MDTracker/design/appstore-shots/raw/iphone/zh-HK",
+      "files": {
+        "home": "home-0",
+        "budget": "home-1",
+        "balance": "home-2",
+        "calendar": "home-3",
+        "jar": "home-4",
+        "cats": "home-5",
+        "entry": "entry",
+        "trend": "trend"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Music-list",
+  "short_name": "Music-list",
+  "description": "A large digital clock with the date, weekday and current song, plus Home Screen widgets in two styles with playback controls built in.",
+  "lang": "en",
+  "start_url": "/music-list/",
+  "scope": "/music-list/",
+  "display": "standalone",
+  "background_color": "#F6EFE7",
+  "theme_color": "#A8542A",
+  "icons": [
+    {
+      "src": "/music-list/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/music-list/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

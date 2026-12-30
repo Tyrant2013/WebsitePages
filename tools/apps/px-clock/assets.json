@@ -1,0 +1,72 @@
+{
+  "icon": "/Users/zhuangxiaowei/Projects/littleclock/LittleClock/LittleClock/Assets.xcassets/AppIcon.appiconset/1024.png",
+  "og_background": [245, 243, 238],
+  "og_accent": "#F2A03D",
+  "screens": {
+    "en": {
+      "dir": "/Users/zhuangxiaowei/Projects/littleclock/LittleClock/design/dev/screens/face-shots/en",
+      "files": {
+        "default": "D_R_D_0-en",
+        "skeuomorph": "D_R_Z_0-en",
+        "sunshine": "D_R_S_0-en",
+        "duck": "D_R_DK_1-en",
+        "childlike": "D_R_C_1-en",
+        "digital-a": "D_R_F_1-en",
+        "daily": "H_C_D_0-en",
+        "kitty": "D_R_K_0-en"
+      }
+    },
+    "zh-hans": {
+      "dir": "/Users/zhuangxiaowei/Projects/littleclock/LittleClock/design/dev/screens/face-shots/zh_hans",
+      "files": {
+        "default": "D_R_D_0-zh-Hans",
+        "skeuomorph": "D_R_Z_0-zh-Hans",
+        "sunshine": "D_R_S_0-zh-Hans",
+        "duck": "D_R_DK_1-zh-Hans",
+        "childlike": "D_R_C_1-zh-Hans",
+        "digital-a": "D_R_F_1-zh-Hans",
+        "daily": "H_C_D_0-zh-Hans",
+        "kitty": "D_R_K_0-zh-Hans"
+      }
+    },
+    "zh-hant": {
+      "dir": "/Users/zhuangxiaowei/Projects/littleclock/LittleClock/design/dev/screens/face-shots/zh_hk",
+      "files": {
+        "default": "D_R_D_0-zh-HK",
+        "skeuomorph": "D_R_Z_0-zh-HK",
+        "sunshine": "D_R_S_0-zh-HK",
+        "duck": "D_R_DK_1-zh-HK",
+        "childlike": "D_R_C_1-zh-HK",
+        "digital-a": "D_R_F_1-zh-HK",
+        "daily": "H_C_D_0-zh-HK",
+        "kitty": "D_R_K_0-zh-HK"
+      }
+    },
+    "ja": {
+      "dir": "/Users/zhuangxiaowei/Projects/littleclock/LittleClock/design/dev/screens/face-shots/ja",
+      "files": {
+        "default": "D_R_D_0-ja",
+        "skeuomorph": "D_R_Z_0-ja",
+        "sunshine": "D_R_S_0-ja",
+        "duck": "D_R_DK_1-ja",
+        "childlike": "D_R_C_1-ja",
+        "digital-a": "D_R_F_1-ja",
+        "daily": "H_C_D_0-ja",
+        "kitty": "D_R_K_0-ja"
+      }
+    },
+    "de": {
+      "dir": "/Users/zhuangxiaowei/Projects/littleclock/LittleClock/design/dev/screens/face-shots/de",
+      "files": {
+        "default": "D_R_D_0-de",
+        "skeuomorph": "D_R_Z_0-de",
+        "sunshine": "D_R_S_0-de",
+        "duck": "D_R_DK_1-de",
+        "childlike": "D_R_C_1-de",
+        "digital-a": "D_R_F_1-de",
+        "daily": "H_C_D_0-de",
+        "kitty": "D_R_K_0-de"
+      }
+    }
+  }
+}

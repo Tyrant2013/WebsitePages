@@ -1,0 +1,96 @@
+{
+  "id": "moappdev",
+  "origin": "https://xiaoweidev.app",
+  "base_path": "/moappdev/",
+  "site_name": "MoAppDev",
+  "app_store_url": "https://apps.apple.com/app/id1638682919",
+  "app_store_id": "1638682919",
+  "email": "knowtimefeeback@163.com",
+  "last_modified": "2026-12-30",
+  "operating_system": "iOS, iPadOS, macOS",
+  "category": "DeveloperApplication",
+  "default_locale": "en",
+  "screen_fallback": "en",
+  "locales": [
+    {
+      "id": "en",
+      "prefix": "",
+      "html_lang": "en",
+      "hreflang": "en",
+      "og_locale": "en_US",
+      "label": "English",
+      "short_label": "EN",
+      "content": "en.py"
+    },
+    {
+      "id": "zh-hans",
+      "prefix": "zh-hans/",
+      "html_lang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "og_locale": "zh_CN",
+      "label": "简体中文",
+      "short_label": "简",
+      "content": "zh_hans.py"
+    }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "slug": "",
+      "kind": "home"
+    },
+    {
+      "key": "sales-overview",
+      "slug": "sales-overview",
+      "kind": "landing"
+    },
+    {
+      "key": "app-detail",
+      "slug": "app-detail",
+      "kind": "landing"
+    },
+    {
+      "key": "downloads-updates",
+      "slug": "downloads-updates",
+      "kind": "landing"
+    },
+    {
+      "key": "support",
+      "slug": "support",
+      "kind": "support"
+    },
+    {
+      "key": "privacy",
+      "slug": "privacy",
+      "kind": "privacy"
+    }
+  ],
+  "theme": {
+    "bg": "#F3F5F9",
+    "bg_alt": "#E8EDF6",
+    "surface": "#FFFFFF",
+    "ink": "#172033",
+    "muted": "#5B6678",
+    "brand": "#3F6FE0",
+    "brand_deep": "#24479B",
+    "brand_soft": "#DDE6FB",
+    "accent": "#2FA377",
+    "line": "rgba(23, 32, 51, 0.14)",
+    "radius": "20px",
+    "shadow": "0 22px 48px rgba(30, 45, 80, 0.14)"
+  },
+  "screens": {
+    "overview": {
+      "width": 720,
+      "height": 1551
+    },
+    "app-detail": {
+      "width": 720,
+      "height": 1551
+    },
+    "downloads": {
+      "width": 720,
+      "height": 1551
+    }
+  }
+}

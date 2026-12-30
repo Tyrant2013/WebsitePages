@@ -16,6 +16,8 @@ import sys
 from pathlib import Path
 from urllib.parse import quote
 
+import appsite
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "tools" / "config.json").read_text(encoding="utf-8"))
 LEGAL = json.loads((ROOT / "tools" / "legal" / "legal.json").read_text(encoding="utf-8"))
@@ -1559,7 +1561,8 @@ def robots_txt() -> str:
     return f"User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n"
 
 
-def sitemap_xml() -> tuple[str, str]:
+def sitemap_xml(apps: list | None = None) -> tuple[str, str]:
+    apps = apps or []
     url_entries = []
     for meta in PAGE_META:
         for locale in LOCALES:
@@ -1596,7 +1599,12 @@ def sitemap_xml() -> tuple[str, str]:
         f"    <lastmod>{esc(LAST_MODIFIED)}</lastmod>\n  </sitemap>\n"
         f"  <sitemap>\n    <loc>{esc(SITE_URL)}sitemap.xml</loc>\n"
         f"    <lastmod>{esc(LAST_MODIFIED)}</lastmod>\n  </sitemap>\n"
-        "</sitemapindex>\n"
+        + "".join(
+            f"  <sitemap>\n    <loc>{esc(app.origin + app.base_path)}sitemap.xml</loc>\n"
+            f"    <lastmod>{esc(app.config['last_modified'])}</lastmod>\n  </sitemap>\n"
+            for app in apps
+        )
+        + "</sitemapindex>\n"
     )
     return site_map, index
 
@@ -1642,6 +1650,9 @@ def headers_file() -> str:
             "  Cache-Control: public, max-age=0, must-revalidate",
             "",
             "/modii/assets/*",
+            "  Cache-Control: public, max-age=86400, stale-while-revalidate=86400",
+            "",
+            "/*/assets/*",
             "  Cache-Control: public, max-age=86400, stale-while-revalidate=86400",
             "",
             "/assets/*",
@@ -1725,7 +1736,8 @@ def build() -> None:
     write("zh-hans/index.html", hub_page("zh-hans"))
     write("404.html", hub_404())
     write("robots.txt", robots_txt())
-    site_map, sitemap_index = sitemap_xml()
+    app_sites = appsite.build_all(ROOT)
+    site_map, sitemap_index = sitemap_xml(app_sites)
     write("modii/sitemap.xml", site_map)
     write("sitemap-hub.xml", hub_sitemap_xml())
     write("sitemap.xml", sitemap_index)
@@ -1736,8 +1748,13 @@ def build() -> None:
 
     count = len(LOCALES) * len(PAGE_META)
     print(f"Built {count} Modii pages ({len(PAGE_META)} pages × {len(LOCALES)} locales).")
+    for app in app_sites:
+        print(
+            f"Built {len(app.pages) * len(app.locales)} {app.site_name} pages "
+            f"({len(app.pages)} pages × {len(app.locales)} locales) at {app.base_path}."
+        )
     print(f"Built {len(HUB['apps'])} app cards and 2 developer portfolio pages (en, zh-hans).")
-    print("Built 404, robots.txt, root sitemap index, hub sitemap, Modii sitemap, _headers, _redirects and site.webmanifest.")
+    print("Built 404, robots.txt, root sitemap index, app sitemaps, _headers, _redirects and manifests.")
     if "example.com" in ORIGIN:
         print("NOTE: origin is still the reserved placeholder https://example.com.")
         print("      Set tools/config.json → origin, then run python3 tools/build.py again.")

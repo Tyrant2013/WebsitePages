@@ -120,6 +120,14 @@
         "zh-hans": "快速记账，管理收支，让每一笔开销都清清楚楚。"
       },
       "storeUrl": "https://apps.apple.com/app/id1641620172",
+      "localPath": {
+        "en": "/tase/",
+        "zh-hans": "/tase/zh-hans/"
+      },
+      "cta": {
+        "en": "Explore TaSe",
+        "zh-hans": "了解 TaSe"
+      },
       "icon": "tase.png",
       "theme": "light",
       "category": "FinanceApplication",
@@ -142,6 +150,14 @@
         "zh-hans": "在桌面小组件里直接控制音乐播放，抬手即用。"
       },
       "storeUrl": "https://apps.apple.com/app/id6469257865",
+      "localPath": {
+        "en": "/music-list/",
+        "zh-hans": "/music-list/zh-hans/"
+      },
+      "cta": {
+        "en": "Explore Music-list",
+        "zh-hans": "了解 Music-list"
+      },
       "icon": "music-list.png",
       "theme": "light",
       "category": "MusicApplication",
@@ -164,6 +180,14 @@
         "zh-hans": "记录习惯，改变自己，做更好的自己。"
       },
       "storeUrl": "https://apps.apple.com/app/id6451414190",
+      "localPath": {
+        "en": "/habitkit/",
+        "zh-hans": "/habitkit/zh-hans/"
+      },
+      "cta": {
+        "en": "Explore HabitKit",
+        "zh-hans": "了解随手点点"
+      },
       "icon": "habitkit.png",
       "theme": "light",
       "category": "ProductivityApplication",
@@ -186,6 +210,14 @@
         "zh-hans": "越简单，越专注，只需心无旁骛。"
       },
       "storeUrl": "https://apps.apple.com/app/id6446201014",
+      "localPath": {
+        "en": "/hifocus/",
+        "zh-hans": "/hifocus/zh-hans/"
+      },
+      "cta": {
+        "en": "Explore HiFocos",
+        "zh-hans": "了解 HiFocos"
+      },
       "icon": "hifocos.png",
       "theme": "light",
       "category": "UtilitiesApplication",
@@ -204,10 +236,18 @@
         "zh-hans": "破晓时钟 - 让手机变成桌面的时钟摆件"
       },
       "desc": {
-        "en": "A simple and easy to use clock.",
-        "zh-hans": "简洁好用的时钟，看一眼就知道时间。"
+        "en": "A full-screen clock for iPhone and iPad, with nineteen faces, widgets and three time tools.",
+        "zh-hans": "把 iPhone 与 iPad 变成全屏时钟：十九块表盘、小组件与三件时间小工具。"
       },
       "storeUrl": "https://apps.apple.com/app/id1596562904",
+      "localPath": {
+        "en": "/px-clock/",
+        "zh-hans": "/px-clock/zh-hans/"
+      },
+      "cta": {
+        "en": "Explore PX Clock",
+        "zh-hans": "了解破晓时钟"
+      },
       "icon": "px-clock.png",
       "theme": "light",
       "category": "LifestyleApplication",
@@ -230,6 +270,14 @@
         "zh-hans": "随时随地查看 App Store 销售与趋势报告。"
       },
       "storeUrl": "https://apps.apple.com/app/id1638682919",
+      "localPath": {
+        "en": "/moappdev/",
+        "zh-hans": "/moappdev/zh-hans/"
+      },
+      "cta": {
+        "en": "Explore MoAppDev",
+        "zh-hans": "了解 MoAppDev"
+      },
       "icon": "moappdev.png",
       "theme": "light",
       "category": "DeveloperApplication",
@@ -252,6 +300,14 @@
         "zh-hans": "按随机、彼时此刻、月份、类型、相簿分组抽取照片，回顾并整理相册。"
       },
       "storeUrl": "https://apps.apple.com/app/id6798086052",
+      "localPath": {
+        "en": "/pickpix/",
+        "zh-hans": "/pickpix/zh-hans/"
+      },
+      "cta": {
+        "en": "Explore PickPix",
+        "zh-hans": "了解回声相册"
+      },
       "icon": "pickpix.png",
       "theme": "light",
       "category": "MultimediaApplication",

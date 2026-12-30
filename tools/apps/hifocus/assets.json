@@ -1,0 +1,29 @@
+{
+  "icon": "/Users/zhuangxiaowei/Projects/OneThinkFocus/OneThinkFocus/Assets.xcassets/AppIcon.appiconset/1024.png",
+  "og_background": [246, 227, 192],
+  "og_accent": "#EE9C6B",
+  "screens": {
+    "en": {
+      "dir": "/Users/zhuangxiaowei/Projects/OneThinkFocus/design/site-shots/en",
+      "files": {
+        "home": "home",
+        "picker": "picker",
+        "tags": "tags",
+        "settings": "settings",
+        "modes": "modes",
+        "stats-day": "stats-day",
+        "stats-month": "stats-month",
+        "stats-year": "stats-year"
+      }
+    },
+    "zh-hans": {
+      "dir": "/Users/zhuangxiaowei/Projects/OneThinkFocus/design/site-shots/zh-Hans",
+      "files": {
+        "home": "home",
+        "picker": "picker",
+        "tags": "tags",
+        "settings": "settings"
+      }
+    }
+  }
+}

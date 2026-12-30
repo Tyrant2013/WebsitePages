@@ -1,0 +1,49 @@
+{
+  "icon": "/Users/zhuangxiaowei/Projects/SmallHabits/SmallHabits/Assets.xcassets/AppIcon.appiconset/1024.png",
+  "og_background": [244, 233, 214],
+  "og_accent": "#9DB33E",
+  "screens": {
+    "en": {
+      "dir": "/Users/zhuangxiaowei/Projects/SmallHabits/design/appstore-screenshots/iphone-6.9/en",
+      "files": {
+        "home": "en-01-home",
+        "todo": "en-02-todo",
+        "focus": "en-03-focus",
+        "detail": "en-04-habit-detail",
+        "vitality": "en-05-vitality",
+        "sentence": "en-06-daily-sentence",
+        "stats": "en-07-statistics",
+        "rewards": "en-08-rewards",
+        "growth": "en-09-growth"
+      }
+    },
+    "zh-hans": {
+      "dir": "/Users/zhuangxiaowei/Projects/SmallHabits/design/appstore-screenshots/iphone-6.9/zh-Hans",
+      "files": {
+        "home": "zh-Hans-01-home",
+        "todo": "zh-Hans-02-todo",
+        "focus": "zh-Hans-03-focus",
+        "detail": "zh-Hans-04-habit-detail",
+        "vitality": "zh-Hans-05-vitality",
+        "sentence": "zh-Hans-06-daily-sentence",
+        "stats": "zh-Hans-07-statistics",
+        "rewards": "zh-Hans-08-rewards",
+        "growth": "zh-Hans-09-growth"
+      }
+    },
+    "zh-hant": {
+      "dir": "/Users/zhuangxiaowei/Projects/SmallHabits/design/appstore-screenshots/iphone-6.9/zh-Hant",
+      "files": {
+        "home": "zh-Hant-01-home",
+        "todo": "zh-Hant-02-todo",
+        "focus": "zh-Hant-03-focus",
+        "detail": "zh-Hant-04-habit-detail",
+        "vitality": "zh-Hant-05-vitality",
+        "sentence": "zh-Hant-06-daily-sentence",
+        "stats": "zh-Hant-07-statistics",
+        "rewards": "zh-Hant-08-rewards",
+        "growth": "zh-Hant-09-growth"
+      }
+    }
+  }
+}

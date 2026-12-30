@@ -1,0 +1,15 @@
+/* Generated from tools/apps/habitkit/app.json. Do not edit by hand. */
+:root {
+  --bg: #FBF4E7;
+  --bg_alt: #F4E9D6;
+  --surface: #FFFDF7;
+  --ink: #35271B;
+  --muted: #6D5B49;
+  --brand: #9DB33E;
+  --brand_deep: #55661B;
+  --brand_soft: #E9EFC7;
+  --accent: #E08968;
+  --line: rgba(53, 39, 27, 0.14);
+  --radius: 22px;
+  --shadow: 0 22px 50px rgba(84, 66, 38, 0.14);
+}

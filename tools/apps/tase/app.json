@@ -1,0 +1,80 @@
+{
+  "id": "tase",
+  "origin": "https://xiaoweidev.app",
+  "base_path": "/tase/",
+  "site_name": "TaSe",
+  "app_store_url": "https://apps.apple.com/app/id1641620172",
+  "app_store_id": "1641620172",
+  "email": "knowtimefeeback@163.com",
+  "last_modified": "2026-12-29",
+  "operating_system": "iOS",
+  "category": "FinanceApplication",
+  "default_locale": "en",
+  "screen_fallback": "en",
+  "locales": [
+    {
+      "id": "en",
+      "prefix": "",
+      "html_lang": "en",
+      "hreflang": "en",
+      "og_locale": "en_US",
+      "label": "English",
+      "short_label": "EN",
+      "content": "en.py"
+    },
+    {
+      "id": "zh-hans",
+      "prefix": "zh-hans/",
+      "html_lang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "og_locale": "zh_CN",
+      "label": "简体中文",
+      "short_label": "简",
+      "content": "zh_hans.py"
+    },
+    {
+      "id": "zh-hant",
+      "prefix": "zh-hant/",
+      "html_lang": "zh-Hant",
+      "hreflang": "zh-Hant",
+      "og_locale": "zh_TW",
+      "label": "繁體中文",
+      "short_label": "繁",
+      "content": "zh_hant.py"
+    }
+  ],
+  "pages": [
+    {"key": "home", "slug": "", "kind": "home"},
+    {"key": "expense-tracker", "slug": "expense-tracker", "kind": "landing"},
+    {"key": "budget-tracker", "slug": "budget-tracker", "kind": "landing"},
+    {"key": "spending-statistics", "slug": "spending-statistics", "kind": "landing"},
+    {"key": "bookkeeping-widget", "slug": "bookkeeping-widget", "kind": "landing"},
+    {"key": "periodic-bookkeeping", "slug": "periodic-bookkeeping", "kind": "landing"},
+    {"key": "support", "slug": "support", "kind": "support"},
+    {"key": "privacy", "slug": "privacy", "kind": "privacy"}
+  ],
+  "theme": {
+    "bg": "#FBF6EA",
+    "bg_alt": "#F7EEDB",
+    "surface": "#FFFDF8",
+    "ink": "#2E2417",
+    "muted": "#6E604E",
+    "brand": "#F0B429",
+    "brand_deep": "#8A5A11",
+    "brand_soft": "#FCE7B2",
+    "accent": "#E4572E",
+    "line": "rgba(46, 36, 23, 0.14)",
+    "radius": "22px",
+    "shadow": "0 22px 50px rgba(78, 57, 22, 0.14)"
+  },
+  "screens": {
+    "home": {"width": 720, "height": 1565},
+    "budget": {"width": 720, "height": 1565},
+    "balance": {"width": 720, "height": 1565},
+    "calendar": {"width": 720, "height": 1565},
+    "jar": {"width": 720, "height": 1565},
+    "entry": {"width": 720, "height": 1565},
+    "trend": {"width": 720, "height": 1565},
+    "cats": {"width": 720, "height": 1565}
+  }
+}

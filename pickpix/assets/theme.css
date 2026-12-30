@@ -1,0 +1,15 @@
+/* Generated from tools/apps/pickpix/app.json. Do not edit by hand. */
+:root {
+  --bg: #F6F1E6;
+  --bg_alt: #EFE7D8;
+  --surface: #FFFCF6;
+  --ink: #322E27;
+  --muted: #6E6659;
+  --brand: #6E8B63;
+  --brand_deep: #47603F;
+  --brand_soft: #E4EBDB;
+  --accent: #C98A5C;
+  --line: rgba(50, 46, 39, 0.16);
+  --radius: 22px;
+  --shadow: 0 22px 50px rgba(80, 70, 50, 0.15);
+}

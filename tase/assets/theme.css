@@ -1,0 +1,15 @@
+/* Generated from tools/apps/tase/app.json. Do not edit by hand. */
+:root {
+  --bg: #FBF6EA;
+  --bg_alt: #F7EEDB;
+  --surface: #FFFDF8;
+  --ink: #2E2417;
+  --muted: #6E604E;
+  --brand: #F0B429;
+  --brand_deep: #8A5A11;
+  --brand_soft: #FCE7B2;
+  --accent: #E4572E;
+  --line: rgba(46, 36, 23, 0.14);
+  --radius: 22px;
+  --shadow: 0 22px 50px rgba(78, 57, 22, 0.14);
+}

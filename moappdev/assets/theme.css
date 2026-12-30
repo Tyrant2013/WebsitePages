@@ -1,0 +1,15 @@
+/* Generated from tools/apps/moappdev/app.json. Do not edit by hand. */
+:root {
+  --bg: #F3F5F9;
+  --bg_alt: #E8EDF6;
+  --surface: #FFFFFF;
+  --ink: #172033;
+  --muted: #5B6678;
+  --brand: #3F6FE0;
+  --brand_deep: #24479B;
+  --brand_soft: #DDE6FB;
+  --accent: #2FA377;
+  --line: rgba(23, 32, 51, 0.14);
+  --radius: 20px;
+  --shadow: 0 22px 48px rgba(30, 45, 80, 0.14);
+}

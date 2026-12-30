@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Check the built site: markup, internal links, images, SEO metadata and sitemap."""
+"""Check the built site: markup, internal links, images, SEO metadata and sitemaps.
+
+Covers the Modii site, every app site listed in tools/apps/*/app.json, the
+developer portfolio and the root crawler files.
+"""
 from __future__ import annotations
 
 import json
@@ -32,6 +36,46 @@ def err(message: str) -> None:
 
 def warn(message: str) -> None:
     warnings.append(message)
+
+
+def load_app_specs() -> dict[str, dict]:
+    specs: dict[str, dict] = {}
+    apps_dir = ROOT / "tools" / "apps"
+    if not apps_dir.is_dir():
+        return specs
+    for app_json in sorted(apps_dir.glob("*/app.json")):
+        data = json.loads(app_json.read_text(encoding="utf-8"))
+        locales = {item["id"]: item for item in data["locales"]}
+        specs[data["id"]] = {
+            "id": data["id"],
+            "base": data["base_path"],
+            "locales": {loc: item["prefix"] for loc, item in locales.items()},
+            "langs": {loc: item["html_lang"] for loc, item in locales.items()},
+            "hreflangs": {loc: item["hreflang"] for loc, item in locales.items()},
+            "pages": data["pages"],
+            "sitemap": f"{data['id']}/sitemap.xml",
+            "config": data,
+        }
+    return specs
+
+
+APP_SPECS = load_app_specs()
+MODII_SPEC = {
+    "id": "modii",
+    "base": BASE_PATH,
+    "locales": {item["id"]: item["prefix"] for item in CONFIG["locales"]},
+    "langs": {item["id"]: item["html_lang"] for item in CONFIG["locales"]},
+    "hreflangs": {item["id"]: item["hreflang"] for item in CONFIG["locales"]},
+    "pages": None,
+    "sitemap": "modii/sitemap.xml",
+    "config": CONFIG,
+}
+ALL_SPECS = {"modii": MODII_SPEC, **APP_SPECS}
+
+
+def spec_for(rel: str) -> dict | None:
+    first = rel.split("/", 1)[0]
+    return ALL_SPECS.get(first)
 
 
 def local_target(current: Path, url: str) -> tuple[Path | None, str, bool]:
@@ -69,35 +113,42 @@ def page_url(current: Path) -> str:
     return "/" + rel
 
 
-def locale_and_slug(rel: str) -> tuple[str, str] | None:
-    parts = rel.split("/")
-    if not parts or parts[0] != "modii":
-        return None
-    parts = parts[1:]
-    locale = "en"
-    if parts and parts[0] in ("zh-hans", "zh-hant", "ja"):
+def locale_and_slug(rel: str, spec: dict) -> tuple[str, str]:
+    parts = rel.split("/")[1:]
+    locale = next(iter(spec["locales"]))
+    if parts and parts[0] in spec["locales"] and spec["locales"][parts[0]]:
         locale = parts[0]
         parts = parts[1:]
-    if not parts or parts[-1] != "index.html":
-        return None
     return locale, "/".join(parts[:-1])
 
 
-def expected_url(locale: str, slug: str) -> str:
-    prefix = {"en": "", "zh-hans": "zh-hans/", "zh-hant": "zh-hant/", "ja": "ja/"}[locale]
+def expected_url(spec: dict, locale: str, slug: str) -> str:
+    prefix = spec["locales"][locale]
     tail = f"{slug}/" if slug else ""
-    return f"{ORIGIN}{BASE_PATH}{prefix}{tail}"
+    return f"{ORIGIN}{spec['base']}{prefix}{tail}"
 
 
-html_files = sorted((ROOT / "modii").rglob("index.html")) + [ROOT / "index.html", ROOT / "zh-hans" / "index.html", ROOT / "404.html"]
-if len(html_files) != 59:
-    err(f"expected 59 HTML files (56 Modii pages + 2 portfolio pages + 404), found {len(html_files)}")
+def expected_pages(spec: dict) -> int:
+    if spec["id"] == "modii":
+        return 14
+    return len(spec["pages"])
+
+
+app_html_files: list[Path] = []
+for app_id in APP_SPECS:
+    app_html_files.extend(sorted((ROOT / app_id).rglob("index.html")))
+modii_html_files = sorted((ROOT / "modii").rglob("index.html"))
+portfolio_files = [ROOT / "index.html", ROOT / "zh-hans" / "index.html"]
+html_files = modii_html_files + app_html_files + portfolio_files + [ROOT / "404.html"]
+
+expected_html = 56 + sum(expected_pages(spec) * len(spec["locales"]) for spec in APP_SPECS.values()) + 3
+if len(html_files) != expected_html:
+    err(f"expected {expected_html} HTML files, found {len(html_files)}")
 
 PORTFOLIO_PATHS = {ROOT / "index.html": "en", ROOT / "zh-hans" / "index.html": "zh-hans"}
 
 parsed: dict[Path, html.HtmlElement] = {}
 ids: dict[Path, set[str]] = {}
-# Collect all ids first: pages link to anchors on pages that may be parsed later.
 for path in html_files:
     try:
         ids[path] = set(html.fromstring(path.read_text(encoding="utf-8")).xpath("//*[@id]/@id"))
@@ -130,20 +181,24 @@ for path in html_files:
     body_class = " ".join(doc.xpath("//body/@class"))
     kind_match = re.search(r"page--([a-z_]+)", body_class)
     kind = kind_match.group(1) if kind_match else "root"
+    spec = None
+    page_locale = "en"
+    page_slug = ""
     if path in PORTFOLIO_PATHS:
         kind = "portfolio"
         page_locale = PORTFOLIO_PATHS[path]
     elif path == ROOT / "404.html":
         kind = "root"
+    else:
+        spec = spec_for(rel)
+        if spec:
+            page_locale, page_slug = locale_and_slug(rel, spec)
 
-    # Required metadata.
     title_nodes = doc.xpath("//title/text()")
     if len(title_nodes) != 1:
         err(f"{rel}: expected one <title>, found {len(title_nodes)}")
     else:
         title = title_nodes[0].strip()
-        if lang not in ("", "en") and lang not in titles_by_lang:
-            pass
         if title in titles_by_lang[lang]:
             err(f"{rel}: duplicate title for {lang}: {title}")
         titles_by_lang[lang][title] = rel
@@ -163,12 +218,12 @@ for path in html_files:
         descriptions_by_lang[lang][description] = rel
     if len(doc.xpath("//h1")) != 1:
         err(f"{rel}: expected exactly one h1, found {len(doc.xpath('//h1'))}")
-    if kind in ("home", "landing", "guides_hub", "guide", "pricing", "support", "privacy", "terms"):
-        page_locale, page_slug = locale_and_slug(rel) or ("en", "")
-        expected_langs = {"en": "en", "zh-hans": "zh-Hans", "zh-hant": "zh-Hant", "ja": "ja"}
-        expected_canonical = expected_url(page_locale, page_slug)
-        if lang != expected_langs[page_locale]:
-            err(f"{rel}: html lang is {lang}, expected {expected_langs[page_locale]}")
+
+    if spec and kind in ("home", "landing", "guides_hub", "guide", "pricing", "support", "privacy", "terms"):
+        expected_lang = spec["langs"][page_locale]
+        expected_canonical = expected_url(spec, page_locale, page_slug)
+        if lang != expected_lang:
+            err(f"{rel}: html lang is {lang}, expected {expected_lang}")
         canonical_nodes = doc.xpath("//link[@rel='canonical']")
         if len(canonical_nodes) != 1:
             err(f"{rel}: expected one canonical")
@@ -178,8 +233,8 @@ for path in html_files:
         og_url = doc.xpath("//meta[@property='og:url']/@content")
         if og_url != [canonical]:
             err(f"{rel}: og:url does not match canonical")
-        if not canonical.startswith(ORIGIN + BASE_PATH):
-            err(f"{rel}: canonical is outside configured origin/base path: {canonical}")
+        if not canonical.startswith(ORIGIN + spec["base"]):
+            err(f"{rel}: canonical is outside configured app base path: {canonical}")
         og_title = doc.xpath("//meta[@property='og:title']/@content")
         if title_nodes and og_title != [title_nodes[0].strip()]:
             err(f"{rel}: og:title does not match title")
@@ -187,21 +242,20 @@ for path in html_files:
         if desc_nodes and og_description != [desc_nodes[0].strip()]:
             err(f"{rel}: og:description does not match description")
         og_images = doc.xpath("//meta[@property='og:image']/@content")
-        if len(og_images) == 1 and og_images[0].startswith(ORIGIN + BASE_PATH):
+        if len(og_images) == 1 and og_images[0].startswith(ORIGIN + spec["base"]):
             og_local = ROOT / unquote(urlsplit(og_images[0]).path).lstrip("/")
             if not og_local.exists():
                 err(f"{rel}: og:image file missing: {og_images[0]}")
-        # All language alternates must point to the matching slug.
         lang_alternates = doc.xpath("//link[@rel='alternate'][@hreflang]")
-        if len(lang_alternates) != 5:
-            err(f"{rel}: expected four language alternates plus x-default")
         expected_alternates = {
-            "en": expected_url("en", page_slug),
-            "zh-Hans": expected_url("zh-hans", page_slug),
-            "zh-Hant": expected_url("zh-hant", page_slug),
-            "ja": expected_url("ja", page_slug),
-            "x-default": expected_url("en", page_slug),
+            spec["hreflangs"][loc]: expected_url(spec, loc, page_slug)
+            for loc in spec["locales"]
         }
+        expected_alternates["x-default"] = expected_url(
+            spec, next(iter(spec["locales"])), page_slug
+        )
+        if len(lang_alternates) != len(expected_alternates):
+            err(f"{rel}: expected {len(expected_alternates)} language alternates, found {len(lang_alternates)}")
         actual_alternates = {link.get("hreflang"): link.get("href") for link in lang_alternates}
         if actual_alternates != expected_alternates:
             err(f"{rel}: hreflang set does not match the page's language mapping")
@@ -211,13 +265,13 @@ for path in html_files:
             err(f"{rel}: missing manifest link")
         if not doc.xpath("//link[@rel='stylesheet']"):
             err(f"{rel}: missing stylesheet")
-        body_kind = kind.replace("guides_hub", "guides_hub")
         if kind != "home" and not doc.xpath("//*[@class='breadcrumb']"):
             err(f"{rel}: missing visible breadcrumb")
         if kind in ("home", "landing", "guide", "pricing", "support") and not doc.xpath("//*[@class='final-cta']"):
             err(f"{rel}: missing final app CTA")
         if not doc.xpath("//*[@class='skip-link']"):
             err(f"{rel}: missing skip link")
+
     if kind == "portfolio":
         expected_lang = {"en": "en", "zh-hans": "zh-Hans"}[page_locale]
         expected_home = ORIGIN + ("/" if page_locale == "en" else "/zh-hans/")
@@ -268,7 +322,7 @@ for path in html_files:
                 continue
             if app.get("localPath"):
                 if links[0].get("target") is not None:
-                    err(f"{rel}: internal Modii card should not open a new tab")
+                    err(f"{rel}: internal card {app['id']} should not open a new tab")
             else:
                 rels = set((links[0].get("rel") or "").split())
                 if links[0].get("target") != "_blank" or not {"noopener", "noreferrer"} <= rels:
@@ -278,12 +332,17 @@ for path in html_files:
                 err(f"{rel}: app card name mismatch for {app['id']}: {names}")
         if not doc.xpath("//a[contains(@href,'/modii/')]"):
             err(f"{rel}: portfolio does not link to Modii")
+        for app in HUB["apps"]:
+            if app.get("localPath") and not doc.xpath(f"//a[@href='{app['localPath'][page_locale]}']"):
+                err(f"{rel}: portfolio does not link to {app['id']}")
+
     if kind == "guide":
         if not doc.xpath("//*[@class='article-body']"):
             err(f"{rel}: guide has no article body")
         if not doc.xpath("//*[@class='toc']//a"):
             err(f"{rel}: guide has no table of contents")
-    if kind == "privacy" or kind == "terms":
+
+    if spec and spec["id"] == "modii" and kind in ("privacy", "terms"):
         if not doc.xpath("//*[@class='legal-content']//h2"):
             err(f"{rel}: legal body has no headings")
         if not doc.xpath("//*[@class='legal-notice']"):
@@ -301,12 +360,18 @@ for path in html_files:
             actual_text = "".join(node.itertext()).strip()
             if actual_text != block["text"]:
                 err(f"{rel}: legal text differs from source in {block['text'][:60]!r}")
+
+    if spec and spec["id"] != "modii" and kind == "privacy":
+        if not doc.xpath("//*[@class='legal-content']//h2"):
+            err(f"{rel}: privacy body has no headings")
+        if not doc.xpath("//*[@class='legal-notice']"):
+            err(f"{rel}: privacy page has no website notice")
+
     if doc.xpath("//*[@style]"):
         err(f"{rel}: inline style attributes found (CSP blocks them)")
     if not raw.rstrip().endswith("</html>"):
         err(f"{rel}: document does not end with </html>")
-    if kind not in ("root",):
-        # JSON-LD and structural sanity.
+    if kind != "root":
         scripts = doc.xpath("//script[@type='application/ld+json']/text()")
         if len(scripts) != 1:
             err(f"{rel}: expected one JSON-LD block, found {len(scripts)}")
@@ -332,7 +397,7 @@ for path in html_files:
                             err(f"{rel}: JSON-LD missing {required}")
                     if kind == "guide" and "Article" not in types:
                         err(f"{rel}: guide JSON-LD missing Article")
-                    if kind not in ("home",) and "BreadcrumbList" not in types:
+                    if kind != "home" and "BreadcrumbList" not in types:
                         err(f"{rel}: JSON-LD missing BreadcrumbList")
                     if doc.xpath("//*[@class='faq-item']") and "FAQPage" not in types:
                         err(f"{rel}: FAQ page missing FAQPage JSON-LD")
@@ -341,7 +406,6 @@ for path in html_files:
             except Exception as exc:
                 err(f"{rel}: invalid JSON-LD: {exc}")
 
-    # Every image needs useful alternative text.
     for img in doc.xpath("//img"):
         alt = (img.get("alt") or "").strip()
         if not alt:
@@ -350,7 +414,6 @@ for path in html_files:
             err(f"{rel}: image without width/height: {img.get('src', '')}")
         checked_images += 1
 
-    # Internal links and assets.
     urls: list[str] = []
     urls += doc.xpath("//a[@href]/@href")
     urls += doc.xpath("//link[@href]/@href")
@@ -374,7 +437,6 @@ for path in html_files:
                 err(f"{rel}: fragment {fragment!r} on non-HTML target {url!r}")
             elif target in ids and fragment not in ids[target]:
                 err(f"{rel}: missing fragment #{fragment} in {url!r}")
-    # External links should carry safe rel attributes.
     for anchor in doc.xpath("//a[@href]"):
         href = anchor.get("href")
         if href.startswith(("http://", "https://")):
@@ -382,7 +444,7 @@ for path in html_files:
             if anchor.get("target") == "_blank" and not {"noopener", "noreferrer"} <= rels:
                 err(f"{rel}: external new-tab link without noopener/noreferrer: {href}")
 
-# Home pages should expose the six landing-page links.
+# Modii home should expose its six landing-page links.
 home = parsed.get(ROOT / "modii" / "index.html")
 if home is not None:
     home_links = " ".join(home.xpath("//a/@href"))
@@ -397,36 +459,42 @@ if home is not None:
         if slug not in home_links:
             err(f"home page does not link to {slug}")
 
-# Sitemap checks.
-sitemap_path = ROOT / "modii" / "sitemap.xml"
-if not sitemap_path.exists():
-    err("missing modii/sitemap.xml")
-else:
+# Every app sitemap.
+def check_sitemap(spec: dict) -> None:
+    sitemap_path = ROOT / spec["sitemap"]
+    if not sitemap_path.exists():
+        err(f"missing {spec['sitemap']}")
+        return
     tree = etree.parse(str(sitemap_path))
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "x": "http://www.w3.org/1999/xhtml"}
     urls = tree.findall("s:url", ns)
-    if len(urls) != 56:
-        err(f"sitemap: expected 56 URLs, found {len(urls)}")
+    expected_count = expected_pages(spec) * len(spec["locales"])
+    if len(urls) != expected_count:
+        err(f"{spec['sitemap']}: expected {expected_count} URLs, found {len(urls)}")
     seen_locs = set()
     for item in urls:
         loc = item.findtext("s:loc", namespaces=ns)
         seen_locs.add(loc)
-        if not loc or not loc.startswith(ORIGIN + BASE_PATH):
-            err(f"sitemap: URL outside configured origin/base path: {loc}")
+        if not loc or not loc.startswith(ORIGIN + spec["base"]):
+            err(f"{spec['sitemap']}: URL outside configured base path: {loc}")
             continue
         local = ROOT / unquote(urlsplit(loc).path).lstrip("/")
         if not (local / "index.html").exists():
-            err(f"sitemap: URL has no built page: {loc}")
+            err(f"{spec['sitemap']}: URL has no built page: {loc}")
         links = item.findall("x:link", ns)
-        if len(links) != 5:
-            err(f"sitemap: {loc} has {len(links)} alternates, expected 5")
+        if len(links) != len(spec["locales"]) + 1:
+            err(f"{spec['sitemap']}: {loc} has {len(links)} alternates, expected {len(spec['locales']) + 1}")
         for link in links:
             href = link.get("href")
-            if not href or not href.startswith(ORIGIN + BASE_PATH):
-                err(f"sitemap: invalid alternate for {loc}: {href}")
-    localized = {loc for loc in seen_locs if any(token in loc for token in ("/zh-hans/", "/zh-hant/", "/ja/"))}
-    if len(seen_locs) != 56:
-        err(f"sitemap: expected 56 unique URLs, found {len(seen_locs)}")
+            if not href or not href.startswith(ORIGIN + spec["base"]):
+                err(f"{spec['sitemap']}: invalid alternate for {loc}: {href}")
+    if len(seen_locs) != expected_count:
+        err(f"{spec['sitemap']}: expected {expected_count} unique URLs, found {len(seen_locs)}")
+
+
+check_sitemap(MODII_SPEC)
+for spec in APP_SPECS.values():
+    check_sitemap(spec)
 
 # Root files.
 root_robots = ROOT / "robots.txt"
@@ -450,8 +518,9 @@ else:
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     children = tree.findall("s:sitemap", ns)
     child_locs = {child.findtext("s:loc", namespaces=ns) for child in children}
-    expected_children = {ORIGIN + "/sitemap-hub.xml", ORIGIN + "/modii/sitemap.xml"}
-    if len(children) != 2 or child_locs != expected_children:
+    expected_children = {ORIGIN + "/sitemap-hub.xml", ORIGIN + BASE_PATH + "sitemap.xml"}
+    expected_children |= {ORIGIN + spec["base"] + "sitemap.xml" for spec in APP_SPECS.values()}
+    if len(children) != len(expected_children) or child_locs != expected_children:
         err(f"root sitemap children should be {sorted(expected_children)}, found {sorted(child_locs)}")
 
 hub_sitemap_path = ROOT / "sitemap-hub.xml"
@@ -472,27 +541,37 @@ else:
 
 for required in (
     "404.html", "_headers", "_redirects", "sitemap-hub.xml", "assets/hub.css",
-    "assets/hub-apps.css", "modii/site.webmanifest", "modii/assets/css/site.css",
+    "assets/hub-apps.css", "assets/app.css", "modii/site.webmanifest", "modii/assets/css/site.css",
 ):
     if not (ROOT / required).exists():
         err(f"missing root file: {required}")
+for app_id in APP_SPECS:
+    for required in ("site.webmanifest", "assets/theme.css", "assets/icons/icon-192.png",
+                     "assets/icons/icon-512.png", "assets/img/og/en.jpg"):
+        if not (ROOT / app_id / required).exists():
+            err(f"missing {app_id} file: {required}")
 
-# Page count by language.
-lang_counts: dict[str, int] = defaultdict(int)
-for path in html_files:
-    if "modii" not in path.parts:
-        continue
+# Page count by app and language.
+counts_by_app: dict[str, dict[str, int]] = {}
+for path in modii_html_files + app_html_files:
     rel = path.relative_to(ROOT).as_posix()
-    parts = rel.split("/")
-    locales = ("zh-hans", "zh-hant", "ja")
-    loc = parts[1] if len(parts) > 1 and parts[1] in locales else "en"
-    lang_counts[loc] += 1
-if dict(lang_counts) != {"zh-hans": 14, "zh-hant": 14, "ja": 14, "en": 14}:
-    err(f"unexpected per-language page counts: {dict(lang_counts)}")
+    spec = spec_for(rel)
+    if spec is None:
+        continue
+    locale, _ = locale_and_slug(rel, spec)
+    counts_by_app.setdefault(spec["id"], defaultdict(int))
+    counts_by_app[spec["id"]][locale] += 1
+for app_id, counts in counts_by_app.items():
+    spec = ALL_SPECS[app_id]
+    expected = {loc: expected_pages(spec) for loc in spec["locales"]}
+    if dict(counts) != expected:
+        err(f"{app_id}: unexpected per-language page counts: {dict(counts)}")
 
 print(f"Checked {len(html_files)} HTML files, {checked_links} internal links/assets, {checked_images} images, {jsonld_count} JSON-LD blocks.")
-print(f"Pages by language: {dict(lang_counts)}")
-print(f"Titles/descriptions are unique within each language.")
+print("Pages by app/language: " + ", ".join(
+    f"{app_id}={dict(counts)}" for app_id, counts in counts_by_app.items()
+))
+print("Titles/descriptions are unique within each language.")
 if warnings:
     print(f"\n{len(warnings)} non-blocking warnings:")
     for message in warnings:

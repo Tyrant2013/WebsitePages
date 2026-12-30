@@ -1,0 +1,106 @@
+{
+  "id": "music-list",
+  "origin": "https://xiaoweidev.app",
+  "base_path": "/music-list/",
+  "site_name": "Music-list",
+  "app_store_url": "https://apps.apple.com/app/id6469257865",
+  "app_store_id": "6469257865",
+  "email": "knowtimefeeback@163.com",
+  "last_modified": "2026-12-30",
+  "operating_system": "iOS, iPadOS",
+  "category": "MusicApplication",
+  "default_locale": "en",
+  "screen_fallback": "zh-hans",
+  "locales": [
+    {
+      "id": "en",
+      "prefix": "",
+      "html_lang": "en",
+      "hreflang": "en",
+      "og_locale": "en_US",
+      "label": "English",
+      "short_label": "EN",
+      "content": "en.py"
+    },
+    {
+      "id": "zh-hans",
+      "prefix": "zh-hans/",
+      "html_lang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "og_locale": "zh_CN",
+      "label": "简体中文",
+      "short_label": "简",
+      "content": "zh_hans.py"
+    },
+    {
+      "id": "zh-hant",
+      "prefix": "zh-hant/",
+      "html_lang": "zh-Hant",
+      "hreflang": "zh-Hant",
+      "og_locale": "zh_TW",
+      "label": "繁體中文",
+      "short_label": "繁",
+      "content": "zh_hant.py"
+    }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "slug": "",
+      "kind": "home"
+    },
+    {
+      "key": "flip-clock",
+      "slug": "flip-clock",
+      "kind": "landing"
+    },
+    {
+      "key": "music-widget",
+      "slug": "music-widget",
+      "kind": "landing"
+    },
+    {
+      "key": "now-playing",
+      "slug": "now-playing",
+      "kind": "landing"
+    },
+    {
+      "key": "support",
+      "slug": "support",
+      "kind": "support"
+    },
+    {
+      "key": "privacy",
+      "slug": "privacy",
+      "kind": "privacy"
+    }
+  ],
+  "theme": {
+    "bg": "#F6EFE7",
+    "bg_alt": "#EFE3D5",
+    "surface": "#FFFBF5",
+    "ink": "#2B211B",
+    "muted": "#6F6157",
+    "brand": "#A8542A",
+    "brand_deep": "#74331A",
+    "brand_soft": "#F0DDCB",
+    "accent": "#E08A4A",
+    "line": "rgba(43, 33, 27, 0.16)",
+    "radius": "20px",
+    "shadow": "0 22px 48px rgba(80, 50, 28, 0.16)"
+  },
+  "screens": {
+    "clock": {
+      "width": 720,
+      "height": 1591
+    },
+    "widgets": {
+      "width": 720,
+      "height": 1591
+    },
+    "connect": {
+      "width": 720,
+      "height": 1591
+    }
+  }
+}

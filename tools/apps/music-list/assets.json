@@ -1,0 +1,15 @@
+{
+  "icon": "/Users/zhuangxiaowei/Projects/Music-list/Music-list/Assets.xcassets/AppIcon.appiconset/1024.png",
+  "og_background": [239, 227, 213],
+  "og_accent": "#E08A4A",
+  "screens": {
+    "zh-hans": {
+      "dir": "/Users/zhuangxiaowei/Projects/Music-list/design/site-shots",
+      "files": {
+        "clock": "clock",
+        "widgets": "widgets",
+        "connect": "connect"
+      }
+    }
+  }
+}
