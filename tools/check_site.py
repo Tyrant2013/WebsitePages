@@ -130,7 +130,7 @@ def expected_url(spec: dict, locale: str, slug: str) -> str:
 
 def expected_pages(spec: dict) -> int:
     if spec["id"] == "modii":
-        return 16
+        return 28
     return len(spec["pages"])
 
 
@@ -141,7 +141,11 @@ modii_html_files = sorted((ROOT / "modii").rglob("index.html"))
 portfolio_files = [ROOT / "index.html", ROOT / "zh-hans" / "index.html"]
 html_files = modii_html_files + app_html_files + portfolio_files + [ROOT / "404.html"]
 
-expected_html = 64 + sum(expected_pages(spec) * len(spec["locales"]) for spec in APP_SPECS.values()) + 3
+expected_html = (
+    expected_pages(MODII_SPEC) * len(CONFIG["locales"])
+    + sum(expected_pages(spec) * len(spec["locales"]) for spec in APP_SPECS.values())
+    + 3
+)
 if len(html_files) != expected_html:
     err(f"expected {expected_html} HTML files, found {len(html_files)}")
 

@@ -873,9 +873,9 @@ PAGES["vlog"] = {
     "h1": "The body,\n*read slowly.*",
     "lede": "Vlog is Modii's slow-reading journal. Each entry starts with one signal — an HRV curve, a night of sleep, the rhythm of a day — and leaves room for the life around it.",
     "issue_label": "Issue",
-    "issue_number": "01",
-    "issue_topic": "HRV",
-    "issue_note": "Heart rate variability",
+    "issue_number": "02",
+    "issue_topic": "Rhythm",
+    "issue_note": "Recovery, sleep and daily rhythm",
     "list_eyebrow": "All entries",
     "list_title": "From one signal.",
     "final": {
@@ -993,6 +993,1257 @@ PAGES["reading-hrv"] = {
         "eyebrow": "Modii · HRV",
         "title": "Start with your HRV.\nStay for the context.",
         "text": "Modii can show your HRV: with access to Apple Health, today's HRV sits beside resting heart rate and sleep, and Recovery gives it context. Download Modii on the App Store and begin reading your own rhythm.",
+    },
+}
+
+PAGES["hrv-and-sleep"] = {
+    "title": "HRV and sleep: the night is part of the reading | Modii",
+    "description": "What sleep does to HRV, why one short night is not a verdict, and how to read morning HRV beside sleep duration and regularity in Modii.",
+    "eyebrow": "Vlog · Sleep",
+    "h1": "HRV and sleep.\n*The night is part of the reading.*",
+    "lede": "HRV is often read first thing in the morning, when last night is still close. That is useful, as long as the night is allowed into the sentence. A short guide to reading sleep and HRV together, without turning either into a verdict.",
+    "nav_label": "HRV and sleep",
+    "card_title": "HRV and sleep: the night is part of the reading",
+    "card_text": "Why a short night can move HRV, and why the morning reading is clearer beside sleep duration and regularity.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "iphone-sleep",
+    "hero_alt": "Modii's sleep screen on iPhone with last night's total sleep, sleep score, stages, rhythm and night vitals.",
+    "key_points": [
+        "Sleep and HRV are linked, but neither explains the other on its own.",
+        "One short night can lower HRV. A single low reading is not proof of a problem.",
+        "Sleep duration, timing and regularity give the morning number its context.",
+        "Modii shows HRV beside sleep and resting heart rate, inside the daily Recovery picture.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The morning number",
+            "h2": "The morning reading starts the night before.",
+            "paragraphs": [
+                "HRV is frequently measured overnight or soon after waking, when the body has had a stretch of rest. That makes the morning number a small report on how the night went, as well as on the state you are in when you read it.",
+                "A short night, a late bedtime, a glass of wine, a warm room or an unsettled stretch of sleep can all leave a mark. The reading is still real. It is simply a report on a night, not a verdict on your health.",
+            ],
+        },
+        {
+            "eyebrow": "One short night",
+            "h2": "One short night is information, not a verdict.",
+            "paragraphs": [
+                "After a short or broken night, HRV often sits lower and resting heart rate a little higher. That is an ordinary response to an ordinary night, not a diagnosis. The useful question is what the number is being compared with, and whether the pattern repeats.",
+                "If a low reading follows a full night, other context may be at work: a harder training day, stress, alcohol, heat or the start of an illness. Look at the week before deciding that something has changed. And let how you feel have a vote; tiredness is data too.",
+            ],
+            "bullets": [
+                "A single low morning reading is a snapshot, not a trend.",
+                "A short night can explain a lower reading without explaining everything.",
+                "A full night with a low reading is a prompt to look wider, not a cause for alarm.",
+            ],
+        },
+        {
+            "eyebrow": "Regularity",
+            "h2": "The bedtime you repeat may matter as much as the hours.",
+            "paragraphs": [
+                "Sleep duration gets most of the attention, but timing has its own quiet influence. Going to bed and waking at roughly similar times helps the body's daily rhythm stay steady. A late weekend may not erase a good week, and a single early night may not repair a difficult month.",
+                "This is not a rule to police yourself with. It is another piece of context for the morning HRV reading. If your schedule has shifted, the number may be answering that shift as much as it is answering your recovery.",
+            ],
+        },
+        {
+            "eyebrow": "Read together",
+            "h2": "Sleep gives the HRV number its grammar.",
+            "paragraphs": [
+                "The same HRV value means something different after five hours of sleep and after eight. A lower reading after a short night is easier to understand than the same reading after a full one. And a higher reading after a short night is no reason to dismiss how tired you feel.",
+                "That is why Modii places HRV beside sleep and resting heart rate instead of reading it alone. Together they contribute to the [daily Recovery picture](page:recovery-tracker), with the night and the morning in the same frame. The aim is a calmer decision about today, not a score to chase.",
+            ],
+            "bullets": [
+                "Read HRV beside last night's sleep and resting heart rate.",
+                "Notice regular sleep timing as well as total hours.",
+                "Look at several days before calling a change a pattern.",
+                "Let how you feel supply the last part of the sentence.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "See the night before, not just the number.",
+            "paragraphs": [
+                "With access to Apple Health, Modii shows today's HRV on the Today screen beside sleep and resting heart rate. Open Recovery to read those signals against your recent rhythm, rather than as an isolated value. The product view of this idea lives on the [HRV tracker page](page:hrv-tracker).",
+                "When you want to look further, the [Apple Watch sleep tracker page](page:apple-watch-sleep-tracker) shows how duration, stages and seven-night rhythm are brought together. The point is not to grade a night. It is to see the night as part of the reading.",
+            ],
+        },
+    ],
+    "keywords": [
+        "HRV and sleep",
+        "sleep and heart rate variability",
+        "morning HRV",
+        "sleep regularity",
+        "recovery",
+        "Apple Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "Does sleep affect HRV?",
+            "a": "Yes. Duration, timing and quality of sleep are among the everyday things that can shift HRV. A short or broken night often goes with a lower morning reading, though the relationship is not a simple one-to-one formula.",
+        },
+        {
+            "q": "Why is my HRV low after a full night of sleep?",
+            "a": "Many things can be at work: a harder training day, stress, alcohol, heat, hydration, the measurement conditions or the start of an illness. Look at your own pattern over several days, alongside how you feel and the rest of your signals.",
+        },
+        {
+            "q": "When is the best time to read HRV?",
+            "a": "Consistency matters more than a perfect time. Overnight or soon after waking is common because the conditions are more repeatable. Use the same approach often enough that you are comparing like with like.",
+        },
+        {
+            "q": "Does Modii record sleep or HRV itself?",
+            "a": "Modii reads the sleep and HRV data available in Apple Health, such as data recorded by an Apple Watch. It does not replace the device that records the signal; it helps you read the signals together.",
+        },
+    ],
+    "related": ["hrv-and-training", "how-to-measure-hrv", "apple-watch-sleep-tracker"],
+    "final": {
+        "eyebrow": "Modii · Sleep and HRV",
+        "title": "Read the night,\nthen read the number.",
+        "text": "Modii places HRV beside sleep and resting heart rate, then gives them a daily Recovery context. Download Modii on the App Store and read the night before you read the number.",
+    },
+}
+
+PAGES["hrv-and-training"] = {
+    "title": "HRV and training: reading the day after | Modii",
+    "description": "How hard sessions can shape HRV and resting heart rate, why the response can arrive late, and how to use recovery signals without turning them into a stoplight.",
+    "eyebrow": "Vlog · Training",
+    "h1": "HRV and training.\n*Read the day after.*",
+    "lede": "Training asks a question; recovery answers it over the next day or two. HRV can be part of that reply, but it is slower and less literal than a stoplight. Here is how to read it beside effort, sleep and how you feel.",
+    "nav_label": "HRV and training",
+    "card_title": "HRV and training: read the day after",
+    "card_text": "A hard session can take a day to answer. How to read HRV, resting heart rate and sleep beside effort.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "iphone-today",
+    "hero_alt": "Modii's Today screen on iPhone, showing the Recovery score and its contributing signals.",
+    "key_points": [
+        "A hard session can lower HRV and raise resting heart rate for a day or more.",
+        "The response is personal and not always immediate; a single reading is a weak stoplight.",
+        "An easy day is part of training, not a failure of it.",
+        "Modii reads HRV with sleep and resting heart rate, inside the daily Recovery picture.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The delayed reply",
+            "h2": "A hard session can take a day to answer.",
+            "paragraphs": [
+                "Training is a demand. The body answers by adapting, and the reply can arrive after the session rather than during it. HRV may be lower the next morning, or the morning after that. Resting heart rate may drift up for a day or two as well. Sometimes nothing obvious changes at all.",
+                "The response depends on how hard and how new the session was, how much sleep surrounded it, and what else the week was asking. A familiar easy run and a first long hill session are not the same stress, even if both take the same hour.",
+            ],
+        },
+        {
+            "eyebrow": "Not a stoplight",
+            "h2": "HRV is a prompt, not a permission slip.",
+            "paragraphs": [
+                "It is tempting to turn HRV into a traffic light: green means go hard, red means rest. Real training is less tidy. A low reading after a demanding session may be exactly what you would expect; a high reading does not make an injury impossible, and a lower reading does not always mean you must stop.",
+                "Use HRV as a question rather than an instruction. What has this week asked of me? How did the last session feel? How is sleep? If the reading and the other signals agree, the decision is easier. If they disagree, that disagreement is useful information too.",
+            ],
+        },
+        {
+            "eyebrow": "The easy day",
+            "h2": "Easy is part of the training.",
+            "paragraphs": [
+                "An easy day is not an empty day. It is where adaptation has room to happen. When HRV, resting heart rate and sleep all point the same way for several days, that is a reason to consider an easier stretch, not a reason to feel guilty about it.",
+                "The same goes the other way. A higher reading in a demanding week is not a license to ignore fatigue. The signals are there to widen the conversation, not to overrule the person having the experience.",
+            ],
+            "bullets": [
+                "Look at the trend across the week, not only this morning.",
+                "Bring sleep, previous sessions and how you feel into the decision.",
+                "Treat a low reading after hard work as context, not a diagnosis.",
+                "Let an easy day be a deliberate part of the plan.",
+            ],
+        },
+        {
+            "eyebrow": "Read together",
+            "h2": "Effort, sleep and HRV belong in one sentence.",
+            "paragraphs": [
+                "A lower HRV reading means something different after a hard session than after a quiet week. Sleep helps separate the two. Resting heart rate adds another voice, and how you feel adds the one a sensor cannot supply.",
+                "In Modii, those signals come together in the [daily Recovery picture](page:recovery-tracker). The aim is not to turn training into a dashboard. It is to make the next choice a little more informed, with the day's effort and the night's rest in the same frame.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "See the day after, then the week.",
+            "paragraphs": [
+                "With access to Apple Health, Modii shows HRV on the Today screen beside resting heart rate and sleep. Open Recovery to see how those signals sit against your recent rhythm. The [HRV tracker page](page:hrv-tracker) gives the product view of that reading.",
+                "Insights adds a seven-day view of recovery and sleep, so a single day can be seen as part of a week. Modii Pro extends the history to 30, 90 and 365 days and a longer personal baseline. The [Health trends page](page:health-trends) explains the longer view.",
+            ],
+        },
+    ],
+    "keywords": [
+        "HRV and training",
+        "HRV after workout",
+        "training recovery",
+        "resting heart rate",
+        "recovery score",
+        "Apple Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "Does a hard workout lower HRV?",
+            "a": "It can. A demanding or unfamiliar session may be followed by a lower HRV and a slightly higher resting heart rate for a day or more. The size and timing of the response vary from person to person and with sleep, stress and training history.",
+        },
+        {
+            "q": "How long does it take for HRV to return after training?",
+            "a": "There is no single timeline. Easy sessions may leave little visible trace, while harder or newer work can take longer. Reading several days together is more useful than expecting a fixed recovery time.",
+        },
+        {
+            "q": "Should I skip training when my HRV is low?",
+            "a": "Not automatically. A low reading after hard work can be expected. Consider the whole week, sleep, how the last session felt and how you feel now. HRV is one signal, not a medical clearance or a command.",
+        },
+        {
+            "q": "Does Modii tell me whether to train?",
+            "a": "Modii summarizes signals and gives a calm daily read, but it does not prescribe training or make medical decisions. It is a wellness tool for noticing patterns, not a coach or a medical device.",
+        },
+    ],
+    "related": ["hrv-baseline", "hrv-and-sleep", "recovery-tracker"],
+    "final": {
+        "eyebrow": "Modii · Training and HRV",
+        "title": "The work is done.\nStay for the reply.",
+        "text": "Modii reads HRV, resting heart rate and sleep as one daily Recovery picture, with a week's view in Insights. Download it on the App Store and read the day after training.",
+    },
+}
+
+PAGES["hrv-and-stress"] = {
+    "title": "HRV and stress: a busy day is not a diagnosis | Modii",
+    "description": "What stress can do to HRV, why one reading cannot measure a day's pressure, and how to use HRV as a prompt for context rather than a stress score.",
+    "eyebrow": "Vlog · Stress",
+    "h1": "HRV and stress.\n*A busy day is not a diagnosis.*",
+    "lede": "Stress is a whole-body response, and HRV is only one of its echoes. The number can move when the day is demanding, but it can also move for sleep, coffee, illness or the way you measured. Read it as a question, not a verdict.",
+    "nav_label": "HRV and stress",
+    "card_title": "HRV and stress: a busy day is not a diagnosis",
+    "card_text": "Stress is the event; HRV is one echo. How to read the signal without turning it into a stress score.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "watch-today",
+    "hero_alt": "Modii recovery score on Apple Watch, showing a readiness-style daily read with HRV and sleep.",
+    "key_points": [
+        "A demanding day can shift HRV, but HRV is not a direct stress meter.",
+        "One busy day and a long demanding season are different questions.",
+        "The conditions of measurement can change the reading as much as the mood of the day.",
+        "Modii treats HRV as one signal in a daily Recovery picture, beside sleep and resting heart rate.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The echo",
+            "h2": "Stress is the event. HRV is one of its echoes.",
+            "paragraphs": [
+                "When a day asks a lot, the autonomic nervous system adjusts: heart rate may rise, breathing may become shallower, and the intervals between heartbeats may become less variable. HRV can reflect part of that adjustment. But it is an echo, not the event itself.",
+                "That is why a lower number should not be read as a stress diagnosis. Stress is shaped by sleep, workload, relationships, health, environment and the meaning you give to what is happening. HRV may respond to any of these, in its own time and in its own way.",
+            ],
+        },
+        {
+            "eyebrow": "One day or one season",
+            "h2": "A demanding day and a demanding month are different questions.",
+            "paragraphs": [
+                "A single busy day may leave a mark on the next morning's reading, or it may not. A longer stretch of pressure is more likely to show up as a direction: lower HRV, higher resting heart rate, less steady sleep, a flatter week than usual.",
+                "The distinction matters because the response is different. One difficult day may need an early night. A long season may need a wider look at what is being carried, and a conversation with someone qualified if it continues to weigh on you.",
+            ],
+        },
+        {
+            "eyebrow": "The measuring moment",
+            "h2": "The way you arrive at a reading changes the reading.",
+            "paragraphs": [
+                "If you measure HRV while rushing to leave the house, the number may be describing that moment as much as the week. Time of day, posture, recent activity, caffeine, a hot room and how rested you are all matter. A hurried reading is not wrong; it is simply answering a different question.",
+                "A slower breath before measuring can help you settle. That is a reasonable thing to do for comfort. It is not a way to chase a better number, and it does not turn HRV into a medical test. Consistency is the more useful aim.",
+            ],
+            "bullets": [
+                "Read HRV after a similar amount of rest where you can.",
+                "Notice whether the reading came after caffeine, exercise or a rushed morning.",
+                "Do not chase a higher number with forceful breathing or repeated retries.",
+                "Look at the week before deciding that stress is the explanation.",
+            ],
+        },
+        {
+            "eyebrow": "A gentler question",
+            "h2": "Ask what the day is asking of you.",
+            "paragraphs": [
+                "Instead of asking whether HRV says you are stressed, try a gentler question: what has this day or this week asked of me, and what would help me meet it? That might mean a slower start, a shorter to-do list, a walk, or simply naming that the day is heavy.",
+                "HRV is most useful in that conversation, not in place of it. In Modii, it sits inside the [daily Recovery picture](page:recovery-tracker), beside sleep and resting heart rate. You can also read it beside the previous night's [sleep context](page:hrv-and-sleep) rather than as a standalone verdict.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "Context first, then the number.",
+            "paragraphs": [
+                "Modii shows the HRV that Apple Health provides on the Today screen, beside resting heart rate and sleep. The [HRV tracker page](page:hrv-tracker) explains the product view: a signal is more useful when it is read with the conditions around it.",
+                "Insights adds a seven-day view, and Modii Pro extends the history to 30, 90 and 365 days. The [Health trends page](page:health-trends) describes that longer view. None of it is a stress test. It is a quiet way to notice how rest, effort and everyday pressure move through your week.",
+            ],
+        },
+    ],
+    "keywords": [
+        "HRV and stress",
+        "stress and heart rate variability",
+        "HRV stress score",
+        "resting heart rate",
+        "recovery",
+        "Apple Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "Does stress lower HRV?",
+            "a": "It can. Acute pressure, poor sleep and a long demanding stretch may go with a lower HRV for some people. But HRV is influenced by many things, so a low reading on its own does not prove that stress is the cause.",
+        },
+        {
+            "q": "Can HRV measure stress?",
+            "a": "Not directly. HRV is a physiological signal that can accompany stress, but it is not a stress meter. It is most useful alongside sleep, resting heart rate, training, how you feel and the context of your week.",
+        },
+        {
+            "q": "Does slow breathing raise HRV?",
+            "a": "Slow breathing can shift HRV during the practice, and that can be a pleasant way to settle. It is not a cure or a medical treatment, and chasing a higher reading is not the point. Measure consistently and read the trend.",
+        },
+        {
+            "q": "Is Modii a stress detector?",
+            "a": "No. Modii is a wellness tool that helps you notice patterns in HRV, sleep and resting heart rate. It does not diagnose stress, anxiety or any health condition.",
+        },
+    ],
+    "related": ["how-to-measure-hrv", "hrv-and-sleep", "what-is-hrv"],
+    "final": {
+        "eyebrow": "Modii · Stress and HRV",
+        "title": "Let the number ask\na gentler question.",
+        "text": "Modii reads HRV beside sleep and resting heart rate, then gives it a daily Recovery context. Download Modii on the App Store and read the week, not just the worry.",
+    },
+}
+
+PAGES["how-to-measure-hrv"] = {
+    "title": "How to measure HRV: conditions before numbers | Modii",
+    "description": "A practical look at measuring HRV consistently: time of day, rest, posture, device differences and why the conditions matter more than any single reading.",
+    "eyebrow": "Vlog · Measurement",
+    "h1": "How to measure HRV.\n*Conditions before numbers.*",
+    "lede": "You do not need a perfect protocol to learn from HRV. You need a repeatable one. A few ordinary choices, such as when you measure, how rested you are and which device provides the reading, matter more than the value on any one morning.",
+    "nav_label": "How to measure HRV",
+    "card_title": "How to measure HRV: conditions before numbers",
+    "card_text": "A practical guide to timing, rest, posture and device differences, so the number has something steady to compare with.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "duo-today",
+    "hero_alt": "Modii Today screen on iPhone Duo with HRV, resting heart rate and sleep shown together.",
+    "key_points": [
+        "HRV is easiest to read when the conditions are repeatable.",
+        "Time of day, rest, posture and recent activity all influence the number.",
+        "Different devices and measurement methods should not be compared as if they were the same.",
+        "Modii reads the HRV available in Apple Health and places it beside sleep and resting heart rate.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "A repeatable habit",
+            "h2": "Consistency matters more than ceremony.",
+            "paragraphs": [
+                "HRV varies with the moment. That variation is part of what makes it interesting, but it also means that two readings taken under different conditions are hard to compare. A reading after a calm night in bed and a reading after a hurried walk are not answering the same question.",
+                "A useful routine does not need to be elaborate. Choose a time and a setup you can repeat most days, then let a few days of similar readings become the reference. The aim is not a perfect measurement. It is a comparison that means something.",
+            ],
+        },
+        {
+            "eyebrow": "When",
+            "h2": "Pick a moment you can repeat.",
+            "paragraphs": [
+                "Overnight or soon after waking is a common choice because the body has been at rest and the conditions are easier to repeat. If you measure later in the day, try to keep the time, the setting and what came before it similar.",
+                "A reading taken after coffee, a workout, a stressful meeting or a rushed commute is still a reading, but it is describing that state too. Note the circumstances and compare it with readings taken in similar circumstances.",
+            ],
+        },
+        {
+            "eyebrow": "How",
+            "h2": "Rest, posture and device: keep them steady.",
+            "paragraphs": [
+                "Sit or lie down, let the body settle and breathe normally. There is no need to force a slow breath or to retry until the number looks better. If you use a finger-based method, follow the device's instructions and keep the body position similar each time.",
+                "Devices differ in how they sample and calculate HRV. A wrist-worn reading and a finger reading may not produce the same number, and two devices should not be treated as interchangeable. Use one source consistently where you can. Apple Health may hold readings from more than one device, and the source is worth knowing.",
+            ],
+            "bullets": [
+                "Measure at roughly the same time and in the same position.",
+                "Avoid comparing values from different devices as if they were one series.",
+                "Keep the measurement calm; do not chase a higher number.",
+                "Notice sleep, alcohol, training and illness around the reading.",
+            ],
+        },
+        {
+            "eyebrow": "What to note",
+            "h2": "A little context goes a long way.",
+            "paragraphs": [
+                "You do not need a detailed journal. A short note about a late night, a hard session, a glass of wine or a cold can explain more than a second decimal place. Over time, those notes turn a scatter of numbers into something closer to a story.",
+                "The same is true of how you feel. A morning when you are tired despite a high reading is worth noticing. A morning when you feel well despite a lower reading is worth noticing too. The number and the experience are both information.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "The number arrives with its conditions.",
+            "paragraphs": [
+                "Modii does not ask you to run a special HRV test. With access to Apple Health, it displays the HRV that your devices have recorded on the Today screen, beside resting heart rate and sleep. The [HRV tracker page](page:hrv-tracker) shows how that signal is meant to be read.",
+                "From there, the [daily Recovery picture](page:recovery-tracker) gives those signals a shared context, and Insights lets you see the week. When device, timing and sleep are read together, a single number becomes a little more honest.",
+            ],
+        },
+    ],
+    "keywords": [
+        "how to measure HRV",
+        "HRV measurement",
+        "morning HRV",
+        "HRV device",
+        "Apple Watch HRV",
+        "Apple Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "What is the best time of day to measure HRV?",
+            "a": "There is no single best time for everyone. Overnight or soon after waking is popular because the conditions are easier to repeat. The more useful rule is to measure at a similar time and in a similar state most days.",
+        },
+        {
+            "q": "Do I need a chest strap to measure HRV?",
+            "a": "No. Many people use a watch or a finger-based device. What matters is using the same source consistently and understanding that different devices may report different values. Read the trend from one source rather than mixing them.",
+        },
+        {
+            "q": "Why is my HRV different from my partner's?",
+            "a": "HRV varies widely between people because of age, genetics, fitness, device and measurement conditions. Comparing your own recent range is usually more informative than comparing with someone else's number.",
+        },
+        {
+            "q": "Can I measure HRV after coffee or exercise?",
+            "a": "You can, but the reading will describe that moment as well. If you want to compare it with your usual reading, keep caffeine, exercise and the time of day similar, or note the difference so you do not misread the change.",
+        },
+    ],
+    "related": ["hrv-baseline", "hrv-and-stress", "hrv-tracker"],
+    "final": {
+        "eyebrow": "Modii · Measurement",
+        "title": "A steadier reading.\nA calmer comparison.",
+        "text": "Modii reads the HRV, sleep and resting heart rate already in Apple Health, then places them in one daily picture. Download it on the App Store and build a baseline you can actually use.",
+    },
+}
+
+PAGES["hrv-baseline"] = {
+    "title": "HRV baseline: one number, seven days, ninety days | Modii",
+    "description": "Why a single HRV reading says little on its own, how a personal baseline is built, and how seven-day and longer views change the question you can ask.",
+    "eyebrow": "Vlog · Baseline",
+    "h1": "HRV baseline.\n*One number. Seven days. A longer view.*",
+    "lede": "A baseline is not a target. It is the recent version of you that today's HRV can be compared with. Here is how that comparison is built, how much history it needs, and why the useful question changes with the window you choose.",
+    "nav_label": "HRV baseline",
+    "card_title": "HRV baseline: one number, seven days, ninety days",
+    "card_text": "Why a single reading needs a reference, and how the week and the longer view change the question.",
+    "reading_time": "6 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "iphone-insights",
+    "hero_alt": "Modii Insights on iPhone, showing how recovery history can be read over time.",
+    "key_points": [
+        "A single HRV reading needs a reference before it can say much.",
+        "A personal baseline is built from your own recent readings, not a universal target.",
+        "Normal is a range, not a line; day-to-day variation is expected.",
+        "Modii shows seven days in Insights and longer history with Modii Pro.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "A number without a reference",
+            "h2": "A reading needs something to stand beside.",
+            "paragraphs": [
+                "HRV differs so much between people that a single value, on its own, is hard to interpret. Age, genetics, fitness, the device and the measurement conditions all shape it. A number that is perfectly ordinary for one person may be unusual for another.",
+                "The useful comparison is usually internal: how does today compare with your own recent days? That question turns a raw reading into a small piece of information about change. It is also the question a baseline is built to answer.",
+            ],
+        },
+        {
+            "eyebrow": "How a baseline is built",
+            "h2": "The recent you, not a universal target.",
+            "paragraphs": [
+                "A baseline is a summary of your own recent range. Several days begin to form a pattern; more history gives the reference line more steadiness. It is not a fixed standard, and it is not a score to raise. It is a moving description of what is usual for you right now.",
+                "Because life changes, the baseline can change with it. A new training block, a season of poor sleep or a calmer month may all shift the range. That is not a failure of the baseline. It is the baseline doing its job: keeping the reference close to the person you are this month.",
+            ],
+        },
+        {
+            "eyebrow": "Normal is a range",
+            "h2": "A baseline is a band, not a line.",
+            "paragraphs": [
+                "Day-to-day variation is expected. HRV can move for sleep, training, alcohol, heat, hydration, stress and measurement conditions. A dip below the usual range is a prompt to look at context; several days below it is a prompt to look at the wider pattern.",
+                "The same applies above the range. A run of higher readings is interesting, but it does not automatically mean better recovery. A high number after a short night does not cancel the tiredness. Read the direction with the rest of the week.",
+            ],
+            "bullets": [
+                "Expect ordinary day-to-day movement.",
+                "Look for persistence before calling a change a trend.",
+                "Bring sleep, training and how you feel into the interpretation.",
+                "Do not treat a baseline as a target to beat.",
+            ],
+        },
+        {
+            "eyebrow": "Choosing a window",
+            "h2": "The question changes with the window.",
+            "paragraphs": [
+                "Today's question is small: is this reading higher, lower or about the same as usual? A seven-day view asks whether the week has a direction. A 30, 90 or 365-day view asks what has changed over a season, and whether a pattern that looked like a bad week is actually something longer.",
+                "None of these windows is more true than the others. They answer different questions. The trick is to choose the window that matches the question you are actually asking, rather than reading today's number as if it were the whole story.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "From today back to a longer rhythm.",
+            "paragraphs": [
+                "Modii places today's HRV beside resting heart rate and sleep, then reads them against your recent rhythm in the [daily Recovery picture](page:recovery-tracker). The [HRV tracker page](page:hrv-tracker) describes how that signal is brought into context.",
+                "Insights shows recovery and sleep across seven days. Modii Pro adds 30, 90 and 365 days, a longer personal baseline and more night-time signals. The [Health trends page](page:health-trends) explains the longer view. A baseline is not a verdict; it is a reference that makes the next question easier to ask.",
+            ],
+        },
+    ],
+    "keywords": [
+        "HRV baseline",
+        "HRV normal range",
+        "HRV trend",
+        "7-day HRV",
+        "recovery baseline",
+        "Apple Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "How long does it take to build an HRV baseline?",
+            "a": "Several days start to show a pattern, and a longer record makes the reference steadier. The right length depends on the question: a week for the current rhythm, a month or more for changes over a season.",
+        },
+        {
+            "q": "What is a normal HRV?",
+            "a": "There is no single normal value that applies to everyone. HRV differs widely by age, genetics, fitness, device and measurement conditions. Your own recent range is a more useful reference than a population number.",
+        },
+        {
+            "q": "Can my HRV baseline change over time?",
+            "a": "Yes. Training, sleep, health, stress, age and lifestyle can all shift the range. A baseline is meant to move with you, not to hold you to an old version of yourself.",
+        },
+        {
+            "q": "Is a below-baseline HRV day a bad day?",
+            "a": "Not necessarily. It is one reading against a range. Consider sleep, recent effort, stress and how you feel, and look at whether the change lasts. It is a prompt for context, not a diagnosis.",
+        },
+    ],
+    "related": ["hrv-and-training", "how-to-measure-hrv", "health-trends"],
+    "final": {
+        "eyebrow": "Modii · Baseline",
+        "title": "Today makes sense\nbeside the days before it.",
+        "text": "Modii reads your HRV against your own recent rhythm, with seven-day Insights and longer history in Modii Pro. Download it on the App Store and let today stand beside the week.",
+    },
+}
+
+PAGES["four-kinds-of-morning"] = {
+    "title": "Four mornings: when the same signals mean different things | Modii",
+    "description": "Four mornings with different recovery, HRV, resting heart rate and sleep values. A slow-reading guide to what a snapshot can say, and what it leaves for context.",
+    "eyebrow": "Vlog · Recovery",
+    "h1": "Four mornings.\n*The same three signals, a different day.*",
+    "lede": "Imagine four mornings, each with its own set of signals. One body feels ready. Another is carrying yesterday's training. Another slept badly. Another is running low. The numbers change, but the way we read them need not. This is a slow look at what a recovery snapshot can say, and what it leaves for us to answer.",
+    "nav_label": "Four mornings",
+    "card_title": "Four mornings: the same signals, a different day",
+    "card_text": "Four mornings, four sets of numbers, and the context that keeps a recovery snapshot from becoming a verdict.",
+    "reading_time": "6 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "iphone-today-rested",
+    "hero_alt": "Modii Today screen on iPhone showing Recovery 93, HRV 79 ms, resting heart rate 51 bpm and 8h 12m of sleep.",
+    "key_points": [
+        "A recovery score is a snapshot of signals, not a verdict on the day.",
+        "The same HRV, resting heart rate and sleep numbers mean different things in different contexts.",
+        "One morning can be read; a pattern needs several days.",
+        "Modii keeps the score beside its signals, so the context stays visible.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The first morning",
+            "h2": "A morning that opens easily.",
+            "paragraphs": [
+                "Recovery 93. HRV 79 ms, well above a 28-day baseline of 66. Resting heart rate 51 bpm. Eight hours and twelve minutes of sleep. On the screen, the word beside the score is Primed. This is the morning we tend to like: the signals agree, and the day seems to have room in it.",
+                "But even this morning is a snapshot. It says that last night and the days before it have left the body with space. It does not say what the day will ask, or how the afternoon will feel. A good reading is a place to begin, not a promise about the hours ahead.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-today-recovery",
+                    "caption": "Morning one: a recovery score of 93, and the word Primed.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "The second morning",
+            "h2": "The morning after effort.",
+            "paragraphs": [
+                "Recovery 71. HRV 60 ms, a little below baseline. Resting heart rate 57 bpm. Seven hours and six minutes of sleep. The band says Moderate. Yesterday's training is still in the room. This is not a failure of recovery; it is recovery doing its work, a day after the effort that asked for it.",
+                "The useful question is not whether the score is high enough. It is whether this morning fits the week. A harder session can show up a day later, and sleep can soften or sharpen the reply. Read beside the training that came before it, a moderate morning becomes easier to understand.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-today-vitals",
+                    "caption": "Morning two: HRV 60 ms, resting heart rate 57 bpm, and 7h 06m of sleep.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "The third morning",
+            "h2": "The morning that slept badly.",
+            "paragraphs": [
+                "Recovery 58. HRV 52 ms, below baseline. Resting heart rate 61 bpm. Six hours and eighteen minutes of sleep. The night was shorter and less settled. The recovery factors tell the same story in more detail: sleep is below the seven-day average, HRV is below its baseline, and resting heart rate is above its own.",
+                "It would be easy to call this a bad morning. A slower reading is more precise: the body is carrying something. It may be the short night, a demanding day, the beginning of an illness, or simply a week that has asked a lot. The score opens the question; the signals beside it help narrow it.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-recovery-factors",
+                    "caption": "The recovery factors behind a score of 58: sleep, HRV, resting heart rate and movement consistency.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "The fourth morning",
+            "h2": "The morning that asks for a slower start.",
+            "paragraphs": [
+                "Recovery 39. HRV 44 ms, below a baseline of 64. Resting heart rate 66 bpm. Five hours and thirty minutes of sleep. The band is Low. This is the morning when the app is least interested in being a coach. It is simply showing a body that has less room today.",
+                "A low score is not a diagnosis, and it is not a command. It is a prompt to look at the whole picture: how you slept, what the week has held, whether you are coming down with something, how you feel. In that reading, the number is not the conclusion. It is the first sentence.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "A snapshot, with its context in view.",
+            "paragraphs": [
+                "Modii places the daily score beside the signals that shaped it. HRV, resting heart rate and sleep are not hidden behind the recovery number; they sit in the same frame. The [daily Recovery picture](page:recovery-tracker) is built to be read as a sentence, not as a grade. The [HRV tracker page](page:hrv-tracker) shows how that signal is meant to be read over time.",
+                "The aim is not to make every morning look the same. It is to make each morning legible. Some days will be easy, some will ask for patience, and most will be somewhere in between. A calm reading leaves room for all of them.",
+            ],
+        },
+    ],
+    "keywords": ["HRV", "recovery score", "resting heart rate", "sleep", "personal baseline", "Modii"],
+    "faq": [
+        {
+            "q": "What is a recovery score?",
+            "a": "A recovery score is a daily summary of signals such as HRV, resting heart rate and sleep, read against your own recent rhythm. It is a snapshot of how much room the day seems to have, not a medical assessment.",
+        },
+        {
+            "q": "Is a lower recovery score bad?",
+            "a": "Not automatically. A lower score can follow a hard training day, a short night or a demanding week. Read it with sleep, recent effort, stress and how you feel, and look at several days before calling it a trend.",
+        },
+        {
+            "q": "Why does the same HRV value mean different things?",
+            "a": "Because HRV is shaped by sleep, training, stress, alcohol, illness and measurement conditions. The same value beside eight hours of sleep and beside five hours of sleep is answering a different day.",
+        },
+        {
+            "q": "Does Modii diagnose anything from these signals?",
+            "a": "No. Modii is a wellness tool, not a medical device. It helps you notice patterns; speak with a qualified professional about any health concern.",
+        },
+    ],
+    "related": ["hrv-and-sleep", "hrv-and-training", "recovery-tracker"],
+    "final": {
+        "eyebrow": "Modii · Recovery",
+        "title": "A morning is not a verdict.\nIt is a place to begin.",
+        "text": "Modii keeps recovery, HRV, resting heart rate and sleep in the same frame. Download it on the App Store and read the morning without turning it into a grade.",
+    },
+}
+
+PAGES["body-over-time"] = {
+    "title": "Body over time: today's activity and a thirty-day view | Modii",
+    "description": "A slow look at Modii's Body screen: today's activity ring, VO2 max, heart rate recovery and body composition, and why a thirty-day view is more useful than a single point.",
+    "eyebrow": "Vlog · Body",
+    "h1": "The body, over time.\n*Today at a glance, the month behind it.*",
+    "lede": "A day can tell you what you did. A month begins to tell you how it is going. Modii's Body screen holds both: today's activity ring in one hand, thirty-day trends in the other. This is a guide to reading the nearer number without losing the longer line.",
+    "nav_label": "Body over time",
+    "card_title": "The body, over time: today at a glance, the month behind it",
+    "card_text": "Today's activity ring, VO2 max, heart rate recovery and body composition, read across two time scales.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "iphone-body",
+    "hero_alt": "Modii Body screen on iPhone showing today's activity ring and cardio fitness cards.",
+    "key_points": [
+        "Today's activity and thirty-day trends answer different questions.",
+        "VO2 max and heart rate recovery are context, not a score to chase.",
+        "Body composition is a range that moves, not a verdict.",
+        "Modii keeps today's activity and longer trends in the same Body view.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Two time scales",
+            "h2": "Today asks what happened. A month asks how it is going.",
+            "paragraphs": [
+                "The Body screen opens with today: an activity ring, active energy, exercise minutes and standing hours. It is the closest thing to a diary of the day, made of movement rather than words. Below it, the view turns outward. VO2 max, heart rate recovery, weight, body fat and lean mass are shown with thirty-day lines behind them.",
+                "These two scales do different work. Today's ring helps you see the shape of the last few hours. The thirty-day line helps you see whether those hours are adding up to a direction. Neither is more true than the other; they are simply asking different questions.",
+            ],
+        },
+        {
+            "eyebrow": "The activity ring",
+            "h2": "A day, made visible.",
+            "paragraphs": [
+                "The ring is a simple idea: movement, exercise and standing, gathered into one circle. Active energy sits beside it, with resting energy and distance below. The numbers are ordinary, and that is the point. A day is not usually made of a single dramatic effort. It is made of small amounts of movement repeated.",
+                "The [daily health goals page](page:daily-health-goals) explains how Modii turns some of that movement into four small things to notice. On the Body screen, the ring is less a target to hit than a record of what the day already held.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-body-today",
+                    "caption": "Today, gathered into one ring and a few numbers.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Cardio and endurance",
+            "h2": "Fitness is a direction, not a single reading.",
+            "paragraphs": [
+                "VO2 max is an estimate of how much oxygen the body can use during effort. Heart rate recovery looks at how quickly the heart settles after exercise. Both are shown with a thirty-day trend, and both are more useful as a direction than as a lonely value. A single 38.4 is a point; thirty days of small movement is a sentence.",
+                "These numbers are also context for recovery. A rising trend may reflect weeks of consistent movement; a dip may reflect a quieter month, illness or a change in measurement. They are not a report card. They are another way of seeing how the body is responding to the life around it. The [health trends page](page:health-trends) explains how Modii reads longer changes over time.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-body-cardio",
+                    "caption": "Two thirty-day lines: VO2 max and heart rate recovery.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Composition",
+            "h2": "A number that is allowed to move.",
+            "paragraphs": [
+                "Weight, body fat and lean mass move for ordinary reasons: hydration, meals, training, sleep, the time of day. A single scale reading is a poor summary of a body. A thirty-day view is calmer, because it lets the daily noise stay in the background.",
+                "Body composition is personal, and it is not a verdict on health. It is one more line to read beside how you feel, how you are moving and what your week has asked. The aim is not to make the line go in one direction forever. It is to notice when it changes, and to give that change a context.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "A quieter place for the longer view.",
+            "paragraphs": [
+                "Modii brings today's activity and the longer trends into the same Body screen. It does not ask you to choose between the day and the month. That is also the spirit of the [daily Recovery picture](page:recovery-tracker): more than one signal, read together, with your own recent rhythm as the reference.",
+                "HRV, resting heart rate and sleep are the signals behind recovery; the [HRV tracker page](page:hrv-tracker) shows how they are brought into view. On the Body screen, movement and fitness sit beside them. The whole picture is not a dashboard to optimise. It is a quiet place to notice what is changing.",
+            ],
+        },
+    ],
+    "keywords": ["body", "activity ring", "VO2 max", "heart rate recovery", "body composition", "Apple Health", "Modii"],
+    "faq": [
+        {
+            "q": "What does the activity ring show?",
+            "a": "The ring gathers movement, exercise and standing into one daily view. Active energy, resting energy and distance sit beside it. It is a record of the day's activity, not a medical assessment.",
+        },
+        {
+            "q": "What is VO2 max?",
+            "a": "VO2 max is an estimate of the maximum amount of oxygen the body can use during effort. In Modii it is shown as a thirty-day trend, because the direction is usually more useful than one value.",
+        },
+        {
+            "q": "Why does body weight change from day to day?",
+            "a": "Hydration, meals, training, sleep and the time of day can all move weight. A thirty-day view is calmer than a single reading and makes the ordinary noise easier to see as noise.",
+        },
+        {
+            "q": "Does Modii diagnose anything from the Body screen?",
+            "a": "No. Modii is a wellness and daily-rhythm tool, not a medical device. It helps you notice patterns; speak with a qualified professional about any health concern.",
+        },
+    ],
+    "related": ["health-trends", "daily-health-goals", "hrv-baseline"],
+    "final": {
+        "eyebrow": "Modii · Body",
+        "title": "Today is a point.\nThe month is a line.",
+        "text": "Modii keeps today's activity and thirty-day trends in one Body view. Download it on the App Store and read the nearer number without losing the longer line.",
+    },
+}
+
+PAGES["what-a-week-shows"] = {
+    "title": "What a week can show: reading the shape of seven days | Modii",
+    "description": "Why a week is often a better teacher than a single morning, and how to read the seven-day recovery and sleep view in Modii without turning it into a verdict.",
+    "eyebrow": "Vlog · Insights",
+    "h1": "What a week can show.\n*The shape of seven days.*",
+    "lede": "A single morning is a point. A week is a line, and a line can show a direction: a slow recovery, a tired patch, a rhythm that is holding. The Insights screen is not there to grade the week. It is there to let the week be seen.",
+    "nav_label": "What a week can show",
+    "card_title": "What a week can show: the shape of seven days",
+    "card_text": "Recovery and sleep across seven days, and the difference between a point and a direction.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "iphone-insights-week",
+    "hero_alt": "Modii Insights screen on iPhone showing the seven-day recovery trend and the range selector.",
+    "key_points": [
+        "A single day is a snapshot; a week begins to show direction.",
+        "Recovery and sleep are more useful when read together.",
+        "The range you choose changes the question you can ask.",
+        "Modii shows seven days in Insights; Pro extends the history to 30, 90 and 365 days.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Why a week",
+            "h2": "One day is a point. Seven days is a line.",
+            "paragraphs": [
+                "A single reading is easy to over-read. One low morning can become a story about the whole week; one high morning can make everything else disappear. A week gives the eye something to follow. It shows whether the low morning was a dip, the start of a longer stretch, or simply one night.",
+                "Seven days is also close enough to remember. You can still recall the late night, the hard session, the quiet Sunday. That makes the week a useful unit: long enough to show a shape, short enough to stay connected to life.",
+            ],
+        },
+        {
+            "eyebrow": "The seven-day view",
+            "h2": "A quiet look at the shape of the week.",
+            "paragraphs": [
+                "The Insights screen opens with a line, not a score. Recovery is drawn across the week, with an average beside it. The range selectors across the top make the different questions visible: 7 days, 30 days, 90 days, 1 year. Before you read the line, you are already choosing how far back to look.",
+                "The [daily Recovery picture](page:recovery-tracker) gives the week its grammar. A recovery number is built from signals such as HRV, resting heart rate and sleep. Looking at the week does not replace the daily reading; it gives the daily readings a shared shape.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-insights-range",
+                    "caption": "A week of recovery, and the range selector that changes the question.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Recovery and sleep together",
+            "h2": "Two rhythms, one week.",
+            "paragraphs": [
+                "Sleep sits below recovery in the Insights view, as its own history. The two lines are more useful together. A low recovery day after a short night reads differently from a low recovery day after a full one. A week of good sleep with a falling recovery line is a different story from a week where both are moving in the same direction.",
+                "The [Apple Watch sleep tracker page](page:apple-watch-sleep-tracker) shows how duration, stages and seven-night rhythm are brought together. In Insights, the point is not to find the perfect week. It is to see how rest and recovery answer each other.",
+            ],
+            "figures": [
+                {
+                    "image": "duo-insights-week",
+                    "caption": "The same seven days, given more room on iPhone Duo.",
+                    "layout": "portrait",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Choosing a range",
+            "h2": "The question changes with the window.",
+            "paragraphs": [
+                "A seven-day view asks whether this week has a direction. A thirty-day view asks whether the last month has a different rhythm. A ninety-day or one-year view asks what has changed over a season, and whether a stretch that felt like a bad week is actually something longer.",
+                "Modii shows seven days in Insights. Modii Pro extends the history to 30, 90 and 365 days and adds a longer personal baseline. The [health trends page](page:health-trends) explains that longer view. The range is not a leaderboard; it is a lens. Choose the one that matches the question you are asking.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "From today to a longer rhythm.",
+            "paragraphs": [
+                "Modii reads HRV, resting heart rate and sleep as one daily picture, then lets those days sit beside each other in Insights. The [HRV tracker page](page:hrv-tracker) shows how HRV is meant to be read against your own baseline. The [daily Recovery picture](page:recovery-tracker) shows how the day is assembled from its signals.",
+                "A week is not a verdict. It is a shape, and shapes can change. The useful question is not whether this week is good or bad. It is what this week is showing, and what the next one might need.",
+            ],
+        },
+    ],
+    "keywords": ["Insights", "weekly recovery", "sleep history", "HRV trend", "personal baseline", "Modii Pro", "Modii"],
+    "faq": [
+        {
+            "q": "Why is seven days a useful view?",
+            "a": "Seven days is long enough to show a direction and short enough to remember the context. It can make a single low morning visible as a dip rather than a verdict.",
+        },
+        {
+            "q": "What does the weekly recovery average mean?",
+            "a": "It is a calm summary of the recovery values across the week. It is meant to sit beside the daily readings, not replace them. Read it with sleep, training and how the week felt.",
+        },
+        {
+            "q": "Does a low week mean something is wrong?",
+            "a": "Not necessarily. A week can be lower after hard training, short sleep, travel, stress or illness. Look at the pattern over a longer window and speak with a qualified professional if you have health concerns.",
+        },
+        {
+            "q": "Does Modii diagnose anything from a weekly trend?",
+            "a": "No. Modii is a wellness tool that helps you notice patterns. It does not diagnose or treat any health condition.",
+        },
+    ],
+    "related": ["hrv-baseline", "health-trends", "hrv-and-training"],
+    "final": {
+        "eyebrow": "Modii · Insights",
+        "title": "A day is a point.\nA week is a direction.",
+        "text": "Modii places recovery and sleep across seven days in Insights, with longer history in Modii Pro. Download it on the App Store and read the shape, not just the morning.",
+    },
+}
+
+PAGES["four-small-things"] = {
+    "title": "Four small things: the quiet arithmetic of a Perfect Day | Modii",
+    "description": "Steps, movement, water and daylight: how Modii's four daily goals turn a day into a gentle rhythm, and why the Day Knot is not a score to chase.",
+    "eyebrow": "Vlog · Daily rhythm",
+    "h1": "Four small things.\n*The quiet arithmetic of a day.*",
+    "lede": "Steps, movement, water, daylight. Four ordinary things, none of them dramatic. Modii gathers them into a Perfect Day and ties them into a Day Knot. This is not about perfection. It is about noticing how a day is made.",
+    "nav_label": "Four small things",
+    "card_title": "Four small things: the quiet arithmetic of a Perfect Day",
+    "card_text": "Steps, movement, water and daylight, and the Day Knot that makes a day visible without turning it into a test.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "iphone-perfect-day-balanced",
+    "hero_alt": "Modii Perfect Day screen on iPhone showing the Day Knot, three of four goals complete and a 250 ml water action.",
+    "key_points": [
+        "A Perfect Day is four small goals, not a test of willpower.",
+        "Steps, movement, water and daylight are daily rhythms, not a score to chase.",
+        "The Day Knot is a record of the day, not a grade.",
+        "Modii keeps daily goals and the longer history in the same quiet view.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Four ordinary things",
+            "h2": "A day, measured in small things.",
+            "paragraphs": [
+                "Steps, movement minutes, water and daylight. These are not the things that usually make a day feel important. They are the things a day is actually made of. Modii puts them on one screen and gives each a small place to be noticed.",
+                "The [daily health goals page](page:daily-health-goals) shows the full idea. On the Perfect Day screen, the four goals become a single shape: the Day Knot. It is not a grade. It is a way of seeing whether the day had room for the small things that keep a body in rhythm.",
+            ],
+        },
+        {
+            "eyebrow": "The fourth thing",
+            "h2": "What is still missing is information, not guilt.",
+            "paragraphs": [
+                "Three of four complete, one glass of water left. The screen does not scold. It says what is still open and gives the next step a place. That is a gentler form of accountability: the missing thing is not a failure, it is simply the next small thing.",
+                "The same idea is carried to the wrist. On Apple Watch, a Perfect Day can be closed with one tap. The small screen makes the goal close enough to touch, not large enough to loom over the day.",
+            ],
+            "figures": [
+                {
+                    "image": "watch-perfect-day-balanced",
+                    "caption": "Three of four, with one glass of water left.",
+                    "layout": "narrow",
+                },
+            ],
+        },
+        {
+            "eyebrow": "The Day Knot",
+            "h2": "A shape for the day.",
+            "paragraphs": [
+                "A Perfect Day is not a perfect life. It is a day in which the four small goals found a place. Some days will close all four; others will close two or three. The Day Knot does not ask which kind of day you had. It gives the day a shape you can look back on.",
+                "That is a different kind of record from a streak. A streak says how many days in a row the shape appeared. The Day Knot says what today looked like. Both are useful, as long as neither becomes a reason to be hard on yourself.",
+            ],
+        },
+        {
+            "eyebrow": "Streaks and shelves",
+            "h2": "What we keep, and what keeps us.",
+            "paragraphs": [
+                "The Awards screen turns repetition into something you can hold: a shelf of small medallions, a streak, a collection of days that looked like one another. It is a way of making consistency visible without turning it into a performance review.",
+                "The shelves are most useful when they sit beside the daily screen, not above it. A badge is a record of something that happened. It is not a demand for tomorrow. The quiet version of consistency is simply this: a day, noticed; another day, noticed again.",
+            ],
+            "figures": [
+                {
+                    "image": "iphone-awards-rested",
+                    "caption": "The shelf keeps the small wins.",
+                    "layout": "portrait",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "A rhythm that leaves room.",
+            "paragraphs": [
+                "Modii keeps the Perfect Day screen close to the [daily Recovery picture](page:recovery-tracker). Recovery is about how much room the day has; Perfect Day is about what you did with a little of that room. The [HRV tracker page](page:hrv-tracker) shows the signal behind the first part of that picture.",
+                "The aim is not to turn life into four boxes. It is to give the ordinary parts of a day a little visibility, and to let rest, movement and the rest of a life share the same view. A Perfect Day can be a gentle thing. It does not have to be a perfect thing.",
+            ],
+        },
+    ],
+    "keywords": ["Perfect Day", "daily goals", "Day Knot", "steps", "water", "daylight", "Apple Watch", "Modii"],
+    "faq": [
+        {
+            "q": "What is a Perfect Day in Modii?",
+            "a": "A Perfect Day is a day in which the four daily goals for steps, movement, water and daylight have all found a place. It is a gentle record of the day, not a grade or a medical assessment.",
+        },
+        {
+            "q": "Do I have to complete all four goals?",
+            "a": "No. The goals are there to be noticed, not to police the day. Two or three completed goals can still show the shape of a day that had room for something small.",
+        },
+        {
+            "q": "What is the Day Knot?",
+            "a": "The Day Knot is a visual shape that gathers the four daily goals. Each day adds to the knot, and the shape becomes a quiet record of how the day was made.",
+        },
+        {
+            "q": "Does Modii diagnose anything from daily goals?",
+            "a": "No. Modii is a wellness and daily-rhythm tool. The goals are there to support attention and routine, not to diagnose or treat any condition.",
+        },
+    ],
+    "related": ["daily-health-goals", "on-the-wrist", "what-a-week-shows"],
+    "final": {
+        "eyebrow": "Modii · Daily rhythm",
+        "title": "Four small things.\nA day that has room.",
+        "text": "Modii gathers steps, movement, water and daylight into a Perfect Day and a Day Knot. Download it on the App Store and let the small things be seen.",
+    },
+}
+
+PAGES["on-the-wrist"] = {
+    "title": "On the wrist: the quietest glance at the day | Modii",
+    "description": "What Apple Watch adds to Modii: a recovery score, a few signals and a Perfect Day within a glance, and why a small screen can make a day easier to read.",
+    "eyebrow": "Vlog · Apple Watch",
+    "h1": "On the wrist.\n*The quietest glance at the day.*",
+    "lede": "There is a kind of reading that happens without an app being opened. A glance at the wrist, a score, a small line about the day. Apple Watch makes Modii almost a gesture. This is about what that glance can offer, and what it should not become.",
+    "nav_label": "On the wrist",
+    "card_title": "On the wrist: the quietest glance at the day",
+    "card_text": "A recovery score, three signals and a Perfect Day within a glance, and the difference between orientation and a verdict.",
+    "reading_time": "5 min read",
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "updated_display": "December 30, 2026",
+    "hero_screen": "watch-today-rested",
+    "hero_alt": "Modii Recovery screen on Apple Watch showing Recovery 93, HRV 79 ms and 8h 12m of sleep.",
+    "key_points": [
+        "Apple Watch turns Modii into a quick, low-friction glance.",
+        "A glance is useful for orientation, not for a verdict.",
+        "The Watch shows the same signals as the phone, without the whole dashboard.",
+        "Modii on Watch also carries Perfect Day, so the day's small goals stay close.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The glance",
+            "h2": "A reading that takes a second.",
+            "paragraphs": [
+                "The phone version of Modii has room for the whole day. The Watch version has room for a moment. A recovery score, a band, a line of context, HRV and sleep. That is enough to answer a smaller question: how does today seem to be asking me to begin?",
+                "A glance is not a dashboard. It is closer to a check-in. The small screen is useful precisely because it cannot show everything. It gives you the first sentence, then lets you decide whether to open the whole story on the phone.",
+            ],
+        },
+        {
+            "eyebrow": "Three mornings on the wrist",
+            "h2": "One glance, three different days.",
+            "paragraphs": [
+                "On a rested morning, the wrist might show 93, HRV 79 ms and eight hours of sleep. A model of a day with room. On a more strained morning, the same glance shows 58, HRV 52 ms and a shorter night. The screen does not change its tone or its voice. It simply shows a different day.",
+                "The [Apple Watch sleep tracker page](page:apple-watch-sleep-tracker) explains how the Watch also gathers sleep duration, stages and a seven-night rhythm. On the wrist, those signals become a background, not a report. The score is the foreground, and the day is the context.",
+            ],
+            "figures": [
+                {
+                    "image": "watch-today-strained",
+                    "caption": "A glance at a more strained morning: Recovery 58, HRV 52 ms.",
+                    "layout": "narrow",
+                },
+            ],
+        },
+        {
+            "eyebrow": "The wrist and the phone",
+            "h2": "A small screen that points back to the whole day.",
+            "paragraphs": [
+                "The Watch does not replace the [daily Recovery picture](page:recovery-tracker). It points back to it. When a glance raises a question, the phone has room for the recovery factors, the sleep detail and the week. The Watch is the beginning of the sentence; the phone is the rest of the paragraph.",
+                "This is also why the Watch does not need to become a stream of notifications. The quiet version of a wearable is a small surface that shows one thing at the right moment, then gets out of the way. Modii's Watch view is built around that kind of restraint.",
+            ],
+        },
+        {
+            "eyebrow": "Perfect Day, close by",
+            "h2": "Four small things, within reach.",
+            "paragraphs": [
+                "The Watch also carries Perfect Day: the four daily goals, the Day Knot and a tap to log a glass of water. The [daily health goals page](page:daily-health-goals) shows how steps, movement, water and daylight are gathered on the phone. On the wrist, the same idea becomes a small, close gesture.",
+                "That closeness is the point. A goal that lives only in an app can stay abstract. A goal that appears on the wrist can be answered in the moment. It is still not a command. It is simply a small thing, made easy to notice.",
+            ],
+            "figures": [
+                {
+                    "image": "watch-perfect-day-balanced",
+                    "caption": "Perfect Day, one tap away on the wrist.",
+                    "layout": "narrow",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "The whole day, kept in view.",
+            "paragraphs": [
+                "Modii on Apple Watch shows the same daily picture as the phone in a smaller form. Recovery, HRV, resting heart rate and sleep travel from Apple Health to the Watch view; the [HRV tracker page](page:hrv-tracker) shows how the signal is read, and the [daily Recovery picture](page:recovery-tracker) shows how it is assembled into a day.",
+                "The point of the wrist is not to look more often. It is to need fewer looks. A quiet glance can tell you what kind of morning this is. The rest of the day is still yours to read.",
+            ],
+        },
+    ],
+    "keywords": ["Apple Watch", "Modii Watch", "recovery score", "HRV", "sleep", "Perfect Day", "Apple Health", "Modii"],
+    "faq": [
+        {
+            "q": "Does Modii on Apple Watch need the iPhone?",
+            "a": "Yes. Modii on iPhone prepares the day's snapshot and syncs it to the Watch. Install Modii on iPhone first, then open it on Apple Watch.",
+        },
+        {
+            "q": "Is the Apple Watch recovery score different from the iPhone's?",
+            "a": "The Watch is designed to show the same daily picture in a smaller form. If a value looks out of step, check that the iPhone has refreshed and that the Watch has received the latest snapshot.",
+        },
+        {
+            "q": "Can I use Modii on Apple Watch without the iPhone?",
+            "a": "The Watch view is built as a glance at the day, with the iPhone preparing the snapshot. Use Modii on iPhone first, then open it on Apple Watch.",
+        },
+        {
+            "q": "Does Modii diagnose anything from the Watch signals?",
+            "a": "No. Modii is a wellness tool, not a medical device. The Watch view helps you notice patterns; it does not diagnose or treat any condition.",
+        },
+    ],
+    "related": ["apple-watch-sleep-tracker", "four-small-things", "recovery-tracker"],
+    "final": {
+        "eyebrow": "Modii · Apple Watch",
+        "title": "A glance is enough\nto begin the day.",
+        "text": "Modii on Apple Watch carries recovery, HRV, sleep and Perfect Day in a small, quiet view. Download Modii on the App Store and let the wrist hold the first sentence.",
+    },
+}
+
+PAGES["steps-and-distance"] = {
+    "title": "Steps and distance: the long way round | Modii",
+    "description": "Steps count how often you moved. Distance shows how far you went. A slow look at walking, running and the space between the two numbers.",
+    "eyebrow": "Vlog · Steps & distance",
+    "h1": "Steps and distance.\n*The long way round.*",
+    "lede": "Steps and distance usually arrive together, but they are not the same question. One counts how often you moved. The other measures the path you took. Read together, they give a walk a shape, and sometimes make an ordinary day feel a little larger.",
+    "nav_label": "Steps and distance",
+    "card_title": "Steps and distance: the long way round",
+    "card_text": "Steps count how often you moved; distance shows how far. Reading both without turning either into a target.",
+    "reading_time": "5 min read",
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "updated_display": "December 31, 2026",
+    "hero_screen": "iphone-body-activity",
+    "hero_alt": "Modii Activity detail screen on iPhone showing today's activity ring, energy and walking and running distance.",
+    "key_points": [
+        "Steps count movement; distance measures how far that movement carried you.",
+        "10,000 steps is a common reference, not a universal requirement.",
+        "A single day says what happened; seven days begin to show a rhythm.",
+        "Modii brings steps, distance, movement and recovery into the same daily picture.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Two ways of counting",
+            "h2": "A step is a count. A distance is a path.",
+            "paragraphs": [
+                "A step is a small event: a foot, a shift of weight, a little forward motion. Count enough of them and a day begins to appear. Distance asks a different question. It does not care how many little events there were; it cares how far they carried you. The same 8,000 steps can stay near home or climb a hill.",
+                "In Modii, the activity detail shows both sides of that story. The ring gathers movement, exercise and standing; below it, walking and running distance sits on its own seven-day chart. A day of 7.9 km against a four-and-a-half kilometre average is not just a bigger number. It is a day that went a little further than usual.",
+            ],
+        },
+        {
+            "eyebrow": "The 10,000 question",
+            "h2": "A round number is not a rule.",
+            "paragraphs": [
+                "Ten thousand steps has become a familiar way to talk about walking. It is a useful reference, but it is not a line every body should be measured against. Age, mobility, health, work and the shape of a day all change what is reasonable. A walk that feels generous in one season may feel impossible in another.",
+                "The [daily health goals page](page:daily-health-goals) treats steps as one small thing to notice, not a test to pass. A goal can be a gentle invitation to move slightly more than yesterday. It becomes less useful when it turns a walk into a debt.",
+            ],
+        },
+        {
+            "eyebrow": "Distance as texture",
+            "h2": "The same step count can be a different day.",
+            "paragraphs": [
+                "Steps are a rhythm; distance adds texture. A slow amble around the kitchen and a steady walk to the edge of town may not look so different when only the count is visible. The distance gives the steps a place to happen. It makes the same total feel like a different kind of day.",
+                "This is why the two numbers are better read side by side. Steps can ask whether movement happened at all. Distance can ask how much ground the day covered. Neither is a verdict on the body, and neither needs to become a target before it can be useful.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-body-today",
+                    "caption": "The day as a ring, with walking and running distance beneath it.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "The week",
+            "h2": "Seven days make a rhythm.",
+            "paragraphs": [
+                "One day can be an outlier in either direction. A long walk on a free afternoon, a desk-bound Tuesday, a lazy Sunday. A week lets those days sit beside each other. The distance chart in Modii shows a seven-day average, so a larger day is seen against the ordinary ones around it.",
+                "The [Perfect Day screen](page:four-small-things) gathers steps with movement, water and daylight. Read on its own, the step target is a small thing to notice. Read beside the week, it becomes part of a rhythm: some days close the circle, some days leave a little room, and the week keeps its shape.",
+            ],
+            "figures": [
+                {
+                    "image": "iphone-perfect-day-balanced",
+                    "caption": "A Perfect Day gathers steps, movement, water and daylight.",
+                    "layout": "portrait",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "Steps, distance and the rest of the day.",
+            "paragraphs": [
+                "Modii places steps and distance beside the day's activity and the longer trends that give them context. The [daily Recovery picture](page:recovery-tracker) shows how movement, sleep and heart signals are read together; the [HRV tracker page](page:hrv-tracker) shows how the body's quieter signals are followed over time.",
+                "The point is not to turn walking into a score. It is to let a day have a shape. A path taken, a little more movement than yesterday, a week that held together. Steps and distance are two ways of seeing that shape, and neither needs to be perfect for the shape to be worth noticing.",
+            ],
+        },
+    ],
+    "keywords": ["steps", "walking distance", "running distance", "daily activity", "walking", "Apple Health", "Modii"],
+    "faq": [
+        {
+            "q": "Should I aim for 10,000 steps a day?",
+            "a": "10,000 is a familiar reference, not a universal requirement. Age, mobility, health and the shape of your day all matter. A small increase over your own usual rhythm is usually more useful than chasing a round number.",
+        },
+        {
+            "q": "Why do steps and distance tell different stories?",
+            "a": "Steps count how often you moved; distance measures how far those steps carried you. The same step count can be a short walk or a long one, depending on pace, stride and route.",
+        },
+        {
+            "q": "Where can I see steps and distance in Modii?",
+            "a": "The activity detail screen shows the activity ring, energy and walking and running distance. Steps also appear with the daily goals on Perfect Day, and the daily picture is read beside recovery and sleep.",
+        },
+        {
+            "q": "Does Modii diagnose anything from steps or distance?",
+            "a": "No. Modii is a wellness tool that helps you notice patterns. It does not diagnose or treat any health condition.",
+        },
+    ],
+    "related": ["four-small-things", "body-over-time", "daily-health-goals"],
+    "final": {
+        "eyebrow": "Modii · Steps and distance",
+        "title": "A step is a count.\nA walk is a shape.",
+        "text": "Modii brings steps, distance, movement and recovery into one daily picture. Download it on the App Store and notice the path, not only the number.",
+    },
+}
+
+PAGES["movement-and-exercise"] = {
+    "title": "Movement minutes and exercise minutes: what counts? | Modii",
+    "description": "Movement and exercise ask different questions. A slow look at the daily activity ring, exercise minutes, standing hours and why not every move needs to be a workout.",
+    "eyebrow": "Vlog · Exercise",
+    "h1": "Movement and exercise.\n*What counts as training?*",
+    "lede": "Not every movement is a workout, and not every workout is the same kind of movement. Modii's activity view holds both: the minutes that simply happened and the minutes you chose. This is a guide to reading them without turning the day into a training plan.",
+    "nav_label": "Movement and exercise",
+    "card_title": "Movement and exercise: what counts as training?",
+    "card_text": "The difference between moving through a day and choosing to exercise, and why the long view matters more than one number.",
+    "reading_time": "5 min read",
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "updated_display": "December 31, 2026",
+    "hero_screen": "iphone-body",
+    "hero_alt": "Modii Body screen on iPhone showing today's activity ring and cardio fitness cards.",
+    "key_points": [
+        "Movement minutes and exercise minutes answer different questions.",
+        "A daily ring is a record, not a training plan.",
+        "Exercise shows up over time in fitness and recovery, not in one number.",
+        "Rest is part of the picture; recovery signals help keep the balance.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Two questions",
+            "h2": "Did I move? Did I mean to?",
+            "paragraphs": [
+                "Movement is what a day does to the body: walking to the shop, climbing the stairs, standing up between meetings. Exercise is what you choose: a run, a class, a set in the gym. The first question is whether there was movement. The second is whether some of it was deliberate.",
+                "Modii's activity detail puts exercise minutes beside standing hours and active energy. On a training day, exercise can be 58 minutes against a 30-minute goal; on another day it may be ten. The number is a record of what the day held. It is not a judgement about whether the day was good.",
+            ],
+        },
+        {
+            "eyebrow": "The ring",
+            "h2": "One circle, three kinds of movement.",
+            "paragraphs": [
+                "The activity ring gathers movement, exercise and standing into one shape. Active energy sits beside it, with resting energy below. Read together, they show a day that had both effort and idleness, which is what most days have.",
+                "The [daily health goals page](page:daily-health-goals) turns part of this movement into four small things to notice. The ring on the Body screen is a quieter record: it shows the day that happened, not the day that should have happened.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-body-today",
+                    "caption": "The ring shows movement, exercise and standing in one daily view.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "The thirty-day answer",
+            "h2": "Fitness is the long reply to exercise.",
+            "paragraphs": [
+                "Exercise can be read today, but its effect is seen over weeks. VO2 max, an estimate of how much oxygen the body can use during effort, and heart rate recovery, how quickly the heart settles after exercise, are shown with thirty-day trends. They are the long reply to the minutes you spent moving.",
+                "These measures are not a report card, and they are not the only reason to exercise. They are a way of seeing whether a routine is becoming part of the body's rhythm. The [health trends page](page:health-trends) explains how Modii reads changes across longer windows.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-body-cardio",
+                    "caption": "Two thirty-day lines: VO2 max and heart rate recovery.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Rest is training too",
+            "h2": "The day after is part of the workout.",
+            "paragraphs": [
+                "The body adapts between sessions, not only during them. A hard workout can show up in HRV and resting heart rate a day later, and sleep can soften or sharpen the reply. A training plan that leaves no room for recovery is not a complete plan.",
+                "Modii reads the [daily Recovery picture](page:recovery-tracker) beside the day's activity, and the [HRV tracker page](page:hrv-tracker) shows how HRV and resting heart rate are followed over time. Exercise minutes tell you what you did. Recovery signals tell you how much room there is to do it again.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "Movement with room to recover.",
+            "paragraphs": [
+                "Modii keeps today's movement, fitness trends and recovery signals in the same place. The Body screen shows the activity ring and the longer cardio view; recovery brings sleep, HRV and resting heart rate into the same frame. The [body over time article](page:body-over-time) follows that longer view.",
+                "The aim is not to turn every walk into a workout or every workout into a score. It is to see the difference between movement that happened and exercise that was chosen, and to let both sit beside rest. A day can be active without being a training day. Both are allowed.",
+            ],
+        },
+    ],
+    "keywords": ["exercise minutes", "movement minutes", "activity ring", "standing hours", "workout", "training", "recovery", "Modii"],
+    "faq": [
+        {
+            "q": "What is the difference between movement and exercise minutes?",
+            "a": "Movement is the activity that happens through a day, such as walking or standing. Exercise is the activity you choose to do with intent. Both are useful, and they answer different questions about the day.",
+        },
+        {
+            "q": "Is more exercise always better?",
+            "a": "Not always. More exercise is not automatically better if sleep, recovery and the rest of the week are not kept in view. A balanced routine leaves room for both effort and recovery.",
+        },
+        {
+            "q": "Why do my exercise minutes change from day to day?",
+            "a": "Exercise minutes depend on how you moved and what your devices recorded. A deliberate workout is usually recorded differently from a busy day of errands. Read the pattern across the week rather than expecting every day to match.",
+        },
+        {
+            "q": "Does Modii prescribe exercise?",
+            "a": "No. Modii summarizes activity, fitness and recovery signals. It is a wellness tool, not a coach or a medical device, and it does not prescribe training or make medical decisions.",
+        },
+    ],
+    "related": ["body-over-time", "four-small-things", "hrv-and-training"],
+    "final": {
+        "eyebrow": "Modii · Exercise",
+        "title": "Movement happens.\nExercise is chosen.",
+        "text": "Modii keeps the activity ring, longer fitness trends and recovery signals in one quiet view. Download it on the App Store and read the difference between moving and training.",
     },
 }
 

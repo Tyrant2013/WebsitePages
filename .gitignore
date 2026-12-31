@@ -2,5 +2,6 @@
 ._*
 .wrangler/
 node_modules/
+.trae/attachments/
 __pycache__/
 *.pyc

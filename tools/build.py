@@ -22,6 +22,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "tools" / "config.json").read_text(encoding="utf-8"))
 LEGAL = json.loads((ROOT / "tools" / "legal" / "legal.json").read_text(encoding="utf-8"))
 HUB = json.loads((ROOT / "tools" / "hub.json").read_text(encoding="utf-8"))
+SCREENSHOT_LIBRARY = json.loads(
+    (ROOT / "modii" / "assets" / "img" / "library" / "manifest.json").read_text(encoding="utf-8")
+)
+SCREENSHOT_BY_ID = {item["id"]: item for item in SCREENSHOT_LIBRARY["images"]}
 
 ORIGIN = CONFIG["origin"].rstrip("/")
 BASE_PATH = CONFIG["base_path"]
@@ -59,6 +63,18 @@ PAGE_META = [
     {"key": "recovery-vs-readiness", "slug": "guides/recovery-vs-readiness", "kind": "guide"},
     {"key": "vlog", "slug": "vlog", "kind": "vlog_hub"},
     {"key": "reading-hrv", "slug": "vlog/reading-hrv", "kind": "vlog_post"},
+    {"key": "hrv-and-sleep", "slug": "vlog/hrv-and-sleep", "kind": "vlog_post"},
+    {"key": "hrv-and-training", "slug": "vlog/hrv-and-training", "kind": "vlog_post"},
+    {"key": "hrv-and-stress", "slug": "vlog/hrv-and-stress", "kind": "vlog_post"},
+    {"key": "how-to-measure-hrv", "slug": "vlog/how-to-measure-hrv", "kind": "vlog_post"},
+    {"key": "hrv-baseline", "slug": "vlog/hrv-baseline", "kind": "vlog_post"},
+    {"key": "four-kinds-of-morning", "slug": "vlog/four-kinds-of-morning", "kind": "vlog_post"},
+    {"key": "body-over-time", "slug": "vlog/body-over-time", "kind": "vlog_post"},
+    {"key": "what-a-week-shows", "slug": "vlog/what-a-week-shows", "kind": "vlog_post"},
+    {"key": "four-small-things", "slug": "vlog/four-small-things", "kind": "vlog_post"},
+    {"key": "on-the-wrist", "slug": "vlog/on-the-wrist", "kind": "vlog_post"},
+    {"key": "steps-and-distance", "slug": "vlog/steps-and-distance", "kind": "vlog_post"},
+    {"key": "movement-and-exercise", "slug": "vlog/movement-and-exercise", "kind": "vlog_post"},
     {"key": "pricing", "slug": "pricing", "kind": "pricing"},
     {"key": "support", "slug": "support", "kind": "support"},
     {"key": "privacy", "slug": "privacy", "kind": "privacy"},
@@ -67,7 +83,6 @@ PAGE_META = [
 META_BY_KEY = {meta["key"]: meta for meta in PAGE_META}
 LANDING_KEYS = [meta["key"] for meta in PAGE_META if meta["kind"] == "landing"]
 GUIDE_KEYS = [meta["key"] for meta in PAGE_META if meta["kind"] == "guide"]
-VLOG_POST_KEYS = [meta["key"] for meta in PAGE_META if meta["kind"] == "vlog_post"]
 KEY_ORDER = [meta["key"] for meta in PAGE_META]
 
 HUB_LOCALES = ["en", "zh-hans"]
@@ -941,6 +956,29 @@ def mid_figure(locale_id: str, mid: dict) -> str:
     )
 
 
+def article_figure(locale_id: str, figure: dict) -> str:
+    image_id = f'{locale_id}/{figure["image"]}'
+    item = SCREENSHOT_BY_ID.get(image_id)
+    if item is None:
+        raise KeyError(f"unknown screenshot library image: {image_id}")
+    layout = figure.get("layout", "wide")
+    classes = "article-figure"
+    if layout in ("portrait", "narrow"):
+        classes += f" article-figure--{layout}"
+    rel = item["path"]
+    if rel.startswith("modii/"):
+        rel = rel[len("modii/"):]
+    src = asset(rel)
+    caption = figure.get("caption")
+    return (
+        f'<figure class="{classes}">'
+        f'<img src="{esc(src)}" width="{item["width"]}" height="{item["height"]}" '
+        f'alt="{esc(item["alt"])}" loading="lazy" decoding="async">'
+        + (f'<figcaption>{inline(caption)}</figcaption>' if caption else "")
+        + "</figure>"
+    )
+
+
 def render_landing(locale_id: str, meta: dict, page: dict) -> str:
     ui = UI_BY_LOCALE[locale_id]
     hero = (
@@ -1052,7 +1090,8 @@ def render_guide(locale_id: str, meta: dict, page: dict) -> str:
         f'<section class="article-section" id="section-{index}">'
         + section_header(section.get("eyebrow", ""), section["h2"])
         + '<div class="prose">' + paragraphs_html(section["paragraphs"]) + bullets_html(section.get("bullets", [])) + '</div>'
-        '</section>'
+        + "".join(article_figure(locale_id, figure) for figure in section.get("figures", []))
+        + '</section>'
         for index, section in enumerate(page["sections"], 1)
     )
     article = (
@@ -1092,6 +1131,21 @@ def vlog_card(locale_id: str, key: str, index: int) -> str:
     )
 
 
+def ordered_vlog_keys(locale_id: str) -> list[str]:
+    """Newest published first; within one date, the most recently added page first."""
+    pages = PAGES_BY_LOCALE[locale_id]
+    entries = [
+        (meta["key"], index)
+        for index, meta in enumerate(PAGE_META)
+        if meta["kind"] == "vlog_post"
+    ]
+    entries.sort(
+        key=lambda item: (pages[item[0]].get("published", ""), item[1]),
+        reverse=True,
+    )
+    return [key for key, _ in entries]
+
+
 def render_vlog_hub(locale_id: str, meta: dict, page: dict) -> str:
     ui = UI_BY_LOCALE[locale_id]
     hero = (
@@ -1117,7 +1171,10 @@ def render_vlog_hub(locale_id: str, meta: dict, page: dict) -> str:
         '</div>'
         '</div></section>'
     )
-    cards = "".join(vlog_card(locale_id, key, index) for index, key in enumerate(VLOG_POST_KEYS, 1))
+    cards = "".join(
+        vlog_card(locale_id, key, index)
+        for index, key in enumerate(ordered_vlog_keys(locale_id), 1)
+    )
     list_section = (
         '<section class="vlog-list-section" id="vlog-list" aria-labelledby="vlog-list-heading">'
         '<div class="container">'
@@ -1168,7 +1225,8 @@ def render_vlog_post(locale_id: str, meta: dict, page: dict) -> str:
         f'<section class="article-section" id="section-{index}">'
         + section_header(section.get("eyebrow", ""), section["h2"])
         + '<div class="prose">' + paragraphs_html(section["paragraphs"]) + bullets_html(section.get("bullets", [])) + '</div>'
-        '</section>'
+        + "".join(article_figure(locale_id, figure) for figure in section.get("figures", []))
+        + '</section>'
         for index, section in enumerate(page["sections"], 1)
     )
     article = (
