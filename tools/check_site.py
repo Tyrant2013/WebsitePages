@@ -130,7 +130,7 @@ def expected_url(spec: dict, locale: str, slug: str) -> str:
 
 def expected_pages(spec: dict) -> int:
     if spec["id"] == "modii":
-        return 28
+        return 29
     return len(spec["pages"])
 
 

@@ -5,7 +5,7 @@
 适用范围：
 
 - 根域名 `xiaoweidev.app` 的中英双语开发者作品集（2 个页面）；
-- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（112 个本地化页面）；
+- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（116 个本地化页面）；
 - `tase/` 与 `px-clock/` 下按同一模式生成的独立 App 官网，后续 App 使用同一套生成器。
 
 当前正式域名为 `https://xiaoweidev.app`，canonical、hreflang、OG URL、JSON-LD 和 sitemap 已按该域名生成。以后如果更换域名，修改 `tools/config.json` 的 `origin`，重新运行 `python3 tools/build.py` 和 `python3 tools/check_site.py`，再提交推送。
@@ -55,6 +55,7 @@
 | On the wrist | `/modii/vlog/on-the-wrist/` | 信息型 / 编辑型 | Apple Watch 上的恢复度、HRV、睡眠与 Perfect Day |
 | Steps and distance | `/modii/vlog/steps-and-distance/` | 信息型 / 编辑型 | 步数与距离：步数数次数、距离量路程，七天如何形成步行节奏 |
 | Movement and exercise | `/modii/vlog/movement-and-exercise/` | 信息型 / 编辑型 | 活动分钟、锻炼分钟、站立小时与什么才算训练 |
+| Health data and daily attention | `/modii/vlog/health-data-and-daily-attention/` | 信息型 / 编辑型 | 健康数据与每日关注：HRV、睡眠与步数、活动、饮水、日照如何构成一天的两半 |
 | Pricing | `/modii/pricing/` | 导航 / 购买前确认 | 三种购买方式与完整订阅披露，不写死价格 |
 | Support | `/modii/support/` | 导航 / 售后 | 邮箱、购买恢复、Apple Health 权限与常见问题 |
 | Privacy / Terms | `/modii/privacy/`、`/modii/terms/` | 信任 / 合规 | App 法务原文 + 网站自身说明 |
@@ -171,7 +172,7 @@
 - Vlog hub：`/modii/vlog/`，四语同 slug；页面展示按发布时间倒序排列的 Vlog 列表（同日按添加顺序倒序，最新添加的在最上面），导航、面包屑与页脚均可达。
 - 首篇：`/modii/vlog/reading-hrv/`，标题为 *慢读 HRV：心跳之间，身体在说什么*。它与 `guides/what-is-hrv/` 分工不同：指南是参考资料，Vlog 用更慢的第一人称阅读视角，把 HRV 放回睡眠、用力与日常情境。
 - 后续五篇各取一个角度：睡眠、训练、压力、测量条件、个人基线。每篇只回答一个主要问题，避免把首篇的入门内容重写一遍，并在正文中互相链接。
-- Issue 02 再增加七篇：四个早晨（不同数值场景）、身体长期视角、一周形状、Perfect Day / Day Knot、Apple Watch、步数与距离、活动与锻炼。它们分别使用 Today、Body、Activity、Insights、Perfect Day / Awards、Watch 截图作为 `hero_screen`，并从素材库选取局部图作为正文插图。
+- Issue 02 再增加八篇：四个早晨（不同数值场景）、身体长期视角、一周形状、Perfect Day / Day Knot、Apple Watch、步数与距离、活动与锻炼、健康数据与每日关注。它们分别使用 Today、Body、Activity、Insights、Perfect Day / Awards、Watch 截图作为 `hero_screen`，并从素材库选取局部图作为正文插图。
 - 正文插图由内容模块的 `figures` 字段驱动：每项写 `image`（素材名）、`caption`、可选 `layout`；构建器按当前语言从 `modii/assets/img/library/manifest.json` 取路径、宽高和 alt。
 - 文章结尾明确说明 Modii 可以查看 HRV（在「今天」页与恢复详情中），随后进入带 App Store 下载按钮的结尾区块。图中与页面都不写医疗诊断结论。
 - SEO 结构：文章正文用描述性锚文本链接到 `hrv-tracker` 与 `recovery-tracker`，下方有 FAQ 与相关阅读；`hrv-tracker` 的 FAQ 再回链文章。文章输出 `BlogPosting`（`about` 指向 Modii 应用、带 `keywords`）和 `FAQPage`，列表页也增加相关阅读入口。
@@ -197,7 +198,7 @@
 
 ## 6. 页面与结构化数据
 
-Modii 的 112 个页面与根作品集的 2 个页面均已输出：
+Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 
 - 唯一 `<title>` 与 meta description；
 - 单一 H1，以及按内容层级组织的 H2/H3；
@@ -224,7 +225,7 @@ Modii 的 112 个页面与根作品集的 2 个页面均已输出：
 - Modii 英文站为 `/modii/`；简体 `/modii/zh-hans/`；繁體 `/modii/zh-hant/`；日文 `/modii/ja/`。
 - 根作品集：英文 `/`，简体 `/zh-hans/`。
 - 每种语言自引用 canonical，不同语言通过 hreflang 互指，`x-default` 指英文。
-- `modii/sitemap.xml` 有 112 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含作品集、Modii 与各 App sitemap 的索引；根 `robots.txt` 指向根索引。
+- `modii/sitemap.xml` 有 116 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含作品集、Modii 与各 App sitemap 的索引；根 `robots.txt` 指向根索引。
 - 每个 App 站点输出自己的 `/<id>/sitemap.xml`，每条 URL 带该 App 语言集合的 alternates 与 `x-default`。
 - 404 不进入 sitemap，且标记 `noindex`；作品集的两个页面均可收录。
 - 未设置基于 IP 或浏览器语言的强制跳转；语言切换由用户选择。

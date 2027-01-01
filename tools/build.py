@@ -75,6 +75,7 @@ PAGE_META = [
     {"key": "on-the-wrist", "slug": "vlog/on-the-wrist", "kind": "vlog_post"},
     {"key": "steps-and-distance", "slug": "vlog/steps-and-distance", "kind": "vlog_post"},
     {"key": "movement-and-exercise", "slug": "vlog/movement-and-exercise", "kind": "vlog_post"},
+    {"key": "health-data-and-daily-attention", "slug": "vlog/health-data-and-daily-attention", "kind": "vlog_post"},
     {"key": "pricing", "slug": "pricing", "kind": "pricing"},
     {"key": "support", "slug": "support", "kind": "support"},
     {"key": "privacy", "slug": "privacy", "kind": "privacy"},

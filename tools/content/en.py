@@ -2247,6 +2247,115 @@ PAGES["movement-and-exercise"] = {
     },
 }
 
+PAGES["health-data-and-daily-attention"] = {
+    "title": "Health data and daily attention: the two halves of a day | Modii",
+    "description": "Health data tells you how much room the day has. Daily attention is what you do with it. A slow look at HRV, sleep, steps, movement, water and daylight in Modii.",
+    "eyebrow": "Vlog · Health & daily focus",
+    "h1": "Health data and daily attention.\n*The two halves of a day.*",
+    "lede": "Health data tells you how much room the day has. Daily attention tells you what you did with a little of that room. Modii keeps both in view: HRV, resting heart rate and sleep on one side; steps, movement, water and daylight on the other.",
+    "nav_label": "Health data and daily attention",
+    "card_title": "Health data and daily attention: the two halves of a day",
+    "card_text": "Health signals describe the room. Daily attention describes what you did with it. Reading both without turning either into a verdict.",
+    "reading_time": "5 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-today-rested",
+    "hero_alt": "Modii Today screen on iPhone showing Recovery 93, HRV 79 ms, resting heart rate 51 bpm and 8h 12m of sleep.",
+    "key_points": [
+        "Health data describes the room a day has. Daily attention describes what you did with it.",
+        "HRV, resting heart rate and sleep are context, not a grade.",
+        "Steps, movement, water and daylight are small things to notice, not a test.",
+        "Modii keeps health data and daily goals in the same quiet view.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Two kinds of data",
+            "h2": "The body reports. The day asks.",
+            "paragraphs": [
+                "Health data arrives from the body: HRV, resting heart rate, sleep, breathing and warmth. It describes the room a day has before you begin. Daily attention data is different. It records what you did with some of that room: the steps taken, the minutes of movement, the glasses of water, the time spent in daylight.",
+                "The two kinds of data answer different questions. One asks how much space there seems to be. The other asks what happened inside that space. Read alone, either can become a verdict. Read together, they can become a sentence about a day.",
+            ],
+        },
+        {
+            "eyebrow": "The health side",
+            "h2": "What the night left behind.",
+            "paragraphs": [
+                "On a rested morning, the health side might show Recovery 93, HRV 79 ms, resting heart rate 51 bpm and eight hours and twelve minutes of sleep. The body reports that the night left some room. It does not say what the day will ask, or whether the room will be enough.",
+                "Modii reads those signals against your own recent rhythm in the [daily Recovery picture](page:recovery-tracker). The [HRV tracker page](page:hrv-tracker) shows how HRV is meant to be followed over time. The health side is a description, not an instruction.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-today-sleep",
+                    "caption": "The night left behind: sleep duration, sleep score, stages and night vitals.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "The daily attention side",
+            "h2": "What the day did with it.",
+            "paragraphs": [
+                "The daily side is more ordinary: 8,248 steps, forty-six minutes of movement, a little water still to drink, time in daylight. These are not signals of readiness. They are the small, chosen things that give a day its shape.",
+                "Modii gathers them into the [daily health goals](page:daily-health-goals) and the Perfect Day screen. A goal can be complete or incomplete; either way it is information. It says what the day held, not whether the day was good enough.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-body-today",
+                    "caption": "Steps, movement and standing are the day's side of the picture.",
+                },
+            ],
+        },
+        {
+            "eyebrow": "When they meet",
+            "h2": "A day with room, and a day with shape.",
+            "paragraphs": [
+                "A high recovery does not mean the day must be filled with effort. A lower recovery does not mean the day has no shape. The health side and the daily side can disagree, and that disagreement is useful: it shows where the day might need more rest, or where a small thing could still be possible.",
+                "This is where the two halves meet. A day can have room and still be gently used. A day can be tired and still hold one glass of water, one walk, a little daylight. The aim is not to make the two sides match. It is to let them speak to each other.",
+            ],
+            "figures": [
+                {
+                    "image": "watch-perfect-day-balanced",
+                    "caption": "Water and daylight stay close when the day is on the wrist.",
+                    "layout": "narrow",
+                },
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "Two halves, one quiet view.",
+            "paragraphs": [
+                "Modii keeps the health side and the daily side in the same place. Recovery reads HRV, resting heart rate and sleep against your own recent rhythm; Perfect Day gathers steps, movement, water and daylight. The [daily Recovery picture](page:recovery-tracker) and the [HRV tracker page](page:hrv-tracker) show how the first half is assembled, while [daily health goals](page:daily-health-goals) shows the second.",
+                "The point is not to turn a day into a dashboard. It is to let two kinds of information sit beside each other without competing. The body reports. The day asks. Between them, there is a little room to choose what to pay attention to.",
+            ],
+        },
+    ],
+    "keywords": ["health data", "daily focus", "daily goals", "HRV", "recovery", "steps", "water", "daylight", "Apple Health", "Modii"],
+    "faq": [
+        {
+            "q": "What is health data in Modii?",
+            "a": "Health data is the information Modii reads from Apple Health, such as HRV, resting heart rate, sleep and night vitals. It describes the body's recent state and helps build the daily Recovery picture.",
+        },
+        {
+            "q": "What is daily focus data in Modii?",
+            "a": "Daily focus data is the day's small goals: steps, movement, water and daylight. These are gathered into Perfect Day and the Day Knot, so the day's ordinary actions can be noticed.",
+        },
+        {
+            "q": "Which one matters more, health data or daily goals?",
+            "a": "Neither replaces the other. Health data describes how much room the day seems to have; daily goals describe what you did with some of it. Reading them together is more useful than choosing one as a verdict.",
+        },
+        {
+            "q": "Does Modii diagnose anything from these data?",
+            "a": "No. Modii is a wellness and daily-rhythm tool, not a medical device. It helps you notice patterns; speak with a qualified professional about any health concern.",
+        },
+    ],
+    "related": ["four-small-things", "four-kinds-of-morning", "daily-health-goals"],
+    "final": {
+        "eyebrow": "Modii · Health and daily attention",
+        "title": "The data tells you the room.\nThe day tells you what to do with it.",
+        "text": "Modii keeps health signals and daily goals in one quiet view. Download it on the App Store and read both halves of the day.",
+    },
+}
+
 # Pricing -------------------------------------------------------------------
 
 PAGES["pricing"] = {
