@@ -2580,3 +2580,1031 @@ PAGES["support"] = {
         "text": "Email knowtimefeeback@163.com and tell us what you were trying to do. We read every message about Modii.",
     },
 }
+
+# Daily Vlog series ----------------------------------------------------------
+
+PAGES["resting-heart-rate-and-recovery"] = {
+    "title": "Resting heart rate and recovery: read it beside HRV | Modii",
+    "description": "What resting heart rate can and cannot tell you, why it moves with sleep, effort and illness, and how to read RHR beside HRV in Modii.",
+    "eyebrow": "Vlog · Resting heart rate",
+    "h1": "Resting heart rate.\n*The quiet number underneath.*",
+    "lede": "Resting heart rate is the easiest number on the screen to understand and the easiest one to over-read. It counts beats per minute while you are still; it does not explain by itself why the count changed. Here is how to give it context, and why it reads better beside HRV and sleep.",
+    "nav_label": "Resting heart rate and recovery",
+    "card_title": "Resting heart rate and recovery: the quiet number underneath",
+    "card_text": "Why a resting heart rate number needs company — and how HRV and sleep help it make sense.",
+    "reading_time": "5 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-recovery-strained",
+    "hero_alt": "Modii Recovery notes screen on iPhone showing Recovery 58 with sleep, HRV and resting heart rate factors.",
+    "key_points": [
+        "Resting heart rate is a count of beats per minute at rest, not a score and not a diagnosis.",
+        "It usually sits within a personal range; your own recent baseline matters more than a general target.",
+        "Sleep, training, alcohol, stress, medication and illness can all move the number for a day or longer.",
+        "Modii shows resting heart rate beside HRV and sleep inside the daily Recovery picture.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Start here",
+            "h2": "What resting heart rate actually measures.",
+            "paragraphs": [
+                "Resting heart rate, often shortened to RHR, is the number of times your heart beats in a minute when you are calm and not moving. Apple Health records it from your Apple Watch or other connected devices, usually overnight or during quiet moments. It is a count, not a grade.",
+                "Because it is measured while the body is at rest, people often treat it as a stable trait. In practice it is a live reading. The same person can see a different number on a Monday after a long week than on a Sunday after two calm nights. Neither number is more 'true' than the other.",
+            ],
+            "bullets": [
+                "It is not the same as HRV: heart rate counts beats, HRV looks at the spacing between them.",
+                "It is not a fitness ranking, and there is no single resting heart rate that suits everyone.",
+                "It is not a medical test.",
+            ],
+        },
+        {
+            "eyebrow": "Why it moves",
+            "h2": "Behind a higher number is usually an ordinary reason.",
+            "paragraphs": [
+                "A short night, a hard workout, a late meal, alcohol, dehydration, a hot room, a stressful week or an emerging cold can all nudge resting heart rate up. Some of these settle within a day; others take longer. A sustained change is worth noticing, but one elevated morning is rarely a story on its own.",
+                "Measurement conditions matter too. A reading taken while you are still half-asleep, sitting up in bed, or right after checking a tense message may differ from one taken during quiet sleep. Before interpreting a change, ask what the last twenty-four hours actually held.",
+            ],
+        },
+        {
+            "eyebrow": "Your own range",
+            "h2": "Compare today with recent you.",
+            "paragraphs": [
+                "Age, fitness, genetics, medication and device all shape what is normal for you. That is why a generic target is a poor reference. A resting heart rate that is slightly higher than someone else's can be completely ordinary for your body, and a number that looks 'good' can still arrive with a week of poor sleep.",
+                "The useful question is whether today sits near your own recent range or has drifted away from it. Several days give the range shape; a longer record makes it steadier. In Modii, resting heart rate appears as one of the factors in the [daily Recovery picture](page:recovery-tracker), read against your own rhythm rather than a stranger's average.",
+            ],
+        },
+        {
+            "eyebrow": "Read it together",
+            "h2": "Resting heart rate plus HRV is a fuller sentence.",
+            "paragraphs": [
+                "The two numbers describe different things. Resting heart rate is a count; [HRV](page:hrv-tracker) describes the variation in time between beats and reflects how the autonomic nervous system is adjusting. When both shift in the same direction after a demanding stretch, the picture is easier to read than when either stands alone.",
+                "Sleep is the third voice. A higher resting heart rate after a short night means something different from the same number after eight hours of sleep. Modii keeps them side by side so you do not have to hold three apps in your head. For a slower introduction to the spacing between beats, read [HRV, read slowly](page:reading-hrv).",
+            ],
+            "bullets": [
+                "Look at a few days together instead of reacting to one morning.",
+                "Ask what changed in sleep, effort, stress or surroundings.",
+                "Bring how you feel into the reading; a number never gets the final vote.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "A quiet factor, not a headline.",
+            "paragraphs": [
+                "Once you allow Apple Health access, Modii shows resting heart rate on the Today screen beside HRV and last night's sleep. Open Recovery to see how the factors sit together, or read the product view on the [recovery tracker page](page:recovery-tracker). Nothing here prescribes a workout or a rest day; it simply gives the day a little more context.",
+                "If a change persists, or it comes with symptoms that worry you, speak with a qualified health professional. Modii is a wellness tool for noticing your own patterns, not a medical device.",
+            ],
+        },
+    ],
+    "keywords": [
+        "resting heart rate",
+        "RHR",
+        "resting heart rate and recovery",
+        "HRV",
+        "Apple Health",
+        "personal baseline",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "Is a lower resting heart rate always better?",
+            "a": "Not necessarily. Resting heart rate is personal, shaped by age, fitness, medication and device. What matters more is whether today sits near your own recent range, alongside sleep, HRV and how you feel.",
+        },
+        {
+            "q": "Where can I see resting heart rate in Modii?",
+            "a": "With Apple Health access, resting heart rate appears on the Today screen beside HRV and sleep, and as one of the factors in the daily Recovery picture.",
+        },
+        {
+            "q": "How is resting heart rate different from HRV?",
+            "a": "Resting heart rate counts beats per minute at rest. HRV measures the small variation in time between consecutive beats. They describe different aspects of how your body is adjusting.",
+        },
+        {
+            "q": "Does Modii diagnose a high resting heart rate?",
+            "a": "No. Modii is a wellness and daily-rhythm tool, not a medical device. If you are concerned about a persistent change or any symptoms, speak with a qualified professional.",
+        },
+    ],
+    "related": ["recovery-tracker", "hrv-tracker", "hrv-baseline"],
+    "final": {
+        "eyebrow": "Modii · Resting heart rate",
+        "title": "One number, with the company it needs.",
+        "text": "Modii places resting heart rate beside HRV and sleep in one calm Recovery read. Download it on the App Store and get to know your own rhythm.",
+    },
+}
+
+PAGES["sleep-score-and-stages"] = {
+    "title": "Sleep score and sleep stages: what to read | Modii",
+    "description": "A plain-language guide to sleep score, deep, core and REM stages, and why the pattern across nights matters more than one number.",
+    "eyebrow": "Vlog · Sleep",
+    "h1": "Sleep score and stages.\n*Beyond the hours.*",
+    "lede": "Eight hours can feel restorative one night and flat the next. Modii puts total sleep beside a sleep score, stage breakdown and a seven-night rhythm so the night has more than one dimension. Here is how to read each part without turning bedtime into an exam.",
+    "nav_label": "Sleep score and stages",
+    "card_title": "Sleep score and sleep stages: beyond the hours",
+    "card_text": "Total sleep, a sleep score, deep, core and REM — what each part of the night is useful for.",
+    "reading_time": "6 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-sleep-rested",
+    "hero_alt": "Modii sleep detail screen on iPhone showing 8h 12m of sleep, sleep score 94 and the night's sleep stages.",
+    "key_points": [
+        "Total sleep, sleep score, sleep stages and night rhythm each describe a different part of the night.",
+        "Deep, core and REM stages depend on what your Apple Watch and Apple Health record; availability varies.",
+        "A single sleep score is a snapshot, not a judgment of how well you should feel.",
+        "Modii also lets sleep contribute to the daily Recovery picture alongside HRV and resting heart rate.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Four views",
+            "h2": "One night, several honest descriptions.",
+            "paragraphs": [
+                "Total sleep answers the simplest question: how long were you asleep? It is useful, but it leaves out how continuous the night was and how you felt when you woke. That is why Modii shows a sleep score beside the hours, then opens the stages and a seven-night rhythm underneath.",
+                "A sleep score compresses several details of the night into one number. Treat it as a summary of the record, not a verdict on your body. The same score can sit beside very different mornings, and that is normal.",
+            ],
+        },
+        {
+            "eyebrow": "The stages",
+            "h2": "Deep, core and REM are phases, not achievements.",
+            "paragraphs": [
+                "Where your devices provide the data, Modii shows deep, core and REM sleep along with awake time. These stages cycle through the night; none of them is a target to maximise on its own. Deep sleep and REM tend to get the most attention, yet a night is more than the sum of two stages.",
+                "Stage estimates come from your Apple Watch and Apple Health. What appears can vary by watch model, setup and what was recorded that night, so it is best to read stages as an approximate shape rather than a precise laboratory measurement.",
+            ],
+            "bullets": [
+                "Deep, core and REM all have a place in a normal night.",
+                "Awake time is part of the record, not a failure.",
+                "Missing stage data usually means the devices did not provide it, not that you did something wrong.",
+            ],
+        },
+        {
+            "eyebrow": "The longer line",
+            "h2": "Seven nights say more than one.",
+            "paragraphs": [
+                "Look at the seven-night rhythm before deciding that a particular night changed anything. A single short night after a late flight or a busy evening is ordinary; a run of several nights with the same shape is a pattern worth noticing. The same applies to a score: its direction over a week is more informative than its exact value on Tuesday.",
+                "With Modii Pro, the view extends to 30, 90 and 365 days and a longer personal baseline. That is useful when seasons, workload or routines shift and you want to see where the new normal has settled.",
+            ],
+        },
+        {
+            "eyebrow": "Connected signals",
+            "h2": "Sleep is one voice in the daily read.",
+            "paragraphs": [
+                "Sleep shapes the rest of the day's numbers. That is why it contributes to the [daily Recovery picture](page:recovery-tracker) next to [HRV](page:hrv-tracker) and resting heart rate. A lower recovery read after a short night is easier to understand when the night is visible beside it; a good score after restless sleep is a reminder to trust how you feel too.",
+                "For the wider view of how sleep and HRV interact, [HRV and sleep](page:hrv-and-sleep) looks at the morning reading in context. If you want to understand the night-time signals underneath stages, read [Night vitals](page:night-vitals-explained).",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "A night you can understand at a glance.",
+            "paragraphs": [
+                "Open the Sleep view in Modii to see last night's total sleep, score, stages, rhythm and available night vitals in one place. On Apple Watch, the recovery card keeps the essentials close without asking you to study a chart first. The product overview is on the [Apple Watch sleep tracker page](page:apple-watch-sleep-tracker).",
+                "If you are persistently tired or worried about your sleep, talk with a qualified health professional. Modii helps you notice patterns; it does not diagnose sleep conditions.",
+            ],
+        },
+    ],
+    "keywords": [
+        "sleep score",
+        "sleep stages",
+        "deep sleep",
+        "REM sleep",
+        "Apple Watch sleep tracker",
+        "sleep rhythm",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "What is a sleep score in Modii?",
+            "a": "It is a compact summary of last night's sleep record, shown beside total sleep, stages and the seven-night rhythm. It is a way to notice the night, not a grade or a medical assessment.",
+        },
+        {
+            "q": "Why do my sleep stages sometimes look different or missing?",
+            "a": "Stage data depends on what your Apple Watch and Apple Health record and provide to Modii. Watch model, setup and the individual night all affect availability.",
+        },
+        {
+            "q": "Does Modii work without an Apple Watch?",
+            "a": "Modii reads what Apple Health contains. Total sleep and some metrics may be available from other sources, but detailed sleep stages and night-time vitals generally rely on Apple Watch data.",
+        },
+        {
+            "q": "Is a high sleep score a guarantee that I will feel rested?",
+            "a": "No. A score describes the recorded night; how you feel also depends on timing, recovery, stress and other factors. Let your own experience have a say.",
+        },
+    ],
+    "related": ["apple-watch-sleep-tracker", "hrv-and-sleep", "health-trends"],
+    "final": {
+        "eyebrow": "Modii · Sleep",
+        "title": "Read the night, then read the day.",
+        "text": "Modii brings sleep score, stages, HRV and resting heart rate into one quiet daily picture. Download it on the App Store and start noticing your own rhythm.",
+    },
+}
+
+PAGES["sleep-consistency"] = {
+    "title": "Sleep consistency: why a steady rhythm matters | Modii",
+    "description": "Wake times, bedtime drift and seven-night rhythm: how to notice sleep regularity without turning your nights into a strict routine.",
+    "eyebrow": "Vlog · Sleep rhythm",
+    "h1": "Sleep consistency.\n*The value of a steady rhythm.*",
+    "lede": "Most people watch sleep duration and forget the shape of the week. Yet the time you go to bed and wake up can drift even when the hours look fine. A calm look at sleep regularity — and how Modii's seven-night rhythm makes that drift visible.",
+    "nav_label": "Sleep consistency",
+    "card_title": "Sleep consistency: the value of a steady rhythm",
+    "card_text": "A regular wake time and a steadier week can say as much as total hours of sleep.",
+    "reading_time": "5 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-sleep-strained",
+    "hero_alt": "Modii sleep detail screen on iPhone showing 6h 18m of sleep, sleep score 72 and the night's sleep stages.",
+    "key_points": [
+        "Consistency is about the timing of sleep across nights, not just the number of hours.",
+        "A shifting bedtime and wake time can show up as a jagged seven-night rhythm even when totals look similar.",
+        "Regularity is a gentle tendency, not a rule: late nights and weekends are part of real life.",
+        "Modii shows the seven-night sleep rhythm beside the daily Recovery picture and other signals.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The missing dimension",
+            "h2": "Hours tell you how much; timing tells you when.",
+            "paragraphs": [
+                "Two people can both sleep seven and a half hours. One goes to bed near the same time every night; the other shifts by two hours between weekdays and weekends. Their totals match, but the shape of their weeks is different. That shape is sleep consistency.",
+                "A steady rhythm gives the body a more predictable pattern to settle into. It is not a moral rule and it is not a guarantee of good sleep — it is simply one of the quieter things worth noticing when you look back at a week.",
+            ],
+        },
+        {
+            "eyebrow": "What drift looks like",
+            "h2": "A jagged rhythm is easy to spot in a week.",
+            "paragraphs": [
+                "In Modii's sleep view, the seven-night rhythm puts nights side by side. Sometimes the pattern is flat and uneventful. Other weeks show a late Friday, a later Saturday, a Monday that starts early, and a Tuesday that feels heavier than the hours suggest. Seeing the shape makes the reason easier to recognise.",
+                "This is different from chasing a perfect bedtime. A single late night does not erase the rest of the week. What is useful is noticing whether the drift keeps repeating, and whether it lines up with how your mornings feel.",
+            ],
+            "bullets": [
+                "Notice the wake time as well as the bedtime.",
+                "Look for repeated shifts across several nights, not one exception.",
+                "Compare the week's shape with your own energy, not with an ideal schedule.",
+            ],
+        },
+        {
+            "eyebrow": "Real life",
+            "h2": "A steady rhythm with room for a late night.",
+            "paragraphs": [
+                "Shift work, travel, children, deadlines and social plans all move sleep around. The point of tracking consistency is not to eliminate those nights. It is to understand them: how a late evening ripples into the next morning's [HRV](page:hrv-tracker) and resting heart rate, and how quickly your own rhythm returns.",
+                "A practical approach is to protect a few anchors where you can — a roughly similar wake time, a little daylight in the morning, a calm last hour — and let the rest be flexible. Modii's four daily goals are built in the same spirit: small things to notice, not a test of discipline.",
+            ],
+        },
+        {
+            "eyebrow": "Read it together",
+            "h2": "Rhythm beside the rest of the day.",
+            "paragraphs": [
+                "Timing becomes more meaningful when you can see what followed. In Modii, sleep sits beside the factors that make up the [daily Recovery picture](page:recovery-tracker), so a Tuesday after a late Monday has an explanation rather than a mystery number. Over a longer window with Modii Pro, 30, 90 and 365 days show whether the shape of your weeks is changing with the season.",
+                "For more on what the night's numbers mean, read [Sleep score and sleep stages](page:sleep-score-and-stages) and [HRV and sleep](page:hrv-and-sleep).",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "See the shape, not just the total.",
+            "paragraphs": [
+                "Open Sleep in Modii for last night's details and the seven-night rhythm; open Insights to see recovery and sleep trends together. The aim is a gentler conversation with your own routine — one where an irregular week is information, not a failure.",
+                "If sleeping difficulties persist or affect your daily life, speak with a qualified health professional. Modii is a wellness tool, not a medical device.",
+            ],
+        },
+    ],
+    "keywords": [
+        "sleep consistency",
+        "regular sleep schedule",
+        "sleep rhythm",
+        "wake time",
+        "sleep regularity",
+        "recovery",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "What does sleep consistency mean?",
+            "a": "It means how steady your bedtime and wake time are from night to night, as opposed to only how many hours you sleep.",
+        },
+        {
+            "q": "Where can I see my sleep rhythm in Modii?",
+            "a": "The Sleep view shows a seven-night rhythm beside last night's total sleep, score and stages. Insights places sleep and recovery trends together over time.",
+        },
+        {
+            "q": "Does a late night ruin a consistent sleep schedule?",
+            "a": "No. One late night is ordinary. Consistency is about the overall pattern across weeks, and Modii is designed to help you notice that pattern without judging a single night.",
+        },
+        {
+            "q": "Does Modii tell me when to go to bed?",
+            "a": "No. Modii shows what your devices recorded so you can understand your own rhythm. It does not issue medical advice or a prescribed schedule.",
+        },
+    ],
+    "related": ["sleep-score-and-stages", "hrv-and-sleep", "health-trends"],
+    "final": {
+        "eyebrow": "Modii · Sleep rhythm",
+        "title": "Notice the week, not just the night.",
+        "text": "Modii puts sleep rhythm, HRV and recovery in one calm view. Download it on the App Store and see the shape of your own days.",
+    },
+}
+
+PAGES["what-moves-your-recovery-score"] = {
+    "title": "What moves your recovery score, day to day | Modii",
+    "description": "Sleep, HRV, resting heart rate and activity regularity: how Modii builds one daily Recovery picture and why the reasons matter more than the score.",
+    "eyebrow": "Vlog · Recovery",
+    "h1": "What moves your recovery score.\n*The reasons behind one number.*",
+    "lede": "A recovery score is only useful if you can see what sits underneath it. Modii builds the daily read from signals your devices already record, and shows the factors beside the number. Here is what tends to move it — and why the explanation matters more than the value.",
+    "nav_label": "What moves your recovery score",
+    "card_title": "What moves your recovery score, day to day",
+    "card_text": "Sleep, HRV, resting heart rate and activity regularity — what the daily read is really made of.",
+    "reading_time": "6 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-recovery-rested",
+    "hero_alt": "Modii Recovery notes screen on iPhone showing Recovery 93 with sleep, HRV and resting heart rate factors.",
+    "key_points": [
+        "Modii's daily Recovery picture draws on Apple Health signals such as sleep, HRV, resting heart rate and activity regularity.",
+        "The factors are shown with the score so you can see why a day looks the way it does.",
+        "The read is set against your own recent rhythm rather than a universal target.",
+        "A score is a prompt for a calmer decision, never a command or a medical verdict.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The inputs",
+            "h2": "Several ordinary signals, one simple read.",
+            "paragraphs": [
+                "When you grant Apple Health access, Modii can read last night's sleep, [HRV](page:hrv-tracker), resting heart rate and information about recent activity. Rather than asking you to compare four charts every morning, it gathers them into one daily Recovery picture and keeps the contributing factors visible.",
+                "No single signal decides the day. Sleep might be short while HRV holds steady; resting heart rate might rise after a hard session while sleep was long. Seeing the parts together is what turns a number into a sentence you can actually use.",
+            ],
+            "bullets": [
+                "Sleep: duration, score and rhythm where available.",
+                "HRV: the variation between heartbeats, read against your own baseline.",
+                "Resting heart rate: beats per minute at rest.",
+                "Activity regularity: how steady recent movement has been.",
+            ],
+        },
+        {
+            "eyebrow": "Why it changes",
+            "h2": "Most shifts have a plain explanation.",
+            "paragraphs": [
+                "A late night, a longer run, a stressful week, travel, alcohol, a warm room or the start of an illness can all move one or several factors. That is not a flaw in the score; it is the point. The number is a way of noticing that something in the last day or two was different.",
+                "This is also why a lower score should not be treated as a verdict. Ask which factor moved, what happened yesterday, and how you feel right now. Often the answer is already in your own day.",
+            ],
+        },
+        {
+            "eyebrow": "The reference line",
+            "h2": "Your recent rhythm is the comparison.",
+            "paragraphs": [
+                "There is no recovery score that means the same thing for everyone. Modii reads today's signals against your own recent pattern, so the number is personal rather than a rank against other people. A longer baseline makes that reference steadier; Modii Pro extends the view to 30, 90 and 365 days and a longer personal baseline.",
+                "If your routine changes — a new job, a training block, a move to a different climate — give the baseline time to catch up. A week of transition is not a permanent new normal.",
+            ],
+        },
+        {
+            "eyebrow": "Use it well",
+            "h2": "A prompt, not an order.",
+            "paragraphs": [
+                "A recovery read is most helpful when it starts a short pause rather than ends a discussion. On a lower day, that might mean choosing an easier walk, drinking a glass of water or going to bed a little earlier. On a higher day, it might mean making room for the effort you have been wanting to make.",
+                "How you feel still has a vote. If the number and your body disagree, read [When your recovery score and how you feel disagree](page:score-vs-how-you-feel). For the difference between recovery and readiness language, see [Recovery vs readiness](page:recovery-vs-readiness).",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "Open the factors, not only the score.",
+            "paragraphs": [
+                "Today shows the number with HRV, resting heart rate and sleep close by; Recovery opens the factor breakdown and the notes behind it. The [recovery tracker page](page:recovery-tracker) walks through the same view in product detail. Modii is a wellness tool, not a medical device — its summaries help you understand your own patterns and do not diagnose or treat anything.",
+            ],
+        },
+    ],
+    "keywords": [
+        "recovery score",
+        "recovery factors",
+        "HRV",
+        "resting heart rate",
+        "sleep",
+        "Apple Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "What signals does Modii use for the recovery score?",
+            "a": "With Apple Health access, the daily Recovery picture draws on sleep, HRV, resting heart rate and activity regularity. The contributing factors are shown alongside the score.",
+        },
+        {
+            "q": "Is the recovery score compared with other people?",
+            "a": "No. Modii reads today's signals against your own recent rhythm. Your personal pattern is the reference, not a population average.",
+        },
+        {
+            "q": "Why did my score drop when I felt fine?",
+            "a": "Signals can shift for reasons you do not consciously feel — sleep timing, a late night, alcohol, travel or a changing routine. Look at the factors and your own experience together rather than treating one number as a verdict.",
+        },
+        {
+            "q": "Can a recovery score tell me to skip exercise?",
+            "a": "No. It is a wellness prompt, not a prescription. Use it as one piece of context alongside how you feel, and speak with a qualified professional about health concerns.",
+        },
+    ],
+    "related": ["recovery-tracker", "readiness-score", "score-vs-how-you-feel"],
+    "final": {
+        "eyebrow": "Modii · Recovery",
+        "title": "See the number. Understand the day.",
+        "text": "Modii shows recovery together with the signals behind it. Download it on the App Store and read your own rhythm with more context.",
+    },
+}
+
+PAGES["score-vs-how-you-feel"] = {
+    "title": "When your recovery score and how you feel disagree | Modii",
+    "description": "A high score with tired legs, or a low score on a good day: how to read a wellness number beside your own experience without arguing with it.",
+    "eyebrow": "Vlog · Reading the day",
+    "h1": "The number and the feeling.\n*When they disagree.*",
+    "lede": "Sometimes the score is high and your legs feel heavy. Sometimes the read is modest and the day turns out to be a good one. A disagreement is not a bug — it is a reminder that a summary and a lived day are two different things. Here is how to hold both.",
+    "nav_label": "Score vs how you feel",
+    "card_title": "When your recovery score and how you feel disagree",
+    "card_text": "Why a wellness number can differ from your own experience, and what to do with that gap.",
+    "reading_time": "5 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-today-strained",
+    "hero_alt": "Modii Today screen on iPhone showing Recovery 58, HRV 52 ms, resting heart rate 61 bpm and 6h 18m of sleep.",
+    "key_points": [
+        "A recovery score is a summary of recorded signals, not a measurement of how you feel.",
+        "Measurement timing, device gaps, unusual routines and plain human variation can separate the two.",
+        "When they disagree, look at the underlying factors before deciding which to trust.",
+        "Modii keeps the factors visible so the number stays open to your own judgment.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Two kinds of information",
+            "h2": "A summary is not a sensation.",
+            "paragraphs": [
+                "Your feeling is immediate and whole: tired legs, a clear head, a long morning, a good night's rest. The [daily Recovery picture](page:recovery-tracker) is narrower. It condenses a few measurable signals — sleep, [HRV](page:hrv-tracker), resting heart rate and activity regularity — into one view of how the last day or two looked on record.",
+                "Those two things often agree. When they do not, neither is automatically wrong. They are answering different questions: what the devices recorded, and what it is like to be you this morning.",
+            ],
+        },
+        {
+            "eyebrow": "Why the gap happens",
+            "h2": "Ordinary reasons the number can miss the mark.",
+            "paragraphs": [
+                "A score can look high while you feel worn out if the night's data looks tidy but the last several days carried accumulated effort, mental strain or poor meal timing that the signals do not capture directly. It can look low on a bright morning after a short night that your body handled better than expected.",
+                "Data quality plays a part too. A watch worn loosely, a night of missing readings, a late measurement or a sudden change in routine can all move a number away from your experience. That is why Modii shows the contributing factors instead of presenting the score as a verdict.",
+            ],
+            "bullets": [
+                "Mental effort, stress and pain are not fully visible in heart and sleep signals.",
+                "Missing or unusual recordings can distort a single day's read.",
+                "A personal baseline takes time to absorb a major change in routine.",
+            ],
+        },
+        {
+            "eyebrow": "A calm method",
+            "h2": "What to do when the two disagree.",
+            "paragraphs": [
+                "First, open the factors. Ask which signal moved, and whether there is a plausible reason in the last twenty-four hours. Second, check the week rather than the single morning; a one-day gap rarely needs a decision. Third, let how you feel carry real weight when choosing how to spend the day.",
+                "This is the habit behind Modii's quieter approach: use the number to start a pause, not to overrule your own body. If you want a sense of how different mornings can look, [Four mornings](page:four-kinds-of-morning) walks through the same signals with different lives behind them.",
+            ],
+        },
+        {
+            "eyebrow": "Keep it in proportion",
+            "h2": "Neither a test nor a trophy.",
+            "paragraphs": [
+                "Chasing a high recovery score can make a wellness tool feel like another obligation. Treating a low score as an order can make an ordinary tired day feel like a failure. Both give a summary too much authority.",
+                "Read it, understand what sat behind it, then go on with the day. For a fuller explanation of what feeds the number, see [What moves your recovery score](page:what-moves-your-recovery-score) and [Recovery vs readiness](page:recovery-vs-readiness).",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "The number stays open to context.",
+            "paragraphs": [
+                "Modii places the score beside HRV, resting heart rate, sleep and the rest of the day's small goals rather than isolating it. On Apple Watch, the same read is a glance away. If a gap between how you feel and your recorded signals worries you — especially if it persists — speak with a qualified health professional. Modii is a wellness tool, not a medical device.",
+            ],
+        },
+    ],
+    "keywords": [
+        "recovery score",
+        "how you feel",
+        "HRV",
+        "wellness tracking",
+        "recovery vs readiness",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "Should I trust my recovery score or how I feel?",
+            "a": "Both are useful. The score summarises recorded signals; your feeling reflects the whole day. When they disagree, look at the factors behind the score and let your own experience carry real weight.",
+        },
+        {
+            "q": "Can a high score still mean I am tired?",
+            "a": "Yes. Sleep and heart signals do not capture every source of effort, stress or fatigue. A tidy night's data can sit beside a genuinely tired morning.",
+        },
+        {
+            "q": "Why does my score sometimes change when my routine changes?",
+            "a": "Your personal baseline is built from recent days. Travel, shift changes or a new training block take time to settle into that reference line.",
+        },
+        {
+            "q": "Is Modii a medical device?",
+            "a": "No. Modii is a wellness and daily-rhythm tool. It helps you notice patterns and is not for diagnosis, treatment or medical decisions.",
+        },
+    ],
+    "related": ["what-moves-your-recovery-score", "four-kinds-of-morning", "readiness-score"],
+    "final": {
+        "eyebrow": "Modii · Read the day",
+        "title": "Let the number start the conversation.",
+        "text": "Modii shows recovery beside the signals behind it, leaving room for how you actually feel. Download it on the App Store.",
+    },
+}
+
+PAGES["apple-health-privacy"] = {
+    "title": "Apple Health permissions and privacy: how Modii works | Modii",
+    "description": "No account, on-device processing and permission you control. A clear look at what Modii reads from Apple Health and what it does not upload.",
+    "eyebrow": "Vlog · Privacy",
+    "h1": "Your health data.\n*Still yours.*",
+    "lede": "Health apps often ask for more trust than they explain. Modii takes a simpler route: no account, no sign-up, and in the current version your health data is processed on your device. Here is what that means in practice, what Apple Health access grants, and how to stay in control.",
+    "nav_label": "Apple Health permissions and privacy",
+    "card_title": "Apple Health permissions and privacy: how Modii works",
+    "card_text": "No account, on-device summaries, and Apple Health permissions you can review or withdraw anytime.",
+    "reading_time": "5 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-you",
+    "hero_alt": "Modii profile screen on iPhone showing the health summary and Modii Pro panel.",
+    "key_points": [
+        "Modii does not require an account or sign-up to begin.",
+        "In the current version, health data is processed on your device and is not uploaded to a Modii server.",
+        "Apple Health access is granted by you, and can be reviewed or changed in iOS Health settings.",
+        "Modii is a wellness tool, not a medical device, and its [Recovery](page:recovery-tracker) and [HRV](page:hrv-tracker) views are for personal patterns.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The short version",
+            "h2": "Open the app; no account stands in the way.",
+            "paragraphs": [
+                "Many health apps begin with a form. Modii does not. There is no profile to create and no password to keep. In the current version, your health signals are turned into daily summaries on your device and are not uploaded to a Modii server.",
+                "That design choice shapes everything else: the daily Recovery read, the [HRV tracker](page:hrv-tracker) view, sleep details and the four small daily goals all work from data already on your phone.",
+            ],
+            "bullets": [
+                "No account required.",
+                "On-device processing in the current version.",
+                "No Modii server upload of your health data.",
+            ],
+        },
+        {
+            "eyebrow": "Permissions",
+            "h2": "Apple Health is read only after you say yes.",
+            "paragraphs": [
+                "Apple Health holds the health data from your iPhone and Apple Watch. Modii asks for access and only reads the categories you allow. Sleep, HRV, resting heart rate, steps and workouts arrive through Apple Health, so you can see exactly what is being shared before you decide.",
+                "Permission is not a one-way door. You can review or change Modii's access at any time in the iOS Health app under Sharing & Access, or in iPhone Settings. Withdrawing access simply means new data stops appearing in Modii.",
+            ],
+        },
+        {
+            "eyebrow": "Writing back",
+            "h2": "What Modii can add to Apple Health.",
+            "paragraphs": [
+                "Some features write records back when you use them: a logged glass of water, and an outdoor route recorded with Modii Pro are saved to Apple Health so the rest of your iPhone health picture stays in one place. You control those permissions too, and the same Apple Health settings show what is enabled.",
+                "If a number looks missing, the first check is usually whether the source recorded it in Apple Health and whether Modii has permission to read that category. The [support page](page:support) covers the common cases.",
+            ],
+        },
+        {
+            "eyebrow": "What it is for",
+            "h2": "Personal patterns, not a verdict.",
+            "paragraphs": [
+                "Keeping data close fits the way Modii reads it: as a quiet aid to noticing your own [recovery](page:recovery-tracker), sleep and daily rhythm. Nothing in the app is meant to diagnose, treat or replace advice from a qualified professional, and there is no leaderboard comparing you with other people.",
+                "For the full legal wording, read the [privacy policy](page:privacy) included with the app. This website is a static information site and sets no advertising or analytics cookies.",
+            ],
+        },
+        {
+            "eyebrow": "Start calmly",
+            "h2": "Decide what to share, at your own pace.",
+            "paragraphs": [
+                "You can open Modii, allow only the Apple Health categories you are comfortable with, and see how the daily read looks. As you grant more, the picture gets fuller; as you withdraw access, it gets simpler. The permission stays yours throughout.",
+            ],
+        },
+    ],
+    "keywords": [
+        "Apple Health permissions",
+        "health data privacy",
+        "on-device processing",
+        "no account",
+        "iOS Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "Do I need an account to use Modii?",
+            "a": "No. Modii does not require an account or sign-up. You can open the app and grant only the Apple Health permissions you choose.",
+        },
+        {
+            "q": "Does Modii upload my health data to a server?",
+            "a": "In the current version, your health data is processed on your device and is not uploaded to a Modii server. See the app's Privacy Policy for the full wording.",
+        },
+        {
+            "q": "How do I change what Modii can read?",
+            "a": "Open the iOS Health app, go to Sharing & Access, and review Modii's permissions. You can enable or turn off individual categories at any time.",
+        },
+        {
+            "q": "Is Modii a medical device?",
+            "a": "No. Modii is a personal wellness and daily-rhythm tool. Its recovery, HRV and sleep summaries help you understand your own patterns and are not for diagnosis or treatment.",
+        },
+    ],
+    "related": ["privacy", "support", "health-data-and-daily-attention"],
+    "final": {
+        "eyebrow": "Modii · Privacy",
+        "title": "A quiet tool that keeps its distance.",
+        "text": "No account, on-device processing, and permissions you hold. Download Modii on the App Store and decide what to share.",
+    },
+}
+
+PAGES["water-logging-habit"] = {
+    "title": "A water logging habit that does not nag | Modii",
+    "description": "How one-tap water logging, your own cup sizes and a quiet reminder can turn hydration into a small, steady part of the day in Modii.",
+    "eyebrow": "Vlog · Water",
+    "h1": "One glass at a time.\n*A water habit without the nagging.*",
+    "lede": "Hydration advice is usually loud. Modii takes the opposite approach: quick cups, your own glass sizes, a quiet local reminder and a seven-day history that sits beside the rest of the day. A closer look at why small logging beats elaborate tracking.",
+    "nav_label": "A water logging habit",
+    "card_title": "A water logging habit that does not nag",
+    "card_text": "Quick cups, your own sizes and a quiet reminder: hydration as one small daily checkmark.",
+    "reading_time": "5 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-water-tracker",
+    "hero_alt": "Modii Water screen on iPhone with quick cup sizes, daily goal and a seven-day history.",
+    "key_points": [
+        "One-tap logging makes water easy to record without breaking the flow of the day.",
+        "Choose your own cup sizes and daily goal so the numbers match how you actually drink.",
+        "A quiet local reminder can nudge without turning into a stream of alerts.",
+        "Water is one of Modii's four daily goals, and records can be written to Apple Health where permitted.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Why logging fails",
+            "h2": "The best tracker is the one you still use on Thursday.",
+            "paragraphs": [
+                "Most hydration plans are ambitious for about two days. They involve a big target, frequent alarms and a lot of manual entry. When life interrupts, the log goes quiet and the app starts feeling like another thing to keep up with.",
+                "Modii starts smaller. A glass is one tap, your cup sizes can match the mug you actually use, and the daily goal is yours to set. The point is not precision to the millilitre; it is giving an ordinary habit a visible place.",
+            ],
+        },
+        {
+            "eyebrow": "Make it yours",
+            "h2": "Set a cup, a goal and a gentle nudge.",
+            "paragraphs": [
+                "Quick cups cover the usual sizes; a custom amount handles the rest. Choose a daily goal that feels realistic on a normal day, rather than one that only works when you are at your desk with a bottle nearby. A quiet local hydration reminder can be set for the moments when the day tends to swallow the hour.",
+                "With Apple Health access, water records can also be written to Apple Health so they remain part of your wider iPhone health picture. If you prefer fewer notifications, the reminder is optional.",
+            ],
+            "bullets": [
+                "Log with one tap instead of typing numbers.",
+                "Use cup sizes that match your real glasses and bottles.",
+                "Keep the reminder quiet, or turn it off entirely.",
+            ],
+        },
+        {
+            "eyebrow": "A small checkmark",
+            "h2": "Water sits beside the other small things.",
+            "paragraphs": [
+                "In Modii, water is one of four daily goals alongside steps, movement and daylight. Completing all four fills the Day Knot and records a Perfect Day; a glass still to log can be the last small step of the afternoon. The [daily health goals page](page:daily-health-goals) explains how those four pieces fit together.",
+                "That context is gentler than a hydration score. A glass of water is not a medical target or a measure of discipline — it is one small way to notice the day, in the same spirit as Modii's [Recovery](page:recovery-tracker) read, where [HRV](page:hrv-tracker), resting heart rate and sleep sit together.",
+            ],
+        },
+        {
+            "eyebrow": "On the wrist",
+            "h2": "One tap when your hands are full.",
+            "paragraphs": [
+                "The Apple Watch app shows Perfect Day at a glance and lets you log a glass of water from your wrist, which is often when the rest of the phone is out of reach. A seven-day history in the iPhone app shows how steady the habit has been without turning it into a chart to optimise.",
+                "For how small wins are kept over time, read [Streaks and badges without the guilt](page:perfect-day-streaks-and-awards).",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "Less noise, more steadiness.",
+            "paragraphs": [
+                "Open Water in Modii to log a cup, adjust your goal or set a reminder. Modii is a wellness and daily-rhythm tool, not a medical device; general hydration needs vary, and specific health questions belong with a qualified professional.",
+            ],
+        },
+    ],
+    "keywords": [
+        "water tracker",
+        "hydration habit",
+        "log water iPhone",
+        "water reminder",
+        "daily goals",
+        "Apple Health",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "Can I use my own cup sizes in Modii?",
+            "a": "Yes. Modii offers quick cup sizes and a custom amount, and lets you choose your own daily water goal.",
+        },
+        {
+            "q": "Does Modii send hydration reminders?",
+            "a": "Yes, you can set a quiet local reminder, and you can turn it off if you prefer no alerts.",
+        },
+        {
+            "q": "Can water logged in Modii appear in Apple Health?",
+            "a": "If you allow the relevant Apple Health permission, water records can be written to Apple Health.",
+        },
+        {
+            "q": "Can I log water from Apple Watch?",
+            "a": "Yes. The Apple Watch app shows Perfect Day and includes a quick way to log a glass of water.",
+        },
+    ],
+    "related": ["daily-health-goals", "four-small-things", "perfect-day-streaks-and-awards"],
+    "final": {
+        "eyebrow": "Modii · Water",
+        "title": "Small things, kept lightly.",
+        "text": "Log a glass in one tap and let the day take shape. Download Modii on the App Store and start with one small checkmark.",
+    },
+}
+
+PAGES["perfect-day-streaks-and-awards"] = {
+    "title": "Streaks and badges without the guilt | Modii",
+    "description": "What Perfect Day streaks and the Badge Shelf are for, how to keep small wins in perspective, and why a broken streak is just a different day.",
+    "eyebrow": "Vlog · Awards",
+    "h1": "Small wins, kept.\n*Streaks without the guilt.*",
+    "lede": "Streaks can be motivating or quietly punishing, depending on how they are built. Modii keeps awards on a shelf rather than a scoreboard: Day Knot badges, Perfect Day streaks and milestones that record what happened without judging the days that looked different.",
+    "nav_label": "Streaks and badges",
+    "card_title": "Streaks and badges without the guilt",
+    "card_text": "How Perfect Day streaks and the Badge Shelf keep small wins in proportion.",
+    "reading_time": "5 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-awards-rested",
+    "hero_alt": "Modii Awards screen on iPhone showing the badge shelf and a Perfect Day streak.",
+    "key_points": [
+        "Awards in Modii is a personal shelf of Day Knot badges and milestones, not a leaderboard.",
+        "A Perfect Day happens when the four daily goals come together; a day without one is simply a different shape.",
+        "Streaks are useful as a gentle record of rhythm, not a test of discipline.",
+        "Recovery and daily goals remain separate: a low [Recovery](page:recovery-tracker) read never cancels a small win.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The shelf",
+            "h2": "A place to keep what you did.",
+            "paragraphs": [
+                "Awards is where Modii keeps the Day Knot badges, longer streaks and other small milestones. It is a shelf you can look back on, not a ranking against anyone else. There is no social feed, no comparison and no public counter to protect.",
+                "The design follows from the four daily goals — steps, movement, water and daylight. When all four come together, the Day Knot fills in and the day becomes a Perfect Day. The [daily health goals page](page:daily-health-goals) describes how the four goals work.",
+            ],
+        },
+        {
+            "eyebrow": "About streaks",
+            "h2": "A streak is a record, not a contract.",
+            "paragraphs": [
+                "A long run of Perfect Days feels good because it shows a rhythm taking hold. But real weeks contain travel, illness, busy deadlines and slow mornings. If a streak breaks, nothing is lost: the previous days still happened, and the next small action is still available.",
+                "The healthiest way to read a streak is as information about your recent routine. If it has been a while, ask what changed — workload, daylight, sleep, or the goals themselves — rather than treating the gap as a failure.",
+            ],
+            "bullets": [
+                "A missed day does not erase earlier days.",
+                "A lower daily goal that you actually meet is more useful than an impressive one you abandon.",
+                "The shelf is private and personal by design.",
+            ],
+        },
+        {
+            "eyebrow": "Two halves",
+            "h2": "Recovery and awards are not in competition.",
+            "paragraphs": [
+                "It is easy to mix up two different kinds of feedback. The [daily Recovery picture](page:recovery-tracker) describes how much room the day seems to have, built from signals like [HRV](page:hrv-tracker), resting heart rate and sleep. Awards records what you did with a few ordinary moments.",
+                "On a low-recovery day, one glass of water and a short walk are still real things you did. On a high-recovery day, an unfilled knot is not a waste. The two sides are meant to sit together, as [Health data and daily attention](page:health-data-and-daily-attention) describes.",
+            ],
+        },
+        {
+            "eyebrow": "Keep it light",
+            "h2": "Let the Day Knot be a gentle piece of feedback.",
+            "paragraphs": [
+                "Modii's Day Knot grows as the four goals are completed, and the badge shelf keeps the shape of past days. It is a visual way to notice consistency without turning a wellness app into a job. If you want the fuller story behind the four goals, [Four small things](page:four-small-things) looks at the quiet arithmetic of a Perfect Day.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "Look back without keeping score of your worth.",
+            "paragraphs": [
+                "Open Awards to see the Badge Shelf and your Perfect Day streak, or check the Day Knot on the Perfect Day screen and Apple Watch. Modii is a wellness tool, not a medical device: the awards are small reminders of ordinary actions, not measurements of health or character.",
+            ],
+        },
+    ],
+    "keywords": [
+        "Perfect Day streak",
+        "habit badges",
+        "awards",
+        "daily goals",
+        "Day Knot",
+        "recovery",
+        "Modii",
+    ],
+    "faq": [
+        {
+            "q": "What is a Perfect Day in Modii?",
+            "a": "A Perfect Day happens when all four daily goals — steps, movement, water and daylight — are complete, filling in the Day Knot.",
+        },
+        {
+            "q": "What is on the Badge Shelf?",
+            "a": "Awards holds Day Knot badges, Perfect Day streaks and other milestones. It is a personal record, not a leaderboard.",
+        },
+        {
+            "q": "What happens when a streak breaks?",
+            "a": "Nothing is lost. Earlier days remain on your shelf, and the goals are available again the next day. A streak is a record of rhythm, not a contract.",
+        },
+        {
+            "q": "Can I see my awards on Apple Watch?",
+            "a": "The Apple Watch app shows Perfect Day at a glance; the full Badge Shelf and streak history live in the iPhone app under Awards.",
+        },
+    ],
+    "related": ["daily-health-goals", "four-small-things", "water-logging-habit"],
+    "final": {
+        "eyebrow": "Modii · Awards",
+        "title": "Keep the small wins. Drop the pressure.",
+        "text": "Modii gathers steps, movement, water and daylight into one gentle Day Knot. Download it on the App Store and see what a steady week feels like.",
+    },
+}
+
+PAGES["outdoor-route-recording"] = {
+    "title": "Record an outdoor walk or run route on iPhone | Modii",
+    "description": "How Modii Pro records an outdoor route on iPhone, saves it to Apple Health and keeps the timer on the Lock Screen, beside step details.",
+    "eyebrow": "Vlog · Routes",
+    "h1": "The long way round.\n*Recording an outdoor route.*",
+    "lede": "A walk can be a few minutes around the block or the best part of a Sunday. With Modii Pro, iPhone can record the outdoor route itself, save it to Apple Health and keep the timer on the Lock Screen. Here is how route recording fits beside steps, movement and recovery.",
+    "nav_label": "Outdoor route recording",
+    "card_title": "Record an outdoor walk or run route on iPhone",
+    "card_text": "How Modii Pro saves an outdoor route to Apple Health and keeps the timer on the Lock Screen.",
+    "reading_time": "5 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-step-routes",
+    "hero_alt": "Modii Steps detail screen on iPhone showing 8,248 steps, a 4.6 km route and a Pro route recording entry.",
+    "key_points": [
+        "With Modii Pro, iPhone can record a new outdoor walking or running route.",
+        "Recorded routes are saved to Apple Health and can appear with step details in Modii.",
+        "A Lock Screen live activity keeps the timer and pause or resume controls close.",
+        "Where available, Modii can also show routes already recorded by Apple Health.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Two ways a route appears",
+            "h2": "Recorded in Modii, or brought in from Apple Health.",
+            "paragraphs": [
+                "Step details in Modii can show the walking or running route from Apple Health, so a walk you already recorded with another app or your watch has a place beside your step count. With Modii Pro, you can also start a new outdoor route recording directly on iPhone.",
+                "That distinction is useful: you do not have to change how you track today's walk to see it, and when you want one place to record and review outdoor routes, the Pro option is there.",
+            ],
+        },
+        {
+            "eyebrow": "Out on the walk",
+            "h2": "Start, pause, and leave the phone in your pocket.",
+            "paragraphs": [
+                "Once a route recording is started on iPhone, a Lock Screen live activity keeps the timer and pause or resume controls within reach. You do not need to keep the app open to check how long you have been out. When you finish, the route is saved to Apple Health so it remains part of your wider health record.",
+                "Saving to Apple Health also means the route can show up with your step details in Modii the next time you open the Steps view.",
+            ],
+            "bullets": [
+                "Start an outdoor walk or run route with Modii Pro.",
+                "Use Lock Screen controls for the timer, pause and resume.",
+                "Save the finished route to Apple Health.",
+            ],
+        },
+        {
+            "eyebrow": "Why record a route",
+            "h2": "Not every walk needs a map, and that is fine.",
+            "paragraphs": [
+                "Some days the point is simply to step outside; a number or a line on a map adds nothing. Other days a route is genuinely useful — a new neighbourhood, a weekend hike, a walk you want to remember, or a stretch where distance and pace help you notice how your fitness is changing.",
+                "Modii treats routes as part of the day's movement rather than a performance report. In [Steps and distance](page:steps-and-distance), the same idea appears from the step-count side: ordinary movement deserves a calm record.",
+            ],
+        },
+        {
+            "eyebrow": "The wider picture",
+            "h2": "Movement beside recovery.",
+            "paragraphs": [
+                "A route says where you went; it does not say how much room the day had. Reading movement next to the [daily Recovery picture](page:recovery-tracker) and [HRV](page:hrv-tracker) gives a fuller account of why a long walk felt effortless one weekend and surprisingly tiring the next. [Movement and exercise](page:movement-and-exercise) looks at that side of the day in more detail.",
+                "The four daily goals also count movement from Apple Health, so an outdoor walk can quietly fill in one of the day's small checkmarks.",
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "An optional tool for the days you want it.",
+            "paragraphs": [
+                "Route recording on iPhone is part of Modii Pro, an optional upgrade alongside longer history ranges, a longer personal baseline, advanced night-time vitals and more widget and watch-face layouts. The [pricing page](page:pricing) lists the current options; Modii remains a wellness and daily-rhythm tool, not a medical device.",
+            ],
+        },
+    ],
+    "keywords": [
+        "record walking route iPhone",
+        "outdoor route recorder",
+        "walk route tracker",
+        "Apple Health routes",
+        "Lock Screen timer",
+        "Modii Pro",
+    ],
+    "faq": [
+        {
+            "q": "Can Modii record an outdoor walk or run route?",
+            "a": "Yes, with Modii Pro you can record a new outdoor route on iPhone. The finished route is saved to Apple Health.",
+        },
+        {
+            "q": "Can I see routes I recorded elsewhere?",
+            "a": "Where Apple Health contains walking or running routes, Modii's step details can show them beside your step count.",
+        },
+        {
+            "q": "Do I need to keep the app open while recording?",
+            "a": "No. A Lock Screen live activity keeps the timer and pause or resume controls available while you walk.",
+        },
+        {
+            "q": "Is route recording included in the free version?",
+            "a": "Recording a new outdoor route on iPhone is part of Modii Pro. Viewing available routes from Apple Health with step details does not require starting a new Pro recording.",
+        },
+    ],
+    "related": ["steps-and-distance", "movement-and-exercise", "pricing"],
+    "final": {
+        "eyebrow": "Modii · Routes",
+        "title": "Take the long way, keep the record.",
+        "text": "Modii pairs outdoor routes, steps, movement and recovery in one calm view. Download it on the App Store and see what your days are made of.",
+    },
+}
+
+PAGES["night-vitals-explained"] = {
+    "title": "Night vitals: sleep heart rate, breathing and temperature | Modii",
+    "description": "What night-time vitals can show — sleep heart rate, respiratory rate, blood oxygen and wrist temperature — and why one night is never a verdict.",
+    "eyebrow": "Vlog · Night vitals",
+    "h1": "Night vitals.\n*What the hours leave behind.*",
+    "lede": "Sleep duration and stages describe the shape of a night. Night-time vitals add a quieter layer underneath: sleep heart rate, respiratory rate, blood oxygen and wrist temperature. Here is what they can — and cannot — tell you in Modii.",
+    "nav_label": "Night vitals",
+    "card_title": "Night vitals: sleep heart rate, breathing and wrist temperature",
+    "card_text": "A plain-language look at the signals recorded during sleep, and how to read them over time.",
+    "reading_time": "6 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-sleep",
+    "hero_alt": "Modii sleep screen on iPhone with sleep stages, a night rhythm and night vitals.",
+    "key_points": [
+        "Night vitals are signals recorded during sleep, where your Apple Watch and Apple Health provide them.",
+        "Sleep heart rate, respiratory rate, blood oxygen and wrist temperature each describe a different part of the night.",
+        "Advanced night-time vitals are part of Modii Pro; availability depends on your device and data.",
+        "One night is a snapshot. These signals are for noticing personal patterns, not for diagnosis.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "Under the surface",
+            "h2": "Beyond hours and stages.",
+            "paragraphs": [
+                "The [sleep score and stages](page:sleep-score-and-stages) tell you how long you slept and how the night was structured. Night-time vitals look at what the body was doing while you slept. In Modii, that layer can include sleep heart rate, respiratory rate, blood oxygen and wrist temperature, depending on what your devices record and what Apple Health provides.",
+                "These are sensitive signals, and they are not always available for every night or every watch model. Modii shows what is there rather than inventing a complete picture.",
+            ],
+        },
+        {
+            "eyebrow": "The four signals",
+            "h2": "What each one describes.",
+            "paragraphs": [
+                "Sleep heart rate is your heart rate during the night; it usually settles lower than during the day and follows the rhythm of sleep stages. Respiratory rate is the number of breaths per minute while you sleep. Blood oxygen is an estimate of oxygen saturation in the blood during the night. Wrist temperature shows how your skin temperature at the wrist varies from your own recent nights.",
+                "None of them is a stand-alone grade. Alcohol, a late meal, a hot room, a hard workout, travel, the menstrual cycle or the start of an illness can all shift one or more signals. Read them as context for the night, not as verdicts.",
+            ],
+            "bullets": [
+                "Sleep heart rate: beats per minute during sleep.",
+                "Respiratory rate: breaths per minute during sleep.",
+                "Blood oxygen: night-time oxygen saturation estimate.",
+                "Wrist temperature: night-to-night variation against your own baseline.",
+            ],
+        },
+        {
+            "eyebrow": "The personal line",
+            "h2": "Night vitals are only meaningful against your own norm.",
+            "paragraphs": [
+                "A wrist temperature that is slightly higher than someone else's may be completely ordinary for you. What matters is whether tonight looks different from your own recent nights, and whether several nights in a row move in the same direction. That is why Modii sets these readings against a personal baseline rather than a generic range.",
+                "With Modii Pro, a longer baseline and 30, 90 and 365 days of history give that reference more steadiness. Seasonal changes and travel become easier to put in context when you can see a longer line.",
+            ],
+        },
+        {
+            "eyebrow": "Put it together",
+            "h2": "The night belongs to the whole day.",
+            "paragraphs": [
+                "Night vitals sit alongside [HRV](page:hrv-tracker), resting heart rate and sleep in the [daily Recovery picture](page:recovery-tracker). A warm night with a raised sleep heart rate can help explain a lower morning read; an uneventful night can make a sluggish day a little more puzzling, which is a valid answer too. For the product view, see the [Apple Watch sleep tracker page](page:apple-watch-sleep-tracker).",
+                "For a wider look at how night data and daily attention meet, [Health data and daily attention](page:health-data-and-daily-attention) brings both halves of the day together.",
+            ],
+        },
+        {
+            "eyebrow": "A careful boundary",
+            "h2": "Notice patterns; leave diagnosis to professionals.",
+            "paragraphs": [
+                "Night-time vitals are wellness information. They cannot diagnose sleep apnoea, illness or any medical condition, and a normal-looking night does not guarantee anything about your health. If you are concerned about your breathing, oxygen levels, sleep or how you feel, speak with a qualified health professional.",
+            ],
+        },
+    ],
+    "keywords": [
+        "night vitals",
+        "sleep heart rate",
+        "respiratory rate",
+        "blood oxygen",
+        "wrist temperature",
+        "Apple Watch sleep",
+        "Modii Pro",
+    ],
+    "faq": [
+        {
+            "q": "What are night vitals in Modii?",
+            "a": "They are signals recorded during sleep — sleep heart rate, respiratory rate, blood oxygen and wrist temperature — shown where your Apple Watch and Apple Health provide the data.",
+        },
+        {
+            "q": "Are night vitals included in Modii?",
+            "a": "Advanced night-time vitals are part of Modii Pro. What appears depends on your device, your Apple Health data and the night itself.",
+        },
+        {
+            "q": "Can night vitals detect illness or sleep apnoea?",
+            "a": "No. Modii is a wellness tool, not a medical device. These signals help you notice your own patterns; speak with a qualified professional about any health concern.",
+        },
+        {
+            "q": "Why does my wrist temperature look different from a friend's?",
+            "a": "Wrist temperature is personal. Modii reads it against your own recent nights rather than a general target, so your baseline is the reference that matters.",
+        },
+    ],
+    "related": ["apple-watch-sleep-tracker", "sleep-score-and-stages", "health-trends"],
+    "final": {
+        "eyebrow": "Modii · Night vitals",
+        "title": "Read the night with a little more care.",
+        "text": "Modii brings sleep stages, night vitals, HRV and recovery into one calm picture. Download it on the App Store and get to know your own rhythm.",
+    },
+}
