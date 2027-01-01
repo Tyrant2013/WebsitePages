@@ -1184,6 +1184,85 @@ html:lang(ja) .signal-strip ul {
   font-size: 0.8rem;
 }
 
+.updates-section {
+  padding-top: clamp(4rem, 7vw, 6.5rem);
+  padding-bottom: clamp(4rem, 7vw, 6.5rem);
+  border-top: 1px solid rgba(22, 35, 30, 0.05);
+  border-bottom: 1px solid rgba(22, 35, 30, 0.07);
+  background:
+    radial-gradient(42rem 26rem at 16% 18%, rgba(212, 169, 100, 0.1), transparent 70%),
+    rgba(251, 250, 245, 0.56);
+}
+
+.updates-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.update-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  background: rgba(251, 250, 245, 0.64);
+  transition: transform 200ms var(--ease), background 200ms var(--ease), border-color 200ms var(--ease), box-shadow 200ms var(--ease);
+}
+
+.update-card:hover {
+  border-color: rgba(31, 91, 73, 0.2);
+  background: var(--surface);
+  box-shadow: 0 20px 50px rgba(20, 60, 48, 0.08);
+  transform: translateY(-4px);
+}
+
+.update-media {
+  display: flex;
+  justify-content: center;
+  padding: 1.6rem 1.5rem 0;
+  background: radial-gradient(18rem 16rem at 50% 20%, rgba(31, 91, 73, 0.08), transparent 72%);
+}
+
+.update-media .update-img {
+  width: min(100%, 215px);
+  height: auto;
+  border: 1px solid var(--line-soft);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.update-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.3rem 1.5rem 1.55rem;
+}
+
+.update-copy .eyebrow {
+  margin-bottom: 0.5rem;
+  font-size: 0.62rem;
+}
+
+.update-copy h3 {
+  margin-bottom: 0.65rem;
+  font-size: clamp(1.3rem, 1.8vw, 1.55rem);
+  line-height: 1.2;
+}
+
+.update-copy p:not(.eyebrow) {
+  flex: 1;
+  margin-bottom: 1.15rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.update-copy .text-link {
+  font-size: 0.8rem;
+}
+
 .gallery-section {
   padding-top: clamp(4rem, 6vw, 5.5rem);
   padding-bottom: clamp(3rem, 5vw, 4.5rem);
@@ -3104,6 +3183,9 @@ html:lang(ja) .page--vlog_post .hero--article h1 {
   .feature-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .updates-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .gallery-card--iphone .gallery-img {
     height: clamp(360px, 54vw, 500px);
   }
@@ -3206,6 +3288,9 @@ html:lang(ja) .page--vlog_post .hero--article h1 {
     width: min(64%, 240px);
   }
   .feature-grid {
+    grid-template-columns: 1fr;
+  }
+  .updates-grid {
     grid-template-columns: 1fr;
   }
   .feature-card {

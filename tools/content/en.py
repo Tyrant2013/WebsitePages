@@ -53,11 +53,11 @@ UI = {
 PAGES = {}
 
 PAGES["home"] = {
-    "title": "Modii — Recovery, sleep and daily rhythm",
-    "description": "Modii reads HRV, sleep and other Apple Health signals as one calm recovery picture, then gives you four small things to make the day feel whole.",
+    "title": "Modii — Recovery, sleep, daily goals and routes",
+    "description": "Modii reads HRV, sleep and other Apple Health signals as one calm recovery picture, then helps with daily goals, water logging and outdoor route recording on iPhone.",
     "eyebrow": "Quiet instrument for your day",
     "h1": "Read your body a little better.\n*Move through the day a little more calmly.*",
-    "lede": "Modii is not here to turn your life into another dashboard. It reads the signals you already track and turns them into one useful sentence for today: a clear recovery picture, a fuller view of sleep, and four small things that make a day feel whole.",
+    "lede": "Modii is not here to turn your life into another dashboard. It reads the signals you already track and turns them into one useful sentence for today: a clear recovery picture, a fuller view of sleep, four daily goals that open into detail, and a quiet place to log water or record a route on iPhone.",
     "hero_points": [
         "No account required",
         "Health data processed on your device",
@@ -66,7 +66,7 @@ PAGES["home"] = {
     "hero_secondary": "See how Modii works",
     "hero_alt_phone": "Modii's Today screen on iPhone, showing the recovery score and the signals behind it.",
     "hero_alt_watch": "Modii's recovery card on Apple Watch, with HRV, sleep and Perfect Day at a glance.",
-    "strip": ["Recovery", "Sleep", "HRV", "Daily rhythm", "Apple Watch", "Apple Health"],
+    "strip": ["Recovery", "Sleep", "HRV", "Daily goals", "Water", "Routes", "Apple Watch", "Apple Health"],
     "features_intro": {
         "eyebrow": "The instrument",
         "title": "Six ways to read the same day.",
@@ -117,11 +117,45 @@ PAGES["home"] = {
             "icon": "knot",
             "kicker": "06 · Daily rhythm",
             "title": "Four small things",
-            "text": "Steps, movement, water and daylight become quiet checkmarks, a Day Knot and, when they come together, a Perfect Day.",
+            "text": "Steps, movement, water and daylight become quiet checkmarks, a Day Knot and, when they come together, a Perfect Day. Each goal opens into its own detail view.",
             "link": "daily-health-goals",
             "link_label": "Explore daily health goals",
         },
     ],
+    "updates": {
+        "eyebrow": "New in 2.1",
+        "title": "More of the day, now within reach.",
+        "text": "Daily goals open into their own detail views, water can be logged and remembered, and a walk or run can be recorded on iPhone.",
+        "items": [
+            {
+                "screen": "iphone-daily-goals",
+                "kicker": "Daily goals",
+                "title": "Every goal, open.",
+                "text": "Steps, activity, water and daylight now lead to their own calm detail views. See the seven-day shape, the route behind a walk, or the reminder that fits the day.",
+                "link": "daily-health-goals",
+                "link_label": "Explore daily goals",
+                "alt": "Modii Daily goals screen on iPhone showing steps, activity, water and daylight with the Day Ring.",
+            },
+            {
+                "screen": "iphone-water-tracker",
+                "kicker": "Water",
+                "title": "A glass, remembered.",
+                "text": "Log a glass in one tap, choose your own cups and daily goal, and set a quiet hydration reminder. Your water history stays beside the rest of the day.",
+                "link": "daily-health-goals",
+                "link_label": "See the daily rhythm",
+                "alt": "Modii Water screen on iPhone with quick cup sizes, daily goal and a seven-day history.",
+            },
+            {
+                "screen": "iphone-step-routes",
+                "kicker": "Routes",
+                "title": "The way you went.",
+                "text": "Step details can show the walking or running route from Apple Health. With Modii Pro, iPhone can record a new outdoor route, save it to Apple Health and keep the timer on the Lock Screen.",
+                "link": "pricing",
+                "link_label": "See Modii Pro",
+                "alt": "Modii Steps detail screen on iPhone showing 8,248 steps, a 4.6 km route and a Pro route recording entry.",
+            },
+        ],
+    },
     "gallery": {
         "eyebrow": "A look inside",
         "title": "The day, at a glance.",
@@ -151,12 +185,13 @@ PAGES["home"] = {
     "pro": {
         "eyebrow": "Modii Pro",
         "title": "For the longer view.",
-        "text": "Seven days are good for seeing what changed. Sometimes you want to see what keeps changing. Modii Pro opens the longer history and the longer personal baseline behind it.",
+        "text": "Seven days are good for seeing what changed. Sometimes you want to see what keeps changing. Modii Pro opens the longer history, the longer personal baseline, and outdoor route recording with iPhone.",
         "bullets": [
             "Full 30-day, 90-day and 365-day history",
             "A longer personal baseline",
             "Advanced night-time vitals",
             "More widget and watch-face layouts",
+            "Outdoor route recording on iPhone with Lock Screen controls",
         ],
         "link_label": "See the Pro options",
         "panel": {
@@ -192,7 +227,15 @@ PAGES["home"] = {
         },
         {
             "q": "What is Modii Pro?",
-            "a": "Modii Pro is an optional upgrade that adds full 30-day, 90-day and 365-day history, a longer personal baseline, advanced night-time vitals, and more widget and watch-face layouts. It is available as a monthly subscription, an annual subscription or a one-time Lifetime purchase.",
+            "a": "Modii Pro is an optional upgrade that adds full 30-day, 90-day and 365-day history, a longer personal baseline, advanced night-time vitals, more widget and watch-face layouts, and outdoor route recording on iPhone. It is available as a monthly subscription, an annual subscription or a one-time Lifetime purchase.",
+        },
+        {
+            "q": "Can I log water and set reminders?",
+            "a": "Yes. Modii lets you log water with quick cups or a custom amount, choose your own cup sizes and daily goal, and set a quiet local hydration reminder. If you grant Apple Health access, records can also be written to Apple Health.",
+        },
+        {
+            "q": "Can I record a walk or run with Modii?",
+            "a": "With Modii Pro, iPhone can record an outdoor walk or run route. The route is saved to Apple Health and can show up with your step details; a Lock Screen live activity can keep the timer and pause or resume controls close by.",
         },
         {
             "q": "Does Modii offer a free trial?",

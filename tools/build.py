@@ -788,6 +788,30 @@ def render_home(locale_id: str, page: dict) -> str:
         '</article>'
         for feature in page["features"]
     )
+    updates = page.get("updates")
+    updates_items = "".join(
+        f'<article class="update-card">'
+        f'<div class="update-media">{screen_img(locale_id, item["screen"], item["alt"], css_class="update-img")}</div>'
+        f'<div class="update-copy">'
+        f'<p class="eyebrow">{esc(item["kicker"])}</p>'
+        f'<h3>{esc(item["title"])}</h3>'
+        f'<p>{esc(item["text"])}</p>'
+        f'<a class="text-link" href="{esc(locale_path(locale_id, META_BY_KEY[item["link"]]["slug"]))}">'
+        f'{esc(item["link_label"])}{icon_svg("arrow", "icon icon--arrow")}</a>'
+        '</div></article>'
+        for item in (updates["items"] if updates else [])
+    )
+    updates_section = (
+        '<section class="updates-section" id="updates" aria-labelledby="updates-heading">'
+        '<div class="container">'
+        '<div class="section-heading section-heading--split">'
+        f'<div><p class="eyebrow">{esc(updates["eyebrow"])}</p>'
+        f'<h2 id="updates-heading">{esc(updates["title"])}</h2></div>'
+        f'<p class="section-note">{esc(updates["text"])}</p>'
+        '</div>'
+        f'<div class="updates-grid">{updates_items}</div>'
+        '</div></section>'
+    ) if updates else ""
     gallery_items = "".join(
         f'<figure class="gallery-card gallery-card--{esc(item["device"])}" role="listitem">'
         f'<div class="gallery-media">{screen_img(locale_id, item["screen"], item["alt"], css_class="gallery-img")}</div>'
@@ -904,6 +928,7 @@ def render_home(locale_id: str, page: dict) -> str:
             hero_section,
             strip_section,
             feature_section,
+            updates_section,
             gallery_section,
             values_section,
             pro_section,

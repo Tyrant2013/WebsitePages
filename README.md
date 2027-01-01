@@ -54,7 +54,7 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 
 | 页面 | 英文地址 | 说明 |
 |---|---|---|
-| Home | `/modii/` | 品牌首页，连接 6 个功能页、Vlog 与指南 |
+| Home | `/modii/` | 品牌首页，连接 6 个功能页、2.1 新功能、Vlog 与指南 |
 | Recovery tracker | `/modii/recovery-tracker/` | 恢复分数、Apple Health 信号、个人基线 |
 | HRV tracker | `/modii/hrv-tracker/` | HRV 与睡眠、静息心率、趋势的关系 |
 | Apple Watch sleep tracker | `/modii/apple-watch-sleep-tracker/` | 睡眠时长、评分、阶段、夜间体征、七晚节奏 |
@@ -85,6 +85,8 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 | Terms | `/modii/terms/` | App 内使用条款原文 + 本网站说明 |
 
 其他语言把 `/modii/` 换成 `/modii/zh-hans/`、`/modii/zh-hant/` 或 `/modii/ja/`。根目录的作品集是另一组页面，不属于 Modii 的 sitemap。
+
+Modii 首页的“2.1 新功能”区展示四语每日目标详情、饮水记录与提醒、步数与路线截图；首页文案与 Pro 列表同步加入 iPhone 户外路线记录。
 
 Vlog 的 HRV 系列把主题与产品串联起来：首篇是入门，之后分别从睡眠、训练、压力、测量条件与个人基线五个角度展开。Issue 02 再从四个早晨、身体长期视角、一周形状、每日四件小事、Apple Watch、步数与距离、活动与锻炼，以及健康数据与每日关注八个角度写作。每篇正文都链接到 HRV 与恢复度页面，结尾提供 FAQ、相关阅读和 App Store 下载；HRV 追踪页的 FAQ 也回链到 Vlog 文章。所有 Modii 页面的 `SoftwareApplication` 结构化数据列出 Recovery、HRV、Sleep、Readiness、Insights、Daily goals，`description` 明确包含 HRV、静息心率与睡眠；文章使用 `BlogPosting`，并关联 Modii 应用与关键词。
 
@@ -350,8 +352,8 @@ python3 tools/check_site.py
 当前检查结果（2026-12-30）：
 
 - 298 个 HTML 文件：116 个 Modii 本地化页面、7 个独立 App 的官网页面、2 个作品集页面与 404。
-- 12,374 个内部链接/资源引用，无缺失。
-- 1,169 张页面图片，均有 alt 与宽高。
+- 12,398 个内部链接/资源引用，无缺失。
+- 1,181 张页面图片，均有 alt 与宽高。
 - 297 个 JSON-LD 块，类型完整。
 - 根 sitemap 为索引，包含作品集、Modii 与 7 个独立 App 站点的 sitemap。
 - 作品集 sitemap：2 个 URL，各 3 个 hreflang。

@@ -31,7 +31,7 @@
 |---|---|---|---|
 | Developer portfolio | `/` | 开发者品牌 / 作品集 | Xiaowei 的独立应用作品集，导览 8 款应用 |
 | Developer portfolio (zh-Hans) | `/zh-hans/` | 中文开发者品牌 / 作品集 | 同一作品集的中文入口；应用名跟随当前中区商店 |
-| Home | `/modii/` | 品牌、组合认知 | 一天里的恢复、睡眠和小节奏，被安静地读成一个整体 |
+| Home | `/modii/` | 品牌、组合认知 | 一天里的恢复、睡眠与小节奏，以及 2.1 的每日目标详情、饮水和路线 |
 | Recovery tracker | `/modii/recovery-tracker/` | 商业调查 / 功能理解 | 一个恢复分数，以及分数背后的信号和当天行动提示 |
 | HRV tracker | `/modii/hrv-tracker/` | 商业调查 / 知识补充 | HRV 要与睡眠、静息心率和自身基线一起读 |
 | Apple Watch sleep tracker | `/modii/apple-watch-sleep-tracker/` | 商业调查 / 设备场景 | 从时长和评分进入睡眠阶段、七晚节奏、夜间体征 |
@@ -187,6 +187,7 @@
 - Modii 全站 header：Features（首页功能区）、Vlog、Guides、Pricing、Support。
 - 全站 footer：6 个功能页、Vlog、Guides、Pricing、Support、App Store、Privacy、Terms。
 - 首页功能卡片：分别指向 6 个功能页。
+- 首页 2.1 新功能区：每日目标详情、饮水记录与提醒、步数与路线三张卡片；路线 Pro 入口指向 Pricing。
 - 首页 FAQ、Pro 区块、隐私区块：分别指向 Pricing、Privacy 等信任页面。
 - 每个功能页底部有 3 个相关页面卡片，包含 HRV、Readiness、Trends、Sleep、Goals 及指南之间的交叉链接。
 - 每篇指南有目录、3 个相关页面卡片、指南 hub 面包屑和全站 footer。

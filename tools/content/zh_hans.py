@@ -53,11 +53,11 @@ UI = {
 PAGES = {}
 
 PAGES["home"] = {
-    "title": "Modii — 恢复、睡眠与日常节律",
-    "description": "Modii 将 HRV、睡眠与其他 Apple 健康信号整合成一幅平静的恢复图景，再给你四件小事，让一天变得完整。",
+    "title": "Modii — 恢复、睡眠、每日目标与路线",
+    "description": "Modii 将 HRV、睡眠与其他 Apple 健康信号整合成一幅平静的恢复图景，也帮助你完成每日目标、记录饮水，并在 iPhone 上记录户外路线。",
     "eyebrow": "陪你度过一天的安静工具",
     "h1": "把身体读懂一点。\n*把一天过得\n从容一点。*",
-    "lede": "Modii 无意把你的生活变成又一块仪表盘。它读取你已经在记录的信号，把它们汇成今天一句有用的话：清晰的恢复图景、更完整的睡眠视角，以及四件让一天变得完整的小事。",
+    "lede": "Modii 无意把你的生活变成又一块仪表盘。它读取你已经在记录的信号，把它们汇成今天一句有用的话：清晰的恢复图景、更完整的睡眠视角、可以点开看细节的四项每日目标，还有一个安静记录饮水、或在 iPhone 上记录路线的地方。",
     "hero_points": [
         "无需账户",
         "健康数据在设备上处理",
@@ -66,7 +66,7 @@ PAGES["home"] = {
     "hero_secondary": "了解 Modii 如何运作",
     "hero_alt_phone": "iPhone 上 Modii 的“今天”屏幕，显示恢复度评分及其背后的信号。",
     "hero_alt_watch": "Apple Watch 上 Modii 的恢复度卡片，一览 HRV、睡眠和 Perfect Day。",
-    "strip": ["恢复度", "睡眠", "HRV", "日常节律", "Apple Watch", "Apple 健康"],
+    "strip": ["恢复度", "睡眠", "HRV", "每日目标", "饮水", "路线", "Apple Watch", "Apple 健康"],
     "features_intro": {
         "eyebrow": "这件工具",
         "title": "读懂同一天，六种方式。",
@@ -117,11 +117,45 @@ PAGES["home"] = {
             "icon": "knot",
             "kicker": "06 · 日常节律",
             "title": "四件小事",
-            "text": "步数、活动、饮水和日照变成安静的勾选、一个 Day Knot，而当它们集齐，就是一个 Perfect Day。",
+            "text": "步数、活动、饮水和日照变成安静的勾选、一个 Day Knot，而当它们集齐，就是一个 Perfect Day。每一项都可以打开自己的详情。",
             "link": "daily-health-goals",
             "link_label": "了解每日健康目标",
         },
     ],
+    "updates": {
+        "eyebrow": "2.1 新功能",
+        "title": "一天里更多的事，现在都触手可及。",
+        "text": "每日目标可以打开自己的详情页，饮水可以被记录和提醒，散步或跑步的路线也可以用 iPhone 记下来。",
+        "items": [
+            {
+                "screen": "iphone-daily-goals",
+                "kicker": "每日目标",
+                "title": "每一项，都可以打开。",
+                "text": "步数、活动、饮水与日照现在都有自己的详情页。看七天节奏、一次散步背后的路线，或者一个适合这一天的提醒。",
+                "link": "daily-health-goals",
+                "link_label": "了解每日目标",
+                "alt": "iPhone 上 Modii 的每日目标屏幕，显示步数、活动、饮水与日照，以及一天的四项进度。",
+            },
+            {
+                "screen": "iphone-water-tracker",
+                "kicker": "饮水",
+                "title": "一杯水，也会被记住。",
+                "text": "轻点一下记录一杯，选择自己的杯子与每日目标，再设一个安静的补水提醒。饮水历史留在一天的其余部分旁边。",
+                "link": "daily-health-goals",
+                "link_label": "查看每日节律",
+                "alt": "iPhone 上 Modii 的饮水屏幕，显示快捷杯型、每日目标与七天记录。",
+            },
+            {
+                "screen": "iphone-step-routes",
+                "kicker": "路线",
+                "title": "你走过的那条路。",
+                "text": "步数详情可以显示 Apple 健康里的步行或跑步路线。使用 Modii Pro，iPhone 还能记录一段新的户外路线，保存到 Apple 健康，并在锁屏上保留计时与暂停。",
+                "link": "pricing",
+                "link_label": "了解 Modii Pro",
+                "alt": "iPhone 上 Modii 的步数详情屏幕，显示 8,248 步、一条 4.6 公里的路线与 Pro 路线记录入口。",
+            },
+        ],
+    },
     "gallery": {
         "eyebrow": "一窥内部",
         "title": "一天，一目了然。",
@@ -151,12 +185,13 @@ PAGES["home"] = {
     "pro": {
         "eyebrow": "Modii Pro",
         "title": "为更长的时间视角。",
-        "text": "七天足以看清什么发生了变化。有时你想看见的是持续发生的变化。Modii Pro 打开更长的历史，以及历史背后更长的个人基线。",
+        "text": "七天足以看清什么发生了变化。有时你想看见的是持续发生的变化。Modii Pro 打开更长的历史、更长的个人基线，以及用 iPhone 记录户外路线的能力。",
         "bullets": [
             "完整的 30 天、90 天和 365 天历史",
             "更长的个人基线",
             "进阶夜间生命体征",
             "更多小组件与表盘布局",
+            "用 iPhone 记录户外路线，并在锁屏上控制计时与暂停",
         ],
         "link_label": "查看 Pro 选项",
         "panel": {
@@ -192,7 +227,15 @@ PAGES["home"] = {
         },
         {
             "q": "什么是 Modii Pro？",
-            "a": "Modii Pro 是可选升级，增加完整的 30 天、90 天和 365 天历史、更长的个人基线、进阶夜间生命体征，以及更多小组件和表盘布局。它提供月订阅、年订阅或一次性购买的终身版。",
+            "a": "Modii Pro 是可选升级，增加完整的 30 天、90 天和 365 天历史、更长的个人基线、进阶夜间生命体征、更多小组件和表盘布局，以及用 iPhone 记录户外路线。它提供月订阅、年订阅或一次性购买的终身版。",
+        },
+        {
+            "q": "可以记录饮水和设置提醒吗？",
+            "a": "可以。Modii 支持快捷杯型或自定义容量记录饮水，也可以设置自己的杯型、每日目标与本地补水提醒。允许 Apple 健康写入后，记录还可以保存到 Apple 健康。",
+        },
+        {
+            "q": "可以用 Modii 记录步行或跑步路线吗？",
+            "a": "使用 Modii Pro，iPhone 可以记录户外步行或跑步路线。路线会保存到 Apple 健康，也会出现在步数详情里；锁屏实时活动可以保留计时与暂停、继续控制。",
         },
         {
             "q": "Modii 提供免费试用吗？",
