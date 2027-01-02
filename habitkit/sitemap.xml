@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://xiaoweidev.app/habitkit/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/habitkit/zh-hans/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/habitkit/zh-hant/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/habitkit/ja/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/"/>
@@ -253,8 +253,404 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/focus-timer/"/>
   </url>
   <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/daily-habit-targets-and-check-ins/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/daily-habit-targets-and-check-ins/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/daily-habit-targets-and-check-ins/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/daily-habit-targets-and-check-ins/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/daily-habit-targets-and-check-ins/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/home-screen-habit-widgets/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/home-screen-habit-widgets/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/home-screen-habit-widgets/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/home-screen-habit-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/home-screen-habit-widgets/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-streaks-and-badges-explained/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-streaks-and-badges-explained/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/habit-streaks-and-badges-explained/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-streaks-and-badges-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-streaks-and-badges-explained/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/pausing-a-habit-without-losing-history/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/pausing-a-habit-without-losing-history/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/pausing-a-habit-without-losing-history/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/pausing-a-habit-without-losing-history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/pausing-a-habit-without-losing-history/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/completion-rate-and-monthly-statistics/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/completion-rate-and-monthly-statistics/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/completion-rate-and-monthly-statistics/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/completion-rate-and-monthly-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/completion-rate-and-monthly-statistics/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-reminders-that-follow-your-schedule/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-reminders-that-follow-your-schedule/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/habit-reminders-that-follow-your-schedule/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-reminders-that-follow-your-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-reminders-that-follow-your-schedule/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/focus-timer-sessions-and-breaks/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/focus-timer-sessions-and-breaks/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/focus-timer-sessions-and-breaks/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/focus-timer-sessions-and-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/focus-timer-sessions-and-breaks/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/todos-and-habits-in-one-app/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/todos-and-habits-in-one-app/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/todos-and-habits-in-one-app/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/todos-and-habits-in-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/todos-and-habits-in-one-app/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/vitality-points-and-rewards/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/vitality-points-and-rewards/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/vitality-points-and-rewards/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/vitality-points-and-rewards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/vitality-points-and-rewards/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-data-privacy-and-icloud-sync/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-data-privacy-and-icloud-sync/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/habitkit/ja/vlog/habit-data-privacy-and-icloud-sync/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xiaoweidev.app/habitkit/ja/vlog/habit-data-privacy-and-icloud-sync/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/habitkit/vlog/habit-data-privacy-and-icloud-sync/"/>
+  </url>
+  <url>
     <loc>https://xiaoweidev.app/habitkit/support/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/support/"/>
@@ -263,7 +659,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/habitkit/zh-hans/support/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/support/"/>
@@ -272,7 +668,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/habitkit/zh-hant/support/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/support/"/>
@@ -281,7 +677,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/habitkit/ja/support/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/habitkit/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/habitkit/zh-hans/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/habitkit/zh-hant/support/"/>

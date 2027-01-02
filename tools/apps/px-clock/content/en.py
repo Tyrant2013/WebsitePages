@@ -638,3 +638,1035 @@ PAGES["privacy"] = {
         {"type": "paragraph", "text": "Privacy questions can be sent to knowtimefeeback@163.com."},
     ],
 }
+
+# Daily Vlog series
+UI.update({
+    "nav_vlog": "Vlog",
+    "vlog_read_more": "Read the story",
+    "vlog_in_this": "In this story",
+    "vlog_updated": "Updated",
+    "vlog_note_title": "About this article",
+    "vlog_note_text": "PX Clock is a clock and time-tool app for iPhone and iPad. This article describes features in the app and makes no claims about medical use, timing accuracy or battery life.",
+    "vlog_home_eyebrow": "Vlog",
+    "vlog_home_title": "Notes on time",
+    "vlog_home_text": "Setups, face guides and small ideas for living with a clock on your desk or nightstand.",
+    "vlog_home_all": "All Vlog stories"
+})
+
+PAGES.update({
+    "vlog": {
+        "title": "PX Clock Vlog — Desk Clock Guides, Faces and Widgets",
+        "description": "Practical guides for turning iPhone or iPad into a full-screen clock: 19 faces, widgets, StandBy, stopwatch, countdown and day count.",
+        "keywords": "PX Clock Vlog, iPhone desk clock guide, clock widget tips, full-screen clock, iPad clock",
+        "updated": "2027-01-01",
+        "eyebrow": "Vlog",
+        "h1": "Small notes on\ntime and the screen.",
+        "lede": "How to place a clock on a desk, choose a face, set up widgets and use the time tools that come with PX Clock.",
+        "list_eyebrow": "The series",
+        "list_title": "Every story",
+        "issue_label": "PX CLOCK JOURNAL",
+        "issue_number": "10",
+        "issue_topic": "Time",
+        "issue_note": "iPhone · iPad · Widgets",
+        "related": [
+            "full-screen-clock",
+            "clock-faces",
+            "clock-widgets"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Vlog",
+            "title": "Give the phone a place to sit.",
+            "text": "Download PX Clock, pick a face and let the screen become the clock."
+        }
+    },
+    "iphone-full-screen-desk-clock": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Desk setup",
+        "title": "Turn Your iPhone Into a Full-Screen Desk Clock | PX Clock",
+        "description": "How to set up an iPhone as a desk clock with a full-screen face, an always-bright screen and controls built into the face, with no account.",
+        "keywords": "iPhone desk clock, full-screen clock app, phone as a clock, bedside clock iPhone, PX Clock",
+        "h1": "Turn your iPhone into\nthe clock on your desk.",
+        "lede": "A phone already lives on the desk. PX Clock lets it show the time edge to edge instead of burying it behind a lock screen and a row of notifications.",
+        "card_title": "An iPhone that stays on the desk as a clock",
+        "card_text": "Face, always-bright screen and controls in one calm full-screen setup.",
+        "hero_screen": "default",
+        "hero_alt": "PX Clock showing the default flip-card face in full screen, with face, sound, tools and setup controls along the bottom.",
+        "key_points": [
+            "A full-screen face turns the display into a clock you can read from across the room.",
+            "The always-bright setting keeps the screen awake while the clock is open.",
+            "Face, sound, tools and setup controls sit inside the face rather than in a toolbar.",
+            "No account, no advertising and no tracking are required to start."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The idea",
+                "h2": "Why a phone makes a good second clock",
+                "paragraphs": [
+                    "Most desks already have a phone charging on them. Using it as a clock avoids adding another object, another cable and another set of buttons to the same small surface. The trick is to make the screen look like a clock rather than a phone that happens to be showing the time.",
+                    "That is the difference between a widget on a busy Home Screen and a [full-screen clock](page:full-screen-clock). When the display is given over to a single face, the hours become the subject and everything else steps back. PX Clock is built around that idea: open it, choose a face and leave it where you can see it."
+                ]
+            },
+            {
+                "eyebrow": "02 · The face",
+                "h2": "Pick a face you can read from across the room",
+                "paragraphs": [
+                    "A desk clock is read at a glance, often while your hands are busy. Large digits work well on a work table; an analog dial feels more natural on a shelf or in a bedroom. PX Clock includes [nineteen faces in six groups](page:clock-faces), so the choice is about the room rather than about navigating a settings menu.",
+                    "The face sheet shows what is in use and what is still locked, and switching takes one tap. If you like the mechanics of a split-flap board, the [flip-card faces](page:flip-card-clock-design) are a good place to start; for a quieter desk, a clean digital face keeps the visual noise low."
+                ]
+            },
+            {
+                "eyebrow": "03 · Staying awake",
+                "h2": "Keep the screen awake without fighting auto-lock",
+                "paragraphs": [
+                    "A clock that dims after thirty seconds is not much use. The always-bright setting in PX Clock keeps the screen awake while the clock is open, so the face stays visible as long as the phone is on the desk. It is a separate switch from the face itself, which means you can turn it on only for the places where you actually need it.",
+                    "If the phone will sit sideways beside a bed, the [nightstand and StandBy setup](page:standby-nightstand-clock-setup) is worth a look as well: faces recompose for landscape instead of stretching a portrait layout. Keep in mind that a screen left on uses power, so plan to charge the phone while it runs as a clock."
+                ]
+            },
+            {
+                "eyebrow": "04 · Controls",
+                "h2": "Put the controls where the clock lives",
+                "paragraphs": [
+                    "A good desk object does not need a separate manual. In PX Clock the controls for face, sound, tools and setup are folded into the face itself, so you can change the look or start a timer without leaving the clock screen. Nothing floats above the digits competing for attention.",
+                    "Those built-in controls also make the [time tools](page:stopwatch-laps-and-countdown) useful in a working setup: a stopwatch with laps, a countdown with presets and a day count for dates ahead are all drawn in the current face's style. Each tool feels like part of the clock rather than a separate app."
+                ]
+            },
+            {
+                "eyebrow": "05 · The small details",
+                "h2": "A setup that stays out of the way",
+                "paragraphs": [
+                    "Because PX Clock asks for no account and includes no advertising or tracking, leaving it open on a desk does not turn the phone into a stream of prompts. Face choices, settings and tool data stay on the device; the [privacy approach](page:clock-app-without-account-or-ads) is deliberately quiet.",
+                    "Start with one face and one place: a desk, a kitchen counter or a shelf. Once the phone has a job as a clock, the screen stops being a place you check and becomes something you simply glance at. For more ways to arrange the same face across the system, see the [widget guide](page:home-screen-clock-widget-guide)."
+                ],
+                "bullets": [
+                    "Place the phone where the digits face you at a natural reading distance.",
+                    "Use the always-bright switch only in the spots where you want the clock to stay on.",
+                    "Switch faces until the time is legible without focusing on it.",
+                    "Keep the phone connected to power when it runs as an all-day desk clock."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Can I use my iPhone as a desk clock without a stand?",
+                "a": "Yes. PX Clock fills the screen in portrait or landscape, so you can lean the phone against a small object or lay it on a desk. A stand simply makes the viewing angle more comfortable."
+            },
+            {
+                "q": "Will the clock stay on while it is on the desk?",
+                "a": "The always-bright setting keeps the screen awake while PX Clock is open. Since the display is lit, keep the phone connected to power for long desk sessions."
+            },
+            {
+                "q": "Do I need an account to set up the desk clock?",
+                "a": "No. Face choices and settings are stored on the device, and the app has no account, advertising or analytics."
+            },
+            {
+                "q": "Can the desk clock also show a countdown?",
+                "a": "Yes. The tools built into the face include a stopwatch, a countdown with presets and a day count, all styled to match the current face."
+            }
+        ],
+        "related": [
+            "full-screen-clock",
+            "clock-faces",
+            "standby-nightstand-clock-setup",
+            "19-clock-faces-explained"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Desk clock",
+            "title": "Let the desk have a clock.",
+            "text": "Download PX Clock, choose a face and leave the phone where time belongs."
+        }
+    },
+    "19-clock-faces-explained": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Faces",
+        "title": "19 Clock Faces Explained: Digits, Analog, Flip and More | PX Clock",
+        "description": "A guide to all nineteen PX Clock faces in six groups: digits, analog, playful, novelty, flip and festive, and how to choose one for each room.",
+        "keywords": "19 clock faces, flip clock face, analog clock face, digital clock themes, PX Clock faces",
+        "h1": "Nineteen faces,\nsix different moods.",
+        "lede": "A clock face is more than a skin. Here is how the nineteen designs in PX Clock are grouped and how to pick one that suits the space it lives in.",
+        "card_title": "A field guide to all nineteen faces",
+        "card_text": "Digits, analog, playful, novelty, flip and festive, one tap apart.",
+        "hero_screen": "skeuomorph",
+        "hero_alt": "PX Clock showing a skeuomorphic analog clock face filling the iPhone display.",
+        "key_points": [
+            "Nineteen faces are organised into six groups: digits, analog, playful, novelty, flip and festive.",
+            "The face sheet shows which faces are in use and which are still locked.",
+            "The default face is free; PX Clock Pro unlocks the full collection.",
+            "Faces recompose for landscape as well as portrait."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The catalogue",
+                "h2": "Six groups, nineteen designs",
+                "paragraphs": [
+                    "The [clock face catalogue](page:clock-faces) is arranged by character rather than by number. Digits and analog cover the practical end, with clear numerals and dials meant to be read at a glance. Playful, novelty, flip and festive give you objects with more personality: a scoreboard, a cute character, a split-flap display or a seasonal scene.",
+                    "Grouping matters when you are choosing a face for a specific place. A bedside table usually wants the calm of the digits or analog group, while a kitchen counter or a desk can carry something with more texture. All nineteen are composed for the [full screen](page:full-screen-clock), with controls folded into the design."
+                ]
+            },
+            {
+                "eyebrow": "02 · Digits and analog",
+                "h2": "The faces you will live with longest",
+                "paragraphs": [
+                    "Digital faces are the most legible option when the phone sits a little further away. Large numerals with a steady rhythm make them a natural choice for a work desk, a shelf or a hallway table where you mostly want the time and nothing else.",
+                    "Analog faces bring a different feel: the hands give you a sense of the hour passing rather than just a number changing. Both families work in portrait and landscape, which makes them easy to move between a desk and a [nightstand setup](page:standby-nightstand-clock-setup)."
+                ]
+            },
+            {
+                "eyebrow": "03 · Flip and novelty",
+                "h2": "When the clock should feel like an object",
+                "paragraphs": [
+                    "The flip group is the most distinctive part of the collection. A [flip-card face](page:flip-card-clock-design) turns the screen into a mechanical board with hour, minute and second cards, which is why it suits a desk or a kitchen counter where the phone can sit like a small appliance.",
+                    "Novelty and playful faces go further in the same direction: a scoreboard, a character or a themed scene. They are less about minimal legibility and more about giving the phone a visible purpose, so the screen feels intentional rather than switched on."
+                ]
+            },
+            {
+                "eyebrow": "04 · Free and locked",
+                "h2": "How unlocking works",
+                "paragraphs": [
+                    "The face sheet shows clearly which design is active and which faces are still locked, so there is no guessing about what is included. The default face is free to use; PX Clock Pro unlocks the rest of the nineteen designs along with the wider collection of tools and widget options.",
+                    "If a face still appears locked after a purchase, the [support guide](page:clock-app-without-account-or-ads) explains how to restore the Pro purchase. Settings and face choices stay on the device, and no account is needed to keep them."
+                ],
+                "bullets": [
+                    "Start with the default face to try the full-screen layout.",
+                    "Use the face sheet to preview locked designs before deciding on Pro.",
+                    "Match the face family to the room: quiet for a bedroom, tactile for a desk.",
+                    "Rotate faces by time of day if you like a different look in the evening."
+                ]
+            },
+            {
+                "eyebrow": "05 · Beyond the app",
+                "h2": "Taking a face to the Home Screen",
+                "paragraphs": [
+                    "A face does not have to stay inside the app. PX Clock carries the same visual language into [Home Screen and lock screen widgets](page:home-screen-clock-widget-guide), so the clock you chose can follow you across the phone with a 24-hour option and a clear background for aligning to wallpaper.",
+                    "Between the nineteen faces, the widgets and the built-in tools, the collection is designed to let one clock serve several roles without installing a different app for each surface."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "How many clock faces are included in PX Clock?",
+                "a": "There are nineteen faces in six groups: digits, analog, playful, novelty, flip and festive. The default face is free and PX Clock Pro unlocks the full set."
+            },
+            {
+                "q": "Can I see a locked face before unlocking it?",
+                "a": "Yes. The face sheet shows what is in use and what is still locked so you can compare the designs before deciding."
+            },
+            {
+                "q": "Do the faces work in landscape?",
+                "a": "Yes. Faces recompose for landscape rather than stretching a portrait layout, which makes them suitable for a sideways nightstand or an iPad."
+            },
+            {
+                "q": "Will more faces be added?",
+                "a": "New faces may be added over time through app updates. The current collection of nineteen is described on the clock faces page."
+            }
+        ],
+        "related": [
+            "clock-faces",
+            "full-screen-clock",
+            "flip-card-clock-design",
+            "home-screen-clock-widget-guide"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Faces",
+            "title": "Find the face that fits the room.",
+            "text": "Download PX Clock and browse nineteen designs, one tap apart."
+        }
+    },
+    "home-screen-clock-widget-guide": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Widgets",
+        "title": "Home Screen Clock Widgets: Sizes, 24-Hour Time and Clear Background",
+        "description": "How to place PX Clock widgets on the Home Screen and lock screen, choose 24-hour time and use a clear background aligned to your wallpaper.",
+        "keywords": "iPhone clock widget, Home Screen clock widget, 24-hour clock widget, transparent clock widget, lock screen clock",
+        "h1": "The same clock,\nright on the Home Screen.",
+        "lede": "A full-screen face is wonderful when the phone is on the desk. Widgets carry that same look into the places you actually tap every day.",
+        "card_title": "Clock widgets that match the face you chose",
+        "card_text": "Sizes, 24-hour time, clear background and lock screen layouts.",
+        "hero_screen": "daily",
+        "hero_alt": "PX Clock daily face shown on iPhone, illustrating the same clock language used for widgets.",
+        "key_points": [
+            "Clock widgets come in small, medium and large sizes depending on the style.",
+            "A 24-hour option, a clear background and vertical or horizontal alignment are available.",
+            "Lock screen widgets appear in circular, rectangular and inline forms.",
+            "In StandBy and CarPlay, widgets switch to a large-time layout."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The sizes",
+                "h2": "Choose a size that fits the page",
+                "paragraphs": [
+                    "The [clock widget collection](page:clock-widgets) offers small, medium and large layouts, with the exact sizes depending on the style you pick. A small widget is enough when the time is one piece of information among many; a medium or large one becomes the visual anchor of a page.",
+                    "Think about where your thumb lands and where the digits sit. A widget that is too large for the space turns the Home Screen into a clock page, which is fine if that is what you want and distracting if it is not."
+                ]
+            },
+            {
+                "eyebrow": "02 · The details",
+                "h2": "24-hour time, clear background and alignment",
+                "paragraphs": [
+                    "The 24-hour option is a small setting with a big effect on readability for anyone who prefers 13:00 over 1:00 PM. A clear background lets the wallpaper show through the widget, and vertical or horizontal alignment helps the digits line up with shapes in the wallpaper instead of floating at random.",
+                    "Seconds are not shown in the widget in the same way they are on the [full-screen face](page:full-screen-clock). That is by design: a Home Screen glance usually needs the hour and minute, while the full screen is where the second-by-second detail lives."
+                ]
+            },
+            {
+                "eyebrow": "03 · Lock screen",
+                "h2": "A small clock before you unlock",
+                "paragraphs": [
+                    "Lock screen widgets come in circular, rectangular and inline forms, so the time can sit alongside the date and notifications without taking over the display. They use the same face language as the app, which keeps the phone feeling consistent from lock screen to Home Screen to desk clock.",
+                    "If you prefer to see the time immediately on waking the phone, a lock screen widget is often enough on its own. If you want the phone to stay open as a clock on a table, pair it with the [full-screen setup](page:iphone-full-screen-desk-clock)."
+                ]
+            },
+            {
+                "eyebrow": "04 · StandBy and CarPlay",
+                "h2": "One widget, several orientations",
+                "paragraphs": [
+                    "In StandBy and CarPlay, PX Clock widgets switch to a black, large-time layout. The numbers grow to suit a wider view, which is what you want when the phone is turned sideways on a nightstand or mounted in a car.",
+                    "This is why the same widget can behave differently in different contexts without any extra configuration. For the full sideways setup, including the always-bright switch and separate sound controls, see the [StandBy nightstand guide](page:standby-nightstand-clock-setup)."
+                ],
+                "bullets": [
+                    "Match widget size to the amount of free space on the Home Screen page.",
+                    "Turn on 24-hour time if that is how you already read the clock.",
+                    "Use the clear background and alignment options to line the digits up with the wallpaper.",
+                    "Try a lock screen widget for quick glances without opening the app."
+                ]
+            },
+            {
+                "eyebrow": "05 · Pro and availability",
+                "h2": "What is included",
+                "paragraphs": [
+                    "Widgets are part of the wider PX Clock feature set alongside the nineteen faces and the time tools. The [face catalogue](page:19-clock-faces-explained) explains which designs are free and which unlock with Pro, and the support page covers adding widgets when iOS does not show one immediately.",
+                    "Once placed, the widget needs no account and sends no usage data. It simply shows the time in the style you already chose."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "How do I add a PX Clock widget to the Home Screen?",
+                "a": "Long-press the Home Screen, enter edit mode, choose Add Widget, find PX Clock and pick a size. If a widget does not appear, check that the app is installed and restart the Home Screen edit mode."
+            },
+            {
+                "q": "Why does the widget not show seconds?",
+                "a": "Widgets focus on the hour and minute for quick glances. Seconds appear on the full-screen clock face inside the app."
+            },
+            {
+                "q": "Can I use a transparent clock widget?",
+                "a": "Yes. A clear background option lets the wallpaper show through, with vertical or horizontal alignment to help the digits sit neatly against the image."
+            },
+            {
+                "q": "Do widgets support 24-hour time?",
+                "a": "Yes. The 24-hour option can be turned on in the widget settings."
+            }
+        ],
+        "related": [
+            "clock-widgets",
+            "full-screen-clock",
+            "standby-nightstand-clock-setup",
+            "19-clock-faces-explained"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Widgets",
+            "title": "Put the clock where you look.",
+            "text": "Download PX Clock and bring your chosen face to the Home Screen and lock screen."
+        }
+    },
+    "standby-nightstand-clock-setup": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Nightstand",
+        "title": "StandBy and Nightstand Clock Setup for iPhone | PX Clock",
+        "description": "Set up an iPhone sideways as a nightstand clock with PX Clock: landscape faces, large-time StandBy widgets, always-bright screen and separate sound controls.",
+        "keywords": "iPhone nightstand clock, StandBy clock, landscape clock app, bedside iPhone clock, PX Clock StandBy",
+        "h1": "A nightstand clock\nthat turns sideways.",
+        "lede": "Turn the phone on its side, choose a landscape face and let PX Clock recompose the layout instead of stretching a portrait clock across the screen.",
+        "card_title": "Landscape faces and a wide StandBy layout",
+        "card_text": "Recomposed for the nightstand, with independent screen, sound and haptic switches.",
+        "hero_screen": "digital-a",
+        "hero_alt": "PX Clock digital face shown in full screen on iPhone, suited to a sideways nightstand layout.",
+        "key_points": [
+            "Faces recompose for landscape instead of stretching a portrait layout.",
+            "Widgets switch to a black, large-time layout in StandBy and CarPlay.",
+            "Always-bright screen, 24-hour time, sound and haptics are separate switches.",
+            "The screen stays on only as long as you keep the clock running and powered."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · Sideways",
+                "h2": "Why landscape needs its own layout",
+                "paragraphs": [
+                    "A clock turned on its side is not just a tall screen rotated. Digits that look balanced in portrait can look cramped or oddly spaced when stretched across a wide display. PX Clock [recomposes each face for landscape](page:full-screen-clock), keeping the time as the subject and the controls tucked into the edges.",
+                    "That matters on a nightstand, where you often read the time half awake from an angle. A wide layout places the hours where your eyes naturally land and leaves the rest of the screen quiet."
+                ]
+            },
+            {
+                "eyebrow": "02 · StandBy",
+                "h2": "Using StandBy with PX Clock widgets",
+                "paragraphs": [
+                    "When the iPhone is sideways on a charger, iOS StandBy offers a different canvas. PX Clock [widgets switch to a black, large-time layout](page:clock-widgets) there, so the numbers carry the screen without a bright wall of colour next to the bed.",
+                    "StandBy itself is an iOS feature, not a second app inside PX Clock. You choose PX Clock as the widget source, and the app supplies the face styling and large-time arrangement."
+                ]
+            },
+            {
+                "eyebrow": "03 · The switches",
+                "h2": "Screen, time format, sound and haptics",
+                "paragraphs": [
+                    "Bedside preferences are personal. PX Clock keeps always-bright screen, 24-hour time, sound and haptics as separate switches so you can have a lit clock with no ticking, or a quiet face with a haptic cue. Nothing is bundled into one 'night mode' that forces choices on you.",
+                    "For a bedside setup, using 24-hour time and turning sound off is a common starting point; the always-bright setting depends on whether you want the display to stay awake through the night. Because a lit display uses power, keep the phone on a charger when it sits beside the bed."
+                ],
+                "bullets": [
+                    "Turn the phone sideways on a stand or charger for the landscape layout.",
+                    "Pick a face from the digits or analog groups for calm, quick reading.",
+                    "Set 24-hour time and sound independently of the always-bright switch.",
+                    "Keep the phone connected to power for overnight use."
+                ]
+            },
+            {
+                "eyebrow": "04 · Choosing a face",
+                "h2": "Calm faces for a dark room",
+                "paragraphs": [
+                    "Not every face suits a nightstand. The [nineteen-face catalogue](page:clock-faces) includes digits, analog, playful, novelty, flip and festive designs; the practical groups are usually the easiest to live with beside a bed, while novelty faces fit better on a desk or shelf.",
+                    "You can also lower the display brightness through iOS display settings if you want a dimmer screen. PX Clock controls whether the clock stays awake; iOS controls overall screen brightness."
+                ]
+            },
+            {
+                "eyebrow": "05 · Beyond the bed",
+                "h2": "The same setup on an iPad",
+                "paragraphs": [
+                    "The landscape treatment carries over to a larger screen. If you have an older iPad, the [iPad clock setup](page:old-ipad-as-a-clock) shows how the same faces turn a tablet into a bedside or kitchen clock with an even wider canvas.",
+                    "Whether it is a phone on a nightstand or an iPad on a shelf, the goal is the same: a clock that looks like a clock, with controls that stay out of the way."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Is PX Clock the same as iOS StandBy?",
+                "a": "No. StandBy is an iOS feature for a sideways phone on a charger. PX Clock supplies full-screen landscape faces and widgets that appear inside StandBy, including a large-time layout."
+            },
+            {
+                "q": "Will the clock drain the battery overnight?",
+                "a": "A screen kept awake uses power, so plan to keep the phone connected to a charger when it runs as a nightstand clock. The app makes no specific battery-life guarantee."
+            },
+            {
+                "q": "Can I dim the clock at night?",
+                "a": "Overall display brightness is controlled by iOS settings. In PX Clock, always-bright screen, sound, haptics and 24-hour time are separate switches you can adjust."
+            },
+            {
+                "q": "Do landscape faces work on iPad?",
+                "a": "Yes. Faces recompose for wide displays, which makes an iPad a natural fit for a bedside or kitchen clock."
+            }
+        ],
+        "related": [
+            "standby-clock",
+            "clock-widgets",
+            "full-screen-clock",
+            "old-ipad-as-a-clock"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Nightstand",
+            "title": "Turn it sideways and let it be a clock.",
+            "text": "Download PX Clock and choose a landscape face for the nightstand."
+        }
+    },
+    "old-ipad-as-a-clock": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "5 min read",
+        "eyebrow": "Vlog · iPad",
+        "title": "Turn an Old iPad Into a Wall or Desk Clock | PX Clock",
+        "description": "An older iPad can become a wide, always-visible clock with PX Clock: landscape faces, widgets, a quiet desk setup and no account required.",
+        "keywords": "iPad as a clock, old iPad desk clock, iPad wall clock, tablet clock app, PX Clock iPad",
+        "h1": "Give an older iPad\none simple job.",
+        "lede": "A tablet that is too slow for daily apps can still be sharp enough to show the time. PX Clock turns that wide screen into a calm desk or wall clock.",
+        "card_title": "An iPad that earns its place as a clock",
+        "card_text": "Wide landscape faces, an awake screen and controls built into the face.",
+        "hero_screen": "sunshine",
+        "hero_alt": "PX Clock sunshine face shown in full screen, illustrating a wide face on iPad.",
+        "key_points": [
+            "PX Clock supports iPadOS as well as iOS.",
+            "Faces recompose for landscape instead of stretching a small phone layout.",
+            "Always-bright screen and built-in face controls keep the setup simple.",
+            "No account, advertising or tracking is needed."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · Second life",
+                "h2": "Why an old iPad still works as a clock",
+                "paragraphs": [
+                    "Tablets age unevenly. An iPad may struggle with modern apps and still have a perfectly good display for showing the time. Giving it one steady job avoids the clutter of a Home Screen full of icons that no longer get used.",
+                    "PX Clock runs on iPadOS and treats the wide screen as a canvas rather than an afterthought. The [full-screen clock](page:full-screen-clock) puts the time edge to edge, with controls folded into the face so the tablet looks like a purpose-built clock."
+                ]
+            },
+            {
+                "eyebrow": "02 · Landscape",
+                "h2": "A face drawn for the wide screen",
+                "paragraphs": [
+                    "On a tablet turned sideways, a stretched phone layout would look awkward. PX Clock's faces recompose for landscape, keeping the proportions of the digits and the placement of the controls appropriate for a wider view. The [nightstand and StandBy guide](page:standby-nightstand-clock-setup) describes the same landscape behaviour on a smaller screen.",
+                    "Choose from [nineteen faces in six groups](page:clock-faces) to match the room: a clean digital face for a kitchen counter, an analog dial for a shelf, or a flip-card face if you want the tablet to feel like a mechanical object."
+                ]
+            },
+            {
+                "eyebrow": "03 · Placement",
+                "h2": "Desk, shelf or wall",
+                "paragraphs": [
+                    "Because the iPad is larger than a phone, it can sit further back and still be legible. A kitchen counter, a bookshelf or a desk corner all work well; with a suitable mount it can live on a wall where a power outlet is nearby.",
+                    "Turn on the always-bright setting so the screen stays awake while the clock is open, and keep the tablet connected to power for all-day use. Sound and haptics are separate switches, so a wall clock in a hallway can stay completely silent."
+                ],
+                "bullets": [
+                    "Place the iPad landscape where the face is visible without blocking it with other objects.",
+                    "Use the always-bright setting and keep the tablet plugged in for continuous display.",
+                    "Turn sound off if the clock sits in a bedroom or hallway.",
+                    "Pick a face from the digits or analog group for long-term readability."
+                ]
+            },
+            {
+                "eyebrow": "04 · Tools",
+                "h2": "More than the time",
+                "paragraphs": [
+                    "A tablet clock on a kitchen counter or work table can also be useful. The [time tools](page:stopwatch-laps-and-countdown) inside PX Clock include a stopwatch with laps, a countdown with presets and a day count, each drawn in the current face's style.",
+                    "That means the same iPad can show the time, time a recipe or count down to a date without switching to another app or crowding the screen with shortcuts."
+                ]
+            },
+            {
+                "eyebrow": "05 · Privacy",
+                "h2": "No account for a shared screen",
+                "paragraphs": [
+                    "A clock in a shared room is a different kind of device from a personal phone. PX Clock asks for no account, carries no advertising and does not track usage, so an iPad left on the kitchen counter stays a clock rather than a profile.",
+                    "Face choices and settings stay on the device. If you also use an iPhone, the [widget guide](page:home-screen-clock-widget-guide) shows how to keep a matching look across both screens."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Does PX Clock work on iPad?",
+                "a": "Yes. PX Clock supports iOS and iPadOS, and its faces recompose for landscape displays."
+            },
+            {
+                "q": "Will an older iPad run PX Clock?",
+                "a": "PX Clock is a clock and time-tool app rather than a heavy media workload, so an older iPad with a working display can still serve as a desk or wall clock. Check the App Store for current system requirements."
+            },
+            {
+                "q": "Can the iPad screen stay on all day?",
+                "a": "The always-bright setting keeps the screen awake while the clock is open. Keep the iPad connected to power when you want it to stay on continuously."
+            },
+            {
+                "q": "Can I use widgets on the iPad Home Screen?",
+                "a": "Yes. PX Clock offers clock widgets in several sizes, with a 24-hour option and a clear background."
+            }
+        ],
+        "related": [
+            "full-screen-clock",
+            "standby-clock",
+            "clock-faces",
+            "standby-nightstand-clock-setup"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · iPad",
+            "title": "One screen, one quiet job.",
+            "text": "Download PX Clock and turn an iPad into the clock for the room."
+        }
+    },
+    "stopwatch-laps-and-countdown": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Time tools",
+        "title": "Stopwatch, Laps and Countdown Without Leaving the Clock | PX Clock",
+        "description": "Use the stopwatch with laps and split times, and a countdown with presets and pause, drawn in the same face style as your PX Clock.",
+        "keywords": "iPhone stopwatch with laps, countdown timer app, split time stopwatch, clock with timer, PX Clock tools",
+        "h1": "Time things without\nleaving the clock.",
+        "lede": "A clock that only tells the time is half a tool. PX Clock builds a stopwatch and a countdown into the face you already use.",
+        "card_title": "A stopwatch and countdown in the face's own style",
+        "card_text": "Laps, split times, presets and pause, without opening another app.",
+        "hero_screen": "kitty",
+        "hero_alt": "PX Clock playful kitty face filling the iPhone screen, with tools accessible from the face.",
+        "key_points": [
+            "The stopwatch records laps and split times and marks the fastest and slowest lap.",
+            "The countdown offers minute presets, a custom duration, pause and resume.",
+            "Both tools are drawn in the style of the current clock face.",
+            "The tools live inside the clock, not in a separate utility screen."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · One surface",
+                "h2": "Why timing belongs next to the clock",
+                "paragraphs": [
+                    "Timing tasks usually interrupt whatever you are looking at. You open a separate utility app, find the right tab, and then switch back. PX Clock puts the [time tools](page:time-tools) inside the clock itself, so the display stays on one surface while you time something.",
+                    "Because the tools share the current face's visual language, a stopwatch on a flip-card face looks at home next to the hour and minute cards instead of feeling like a different app pasted on top."
+                ]
+            },
+            {
+                "eyebrow": "02 · Stopwatch",
+                "h2": "Laps, splits and the fastest round",
+                "paragraphs": [
+                    "The stopwatch records laps and split times, which is what makes it useful beyond a single elapsed number. If you are timing repeats, a run or a kitchen task, each lap gives you a separate line to compare rather than a running total you have to remember.",
+                    "Fastest and slowest lap marking turns the list into something readable at a glance. You can see the outlier without doing arithmetic, which is especially handy when the phone is propped up on a desk or counter."
+                ]
+            },
+            {
+                "eyebrow": "03 · Countdown",
+                "h2": "Presets for the common spans, custom for the rest",
+                "paragraphs": [
+                    "The countdown covers everyday durations with minute presets, and lets you set a custom duration when a preset does not fit. Pause and resume are straightforward, so an interrupted timer does not have to be restarted from zero.",
+                    "On a desk, the countdown sits in the same [full-screen clock](page:full-screen-clock) you already leave running. It is a calmer alternative to a notification-heavy timer app when the phone is acting as a visible clock."
+                ]
+            },
+            {
+                "eyebrow": "04 · The face connection",
+                "h2": "Changing the face changes the mood, not the tools",
+                "paragraphs": [
+                    "All nineteen designs in the [face catalogue](page:clock-faces) share the same underlying tools. Switching from a digital face to an analog or flip face changes how the stopwatch and countdown are drawn, not what they can do.",
+                    "That consistency is useful if the clock moves between rooms: a playful face on the desk and a quiet analog one on the nightstand still give you the same timing controls."
+                ],
+                "bullets": [
+                    "Use laps to compare repeats rather than watching one running total.",
+                    "Check the fastest and slowest lap markers to spot an outlier quickly.",
+                    "Use presets for routine timers and a custom duration for everything else.",
+                    "Pause instead of restarting when a timer is interrupted."
+                ]
+            },
+            {
+                "eyebrow": "05 · Dates ahead",
+                "h2": "When the span is days, not minutes",
+                "paragraphs": [
+                    "A countdown is for minutes and hours. For something weeks away, the [day count](page:day-count-repeating-reminders) in PX Clock is the better fit: it counts the days to a future date and can carry repeating reminders if you enable notifications.",
+                    "Together, the three tools cover immediate timing, a short span and a longer horizon while the clock stays on the screen."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Does the PX Clock stopwatch record laps?",
+                "a": "Yes. It records laps and split times and marks the fastest and slowest lap so you can compare rounds without keeping notes."
+            },
+            {
+                "q": "Can I set a custom countdown duration?",
+                "a": "Yes. The countdown includes minute presets as well as a custom duration, with pause and resume."
+            },
+            {
+                "q": "Do the tools work with every clock face?",
+                "a": "Yes. The stopwatch, countdown and day count are drawn in the style of whichever of the nineteen faces is in use."
+            },
+            {
+                "q": "Can the stopwatch run while the clock is on the desk?",
+                "a": "Yes. The tools live inside the full-screen clock, so you can leave the phone visible while a stopwatch or countdown runs."
+            }
+        ],
+        "related": [
+            "time-tools",
+            "clock-faces",
+            "day-count-repeating-reminders",
+            "iphone-full-screen-desk-clock"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Time tools",
+            "title": "Keep time and timer together.",
+            "text": "Download PX Clock and use the stopwatch and countdown built into the face."
+        }
+    },
+    "day-count-repeating-reminders": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "5 min read",
+        "eyebrow": "Vlog · Dates",
+        "title": "Counting Down to a Date With Repeating Reminders | PX Clock",
+        "description": "Use the day count in PX Clock to follow dates ahead, set repeating reminders and keep the countdown in the style of your clock face.",
+        "keywords": "day count app iPhone, countdown to date, days until reminder, recurring date reminder, PX Clock",
+        "h1": "Some dates are worth\nseeing every day.",
+        "lede": "A minutes countdown is for cooking and breaks. For the things weeks or months away, PX Clock offers a day count that sits quietly on the same clock.",
+        "card_title": "A day count for the dates ahead",
+        "card_text": "Track upcoming dates with repeating reminders in the face's own style.",
+        "hero_screen": "childlike",
+        "hero_alt": "PX Clock childlike face in full screen, showing the playful styling shared with the day count tool.",
+        "key_points": [
+            "The day count tracks dates in the future rather than minutes and hours.",
+            "Repeating reminders can be set for the dates that come around again.",
+            "Reminders require notification permission from iOS.",
+            "The count is drawn in the current clock face's style."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · Longer spans",
+                "h2": "A different tool from a countdown",
+                "paragraphs": [
+                    "A countdown timer is built for a span you can watch finish: ten minutes of tea, twenty minutes of focused work. A date weeks away needs a different unit. The [day count tool](page:time-tools) counts the days remaining so the number stays meaningful across a long stretch.",
+                    "Because it lives inside the same clock as the [stopwatch and countdown](page:stopwatch-laps-and-countdown), you do not have to keep a separate date widget or a sticky note on the desk to remember what is coming."
+                ]
+            },
+            {
+                "eyebrow": "02 · Reminders",
+                "h2": "Repeating reminders for dates that return",
+                "paragraphs": [
+                    "Some dates are one-offs; others come back every year or every month. Repeating reminders let you set the notice once instead of recreating the count each time it passes. iOS asks for notification permission before reminders can be delivered, and you can change that permission later in system settings.",
+                    "If you prefer a completely silent clock, you can keep the day count visible on the [full screen](page:full-screen-clock) with notifications turned off. The count still works as a quiet visual cue."
+                ]
+            },
+            {
+                "eyebrow": "03 · The visual",
+                "h2": "A date that fits the rest of the screen",
+                "paragraphs": [
+                    "Like the other tools, the day count is drawn in the style of the active face. On a flip-card face it reads like part of the board; on a clean digital face it stays minimal and unobtrusive.",
+                    "With [nineteen faces to choose from](page:clock-faces), it is easy to find a look that makes the date feel like a small part of the room rather than a bright alert."
+                ]
+            },
+            {
+                "eyebrow": "04 · Everyday uses",
+                "h2": "What people count",
+                "paragraphs": [
+                    "Holidays, birthdays, anniversaries, a move, a trip or a deadline: the common thread is that the date matters over weeks rather than minutes. Keeping it next to the time on a desk clock turns an abstract calendar entry into a small daily reminder.",
+                    "On a shared kitchen iPad, the same setup works as a household clock; the [iPad guide](page:old-ipad-as-a-clock) shows how the wide layout handles both the time and the tools."
+                ],
+                "bullets": [
+                    "Use the day count for dates more than a day or two away.",
+                    "Enable repeating reminders only for dates that genuinely recur.",
+                    "Allow notifications in iOS if you want reminders to arrive automatically.",
+                    "Keep notifications off if you want the date to be a silent visual cue."
+                ]
+            },
+            {
+                "eyebrow": "05 · Privacy",
+                "h2": "Dates stay on the device",
+                "paragraphs": [
+                    "The dates and settings you enter are stored locally. PX Clock has no account, no advertising and no analytics, so a personal date on a desk clock is not tied to a profile.",
+                    "For the full picture of how settings are handled, see the [no-account privacy approach](page:clock-app-without-account-or-ads)."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "What is the difference between the countdown and the day count?",
+                "a": "A countdown measures minutes and hours with presets and pause. The day count counts the days to a future date and supports repeating reminders."
+            },
+            {
+                "q": "Do day count reminders need notification permission?",
+                "a": "Yes. iOS requires notification permission before repeating reminders can be delivered. You can grant or revoke it in system settings."
+            },
+            {
+                "q": "Can I use the day count without notifications?",
+                "a": "Yes. The remaining days are visible on the clock face itself, so it works as a quiet visual count without any alerts."
+            },
+            {
+                "q": "Are the dates synced to an account?",
+                "a": "No. Dates and settings are stored on the device; PX Clock does not require an account."
+            }
+        ],
+        "related": [
+            "time-tools",
+            "stopwatch-laps-and-countdown",
+            "full-screen-clock",
+            "old-ipad-as-a-clock"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Day count",
+            "title": "Keep the date in sight.",
+            "text": "Download PX Clock and follow the days ahead from your desk clock."
+        }
+    },
+    "flip-card-clock-design": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Design",
+        "title": "Why a Flip-Card Clock Face Still Works on iPhone | PX Clock",
+        "description": "The appeal of split-flap flip-card clocks on a phone screen, how PX Clock draws them full screen and where they fit in a room.",
+        "keywords": "flip clock iPhone, split flap clock app, flip card clock face, retro desk clock, PX Clock",
+        "h1": "The flip card was\nmade to be looked at.",
+        "lede": "A split-flap board turns time into something physical. PX Clock keeps that feeling without asking you to give up a modern phone.",
+        "card_title": "Flip cards on a glass screen",
+        "card_text": "Why a mechanical look still makes sense for a phone that sits on the desk.",
+        "hero_screen": "default",
+        "hero_alt": "PX Clock default flip-card face with hour, minute and second cards and controls built into the bottom of the face.",
+        "key_points": [
+            "Flip-card faces present hour, minute and second as separate cards.",
+            "The design borrows from split-flap boards rather than from a plain digital readout.",
+            "Controls for face, sound, tools and setup sit inside the face.",
+            "The same visual language extends to widgets and time tools."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The object",
+                "h2": "Why split-flap boards feel different",
+                "paragraphs": [
+                    "A digital readout shows a number. A split-flap board shows a mechanism: separate cards for hours, minutes and seconds, each with a visible edge and a sense of weight. That small bit of physicality is why the design has survived in stations, kitchens and offices long after LED displays became cheap.",
+                    "On a phone, that character solves a different problem. It gives the screen a clear identity as a clock rather than a surface waiting for a notification, which is exactly what you want from a [full-screen desk clock](page:iphone-full-screen-desk-clock)."
+                ]
+            },
+            {
+                "eyebrow": "02 · The layout",
+                "h2": "Separate cards, steady rhythm",
+                "paragraphs": [
+                    "PX Clock's flip group draws hour, minute and second as distinct cards, with the controls folded into the face instead of hovering in a toolbar. The second card gives the display a gentle pulse that makes the clock feel alive without adding sound or motion effects that compete for attention.",
+                    "Because the [nineteen faces](page:clock-faces) are organised in six groups, the flip designs sit alongside digits, analog, playful, novelty and festive options. You can move from a flip board to a plain digital face in one tap when the room calls for something quieter."
+                ]
+            },
+            {
+                "eyebrow": "03 · The controls",
+                "h2": "Built into the material",
+                "paragraphs": [
+                    "The most convincing part of a themed clock is not the drawing but the behaviour. In PX Clock, face, sound, tools and setup controls are integrated into the face itself, so the flip board remains the subject even when you change a setting.",
+                    "That design choice also keeps the [time tools](page:stopwatch-laps-and-countdown) consistent: a stopwatch or countdown on a flip face inherits the same card-like presentation instead of breaking the illusion."
+                ]
+            },
+            {
+                "eyebrow": "04 · Where it fits",
+                "h2": "Desk, kitchen and shelf",
+                "paragraphs": [
+                    "A flip-card face is at its best where the phone can sit like a small object: a work desk, a kitchen counter or an open shelf. The cards are large enough to read at a glance, and the mechanics give the eye something to rest on between glances.",
+                    "In a bedroom, a simpler digits or analog face may be calmer. For a sideways phone, the [StandBy and nightstand guide](page:standby-nightstand-clock-setup) explains how faces recompose for landscape."
+                ],
+                "bullets": [
+                    "Choose a flip face when the phone sits visibly on a desk or counter.",
+                    "Use the always-bright switch so the cards stay visible while the clock is open.",
+                    "Try a quieter digits or analog face for a bedroom.",
+                    "Match widgets to the same face so the flip look follows you to the Home Screen."
+                ]
+            },
+            {
+                "eyebrow": "05 · Across screens",
+                "h2": "From the app to the widget",
+                "paragraphs": [
+                    "The flip-card look is not limited to the full-screen app. PX Clock's [clock widgets](page:clock-widgets) carry the same face language to the [Home Screen and lock screen](page:home-screen-clock-widget-guide), with a 24-hour option and a clear background that aligns to the wallpaper.",
+                    "It is a small design thread that ties the whole app together: one chosen face, expressed consistently whether the phone is in your hand, on the Home Screen or standing on a desk."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Does the flip-card face show seconds?",
+                "a": "Yes. The default flip-card face shows hour, minute and second cards. Widgets focus on the hour and minute for quick glances."
+            },
+            {
+                "q": "Is the flip-card face free?",
+                "a": "The default face is free. The face sheet shows which designs are included and which unlock with PX Clock Pro."
+            },
+            {
+                "q": "Does a flip face work in landscape?",
+                "a": "Yes. Faces recompose for landscape rather than stretching the portrait layout."
+            },
+            {
+                "q": "Are the controls visible on the flip-card face?",
+                "a": "Yes. Face, sound, tools and setup controls are built into the face so they do not compete with the cards."
+            }
+        ],
+        "related": [
+            "clock-faces",
+            "full-screen-clock",
+            "clock-widgets",
+            "19-clock-faces-explained"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Design",
+            "title": "A clock with a little weight.",
+            "text": "Download PX Clock and try a flip-card face on your desk."
+        }
+    },
+    "clock-app-without-account-or-ads": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Privacy",
+        "title": "A Clock App With No Account, No Ads and No Tracking | PX Clock",
+        "description": "How PX Clock keeps face choices, settings, laps, countdowns and reminders on the device, with no account, advertising or analytics.",
+        "keywords": "private clock app iPhone, no account clock app, ad-free clock app, on-device settings, PX Clock privacy",
+        "h1": "A clock should not\nask who you are.",
+        "lede": "PX Clock is designed to be left open on a desk or nightstand. That only works if it stays quiet about data.",
+        "card_title": "A clock that keeps to itself",
+        "card_text": "Settings on the device, no account, no advertising and no analytics.",
+        "hero_screen": "duck",
+        "hero_alt": "PX Clock duck face shown full screen on iPhone, with controls folded into the face.",
+        "key_points": [
+            "No account, sign-in or profile is required to use PX Clock.",
+            "Face choices, settings, laps, countdowns and reminders stay on the device.",
+            "There is no advertising and no analytics tracking.",
+            "Reminders use iOS notifications only if you grant permission."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The principle",
+                "h2": "Why a clock needs less data than an app",
+                "paragraphs": [
+                    "A clock has a simple job: show the time in the style you chose and run a few timing tools. None of that requires a profile, a cloud sync or a stream of advertising. PX Clock takes the view that the less an app collects, the more comfortable it is to leave on a desk all day.",
+                    "This is not a hidden setting you have to hunt for. There is no account to create, no sign-in prompt after an update and no analytics SDK watching which faces you try."
+                ]
+            },
+            {
+                "eyebrow": "02 · On-device",
+                "h2": "What stays on the phone or iPad",
+                "paragraphs": [
+                    "Face selections, always-bright and sound switches, 24-hour time, widget settings, stopwatch laps, countdowns, day counts and reminders are kept locally on the device. The [time tools](page:time-tools) work without sending your dates or laps anywhere.",
+                    "If you restore a Pro purchase, that goes through the App Store's own purchase mechanism. The privacy policy spells out the boundaries in plain language, and the support page explains how to restore a purchase without creating an account in PX Clock."
+                ]
+            },
+            {
+                "eyebrow": "03 · Permissions",
+                "h2": "Notifications only when you ask for them",
+                "paragraphs": [
+                    "The one system permission involved is notifications, and it is only needed if you want [day count reminders](page:day-count-repeating-reminders). iOS asks you directly; you can decline and still use the clock, the widgets and every timing tool with notifications off.",
+                    "Widgets are supplied to iOS using the system widget framework. They display the chosen face style and do not turn the clock into a tracking surface."
+                ]
+            },
+            {
+                "eyebrow": "04 · Shared screens",
+                "h2": "A clock in the kitchen or on a desk",
+                "paragraphs": [
+                    "Privacy matters more when a device is visible to other people. An iPad on a kitchen counter or a phone on a shared desk should not be showing targeted ads or asking for a login to tell the time. With PX Clock, the [iPad wall clock setup](page:old-ipad-as-a-clock) and the [desk clock setup](page:iphone-full-screen-desk-clock) stay as quiet as the object they replace.",
+                    "That is also why there is no social layer, no cloud face library tied to an identity and no prompt to rate the app every time you open it."
+                ],
+                "bullets": [
+                    "Open the app and start from the default face without signing in.",
+                    "Keep all timing tools and date reminders local to the device.",
+                    "Decline notification permission if you only want a silent clock.",
+                    "Read the privacy policy for the exact scope of data handling."
+                ]
+            },
+            {
+                "eyebrow": "05 · The wider picture",
+                "h2": "Quiet by design",
+                "paragraphs": [
+                    "The same restraint applies to the visual design. Controls are folded into the face, the [nineteen clock faces](page:clock-faces) are browsed in one place, and nothing competes with the digits. A calm interface and a calm data policy tend to go together.",
+                    "If you want to see how the same face carries across the system, the [widget guide](page:home-screen-clock-widget-guide) covers the Home Screen and lock screen options."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Do I need an account to use PX Clock?",
+                "a": "No. PX Clock requires no account or sign-in. Face choices, settings and tool data stay on the device."
+            },
+            {
+                "q": "Are there ads or analytics in PX Clock?",
+                "a": "No. The app has no advertising and no analytics tracking."
+            },
+            {
+                "q": "What permissions does PX Clock ask for?",
+                "a": "Notifications are only needed if you want repeating day count reminders, and iOS asks for permission first. You can decline and still use the clock, widgets and tools."
+            },
+            {
+                "q": "Where are the privacy details written down?",
+                "a": "The app's privacy policy page describes how face choices, settings, laps, countdowns and reminders are handled on the device."
+            }
+        ],
+        "related": [
+            "full-screen-clock",
+            "time-tools",
+            "clock-faces",
+            "old-ipad-as-a-clock"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Privacy",
+            "title": "A clock that keeps to itself.",
+            "text": "Download PX Clock on the App Store and leave the screen to the time."
+        }
+    },
+    "always-bright-screen-and-battery": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Screen",
+        "title": "Always-Bright Clock Screen: Power and Overnight Use | PX Clock",
+        "description": "What the always-bright setting in PX Clock does, how it relates to iOS brightness and StandBy, and how to plan power for a desk or nightstand clock.",
+        "keywords": "keep iPhone screen awake clock, always on display clock app, clock screen stays on, iPhone nightstand power, PX Clock",
+        "h1": "Keeping the screen awake,\nwithout surprises.",
+        "lede": "A clock you can read from across the room needs a lit display. Here is how PX Clock handles screen wakefulness and what to plan for power.",
+        "card_title": "Always bright when the clock is open",
+        "card_text": "A separate switch for screen wakefulness, with iOS still in charge of brightness.",
+        "hero_screen": "daily",
+        "hero_alt": "PX Clock daily face on iPhone, showing a clean full-screen layout suitable for a continuously visible desk clock.",
+        "key_points": [
+            "The always-bright setting keeps the screen awake while PX Clock is open.",
+            "It is independent of 24-hour time, sound and haptics.",
+            "Overall screen brightness remains an iOS display setting.",
+            "A continuously lit screen uses power, so keep the device charged when used as a clock."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The setting",
+                "h2": "What always-bright actually does",
+                "paragraphs": [
+                    "Auto-lock is useful in a pocket and unhelpful on a desk. PX Clock's always-bright setting keeps the screen awake while the clock is open, so the face does not fade out after a short interval. It applies to the [full-screen clock](page:full-screen-clock), which is what you leave running on a table or shelf.",
+                    "The setting is a switch rather than a permanent mode. You can turn it on for the desk clock and off again when you carry the phone, without changing anything about the face or the tools."
+                ]
+            },
+            {
+                "eyebrow": "02 · Four separate switches",
+                "h2": "Brightness, time format, sound and haptics",
+                "paragraphs": [
+                    "PX Clock separates the choices that often get bundled together. Always-bright screen, 24-hour time, sound and haptics are independent, so a bedside clock can stay lit and silent, or a desk clock can beep on the hour with the screen asleep.",
+                    "Overall screen brightness is controlled by iOS, not by the app. If you want a dimmer display at night, adjust brightness in iOS display settings; PX Clock decides whether the clock stays awake, while iOS decides how bright the pixels are."
+                ]
+            },
+            {
+                "eyebrow": "03 · StandBy",
+                "h2": "Sideways power and the large-time layout",
+                "paragraphs": [
+                    "When the phone is turned sideways on a charger, iOS StandBy is designed for exactly this kind of always-visible use. PX Clock [widgets switch to a black, large-time layout](page:standby-nightstand-clock-setup) there, which keeps the numbers readable without a pale background glowing beside the bed.",
+                    "Whether you use the full-screen app or a StandBy widget, treat a continuously lit screen as a plugged-in setup rather than an unplugged one."
+                ]
+            },
+            {
+                "eyebrow": "04 · Planning power",
+                "h2": "Practical habits for a desk clock",
+                "paragraphs": [
+                    "A lit display draws power continuously, and the exact runtime depends on the device, brightness, battery condition and settings. PX Clock makes no battery-life guarantee; the practical approach is to keep the phone or iPad connected to power wherever the clock is meant to stay on.",
+                    "A charging cable along the back of a desk or beside a nightstand is usually enough. If you use an [older iPad as a wall clock](page:old-ipad-as-a-clock), place it near an outlet from the start so the setup stays tidy."
+                ],
+                "bullets": [
+                    "Turn on always-bright only where the clock will sit for long stretches.",
+                    "Adjust overall display brightness in iOS settings for a dimmer night screen.",
+                    "Keep sound and haptics off if the clock sits near a bed.",
+                    "Connect the device to power whenever the display stays on continuously."
+                ]
+            },
+            {
+                "eyebrow": "05 · Choosing the face",
+                "h2": "Legibility at lower brightness",
+                "paragraphs": [
+                    "High-contrast faces are easier to read when the screen is dimmed. The digits and analog groups in the [face catalogue](page:clock-faces) are good candidates, while heavily themed designs may be more enjoyable on a bright desk than beside a dark bed.",
+                    "Pair the right face with the right brightness and the phone can sit quietly in the room as a clock, without needing constant attention."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Does the always-bright setting drain the battery?",
+                "a": "A screen kept awake uses power continuously. Exact runtime depends on the device and settings, so keep the phone or iPad connected to power when you want the clock to stay on for long periods."
+            },
+            {
+                "q": "Can I dim the PX Clock screen at night?",
+                "a": "Overall display brightness is an iOS setting. In PX Clock, always-bright screen, 24-hour time, sound and haptics are separate switches."
+            },
+            {
+                "q": "Does always-bright stay on after I leave the app?",
+                "a": "No. The setting keeps the screen awake while PX Clock is open as the clock."
+            },
+            {
+                "q": "Is the StandBy widget dark?",
+                "a": "In StandBy and CarPlay, PX Clock widgets switch to a black, large-time layout."
+            }
+        ],
+        "related": [
+            "standby-clock",
+            "full-screen-clock",
+            "standby-nightstand-clock-setup",
+            "clock-faces"
+        ],
+        "final": {
+            "eyebrow": "PX Clock · Screen",
+            "title": "Set it down and let it stay on.",
+            "text": "Download PX Clock, choose a face and turn on always-bright for your desk."
+        }
+    }
+})

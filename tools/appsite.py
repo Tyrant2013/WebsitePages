@@ -21,6 +21,7 @@ from pathlib import Path
 HEX_COLOR = re.compile(r"^#[0-9a-fA-F]{6}$")
 EMAIL_RE = re.compile(r"([A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,})")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+PAGE_LINK_RE = re.compile(r"\[([^\]\n]+)\]\(page:([a-z0-9-]+)\)")
 
 # Minimal inline icon set. Everything is drawn with currentColor so the
 # per-app theme controls the accent without extra files.
@@ -69,10 +70,18 @@ def email_link(text: str) -> str:
     return EMAIL_RE.sub(lambda m: f'<a href="mailto:{m.group(1)}">{m.group(1)}</a>', text)
 
 
-def inline(text: str, line_breaks: bool = False) -> str:
+def inline(text: str, line_breaks: bool = False, app: "App | None" = None, locale_id: str = "") -> str:
     value = esc(text)
     value = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", value)
     value = email_link(value)
+    if app is not None:
+        def page_link(match: re.Match[str]) -> str:
+            label, key = match.group(1), match.group(2)
+            meta = app.page_by_key.get(key)
+            if meta is None:
+                return match.group(0)
+            return f'<a href="{esc(app.locale_path(locale_id, meta["slug"]))}">{label}</a>'
+        value = PAGE_LINK_RE.sub(page_link, value)
     if line_breaks:
         value = value.replace("\n", "<br>")
     return value
@@ -116,6 +125,7 @@ class App:
         self.screen_fallback = self.config.get("screen_fallback", self.default_locale)
         self.pages = self.config["pages"]
         self.page_by_key = {page["key"]: page for page in self.pages}
+        self.has_vlog = any(page["kind"] in ("vlog_hub", "vlog_post") for page in self.pages)
         self.ui = {}
         self.content = {}
         self._load_content()
@@ -201,6 +211,19 @@ class App:
         other = "zh-hans" if locale_id == "en" else "en"
         if other not in self.locale_by_id:
             other = self.default_locale if locale_id != self.default_locale else self.locales[-1]["id"]
+        og_type = "article" if meta["kind"] == "vlog_post" else "website"
+        article_meta = []
+        if meta["kind"] == "vlog_post":
+            article_meta = [
+                f'<meta property="article:published_time" content="{esc(page["published"])}">',
+                f'<meta property="article:modified_time" content="{esc(page["updated"])}">',
+                f'<meta property="article:section" content="{esc(self.ui[locale_id]["nav_vlog"])}">',
+            ]
+            for tag in page.get("keywords", "").split(",")[:5]:
+                tag = tag.strip()
+                if tag:
+                    article_meta.append(f'<meta property="article:tag" content="{esc(tag)}">')
+        vlog_css = '<link rel="stylesheet" href="/assets/vlog.css">' if self.has_vlog else ""
         return "\n".join(
             [
                 "<!doctype html>",
@@ -217,7 +240,7 @@ class App:
                 f'<link rel="canonical" href="{esc(canonical)}">',
                 "\n".join(alternates),
                 f'<meta name="apple-itunes-app" content="app-id={esc(self.store_id)}">',
-                '<meta property="og:type" content="website">',
+                f'<meta property="og:type" content="{og_type}">',
                 f'<meta property="og:site_name" content="{esc(self.name(locale_id))}">',
                 f'<meta property="og:title" content="{esc(page["title"])}">',
                 f'<meta property="og:description" content="{esc(page["description"])}">',
@@ -237,6 +260,8 @@ class App:
                 f'<link rel="manifest" href="{esc(self.asset("site.webmanifest"))}">',
                 f'<link rel="stylesheet" href="/assets/app.css">',
                 f'<link rel="stylesheet" href="{esc(self.asset("assets/theme.css"))}">',
+                *([vlog_css] if vlog_css else []),
+                *article_meta,
                 self.schema(locale_id, meta, page),
                 "</head>",
                 f'<body class="app-page page--{esc(meta["kind"])}">',
@@ -245,7 +270,14 @@ class App:
 
     def breadcrumb_items(self, locale_id: str, meta: dict) -> list[tuple[str, str]]:
         items = [(self.ui[locale_id]["home"], self.locale_path(locale_id, ""))]
-        if meta["slug"]:
+        if meta["kind"] in ("vlog_hub", "vlog_post"):
+            hub = next(page for page in self.pages if page["kind"] == "vlog_hub")
+            items.append((self.ui[locale_id]["nav_vlog"], self.locale_path(locale_id, hub["slug"])))
+            if meta["kind"] == "vlog_post":
+                page = self.content[locale_id][meta["key"]]
+                items.append((page.get("nav_label") or self.ui[locale_id]["nav_vlog"],
+                              self.locale_path(locale_id, meta["slug"])))
+        elif meta["slug"]:
             page = self.content[locale_id][meta["key"]]
             items.append((page.get("nav_label") or page.get("eyebrow") or self.site_name,
                           self.locale_path(locale_id, meta["slug"])))
@@ -316,6 +348,25 @@ class App:
                     ],
                 }
             )
+        if meta["kind"] == "vlog_post":
+            graph.append(
+                {
+                    "@type": "BlogPosting",
+                    "@id": page_url + "#article",
+                    "headline": page["title"],
+                    "description": page["description"],
+                    "url": page_url,
+                    "mainEntityOfPage": {"@id": page_url + "#webpage"},
+                    "datePublished": page["published"],
+                    "dateModified": page["updated"],
+                    "keywords": page.get("keywords", ""),
+                    "inLanguage": self.locale_by_id[locale_id]["html_lang"],
+                    "about": {"@id": app_id},
+                    "author": {"@id": org_id},
+                    "publisher": {"@id": org_id},
+                    "image": self.image_abs(f"assets/img/og/{locale_id}.jpg"),
+                }
+            )
         if page.get("faq"):
             graph.append(
                 {
@@ -358,6 +409,15 @@ class App:
         ui = self.ui[locale_id]
         links = [
             f'<a href="{esc(self.locale_path(locale_id, ""))}#features">{esc(ui["features"])}</a>',
+        ]
+        if self.has_vlog:
+            hub = next(page for page in self.pages if page["kind"] == "vlog_hub")
+            current = ' aria-current="page"' if meta["kind"] in ("vlog_hub", "vlog_post") else ""
+            links.append(
+                f'<a href="{esc(self.locale_path(locale_id, hub["slug"]))}"{current}>'
+                f'{esc(ui["nav_vlog"])}</a>'
+            )
+        links += [
             f'<a href="{esc(self.locale_path(locale_id, "support"))}">{esc(ui["support"])}</a>',
             f'<a href="{esc(self.locale_path(locale_id, "privacy"))}">{esc(ui["privacy"])}</a>',
         ]
@@ -392,6 +452,11 @@ class App:
     def footer(self, locale_id: str) -> str:
         ui = self.ui[locale_id]
         explore = []
+        if self.has_vlog:
+            hub = next(page for page in self.pages if page["kind"] == "vlog_hub")
+            explore.append(
+                f'<a href="{esc(self.locale_path(locale_id, hub["slug"]))}">{esc(ui["nav_vlog"])}</a>'
+            )
         for page in self.pages:
             if page["kind"] != "landing":
                 continue
@@ -475,7 +540,7 @@ class App:
             open_attr = " open" if index == 1 else ""
             blocks.append(
                 f'<details class="faq-item"{open_attr}><summary>{esc(item["q"])}</summary>'
-                f'<div class="faq-item__body"><p>{inline(item["a"])}</p></div></details>'
+                f'<div class="faq-item__body"><p>{inline(item["a"], app=self, locale_id=locale_id)}</p></div></details>'
             )
         return (
             '<section class="section section--faq" id="faq"><div class="shell">'
@@ -490,14 +555,14 @@ class App:
         cards = []
         for key in keys:
             page = self.page_by_key.get(key)
-            if page is None or page["kind"] != "landing":
+            if page is None or page["kind"] not in ("landing", "vlog_post", "vlog_hub"):
                 continue
             content = self.content[locale_id][key]
             cards.append(
                 f'<a class="related-card" href="{esc(self.locale_path(locale_id, page["slug"]))}">'
                 f'<p class="eyebrow">{esc(content["eyebrow"])}</p>'
-                f'<h3>{esc(content["card_title"])}</h3>'
-                f'<p>{esc(content["card_text"])}</p>'
+                f'<h3>{esc(content.get("card_title", content.get("h1", "")))}</h3>'
+                f'<p>{esc(content.get("card_text", content.get("description", "")))}</p>'
                 f'<span class="related-card__more">{esc(ui["learn_more"])} '
                 f'{icon_svg("check", "icon")}</span></a>'
             )
@@ -530,10 +595,207 @@ class App:
             '<section class="page-hero"><div class="shell">'
             + self.breadcrumb(locale_id, meta)
             + f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
-            + f'<h1>{inline(page["h1"], True)}</h1>'
-            + f'<p class="page-hero__lede">{inline(page["lede"])}</p>'
+            + f'<h1>{inline(page["h1"], True, self, locale_id)}</h1>'
+            + f'<p class="page-hero__lede">{inline(page["lede"], app=self, locale_id=locale_id)}</p>'
             + extra
             + "</div></section>"
+        )
+
+    # Vlog -----------------------------------------------------------------
+
+    def ordered_vlog_keys(self, locale_id: str) -> list[str]:
+        entries = [
+            (meta["key"], index)
+            for index, meta in enumerate(self.pages)
+            if meta["kind"] == "vlog_post"
+        ]
+        entries.sort(
+            key=lambda item: (self.content[locale_id][item[0]].get("published", ""), item[1]),
+            reverse=True,
+        )
+        return [key for key, _ in entries]
+
+    def vlog_card(self, locale_id: str, key: str, index: int) -> str:
+        ui = self.ui[locale_id]
+        meta = self.page_by_key[key]
+        page = self.content[locale_id][key]
+        href = self.locale_path(locale_id, meta["slug"])
+        return (
+            '<li class="vlog-list-item">'
+            '<article class="vlog-card">'
+            '<div class="vlog-card-copy">'
+            '<div class="vlog-card-top">'
+            f'<span class="vlog-card-index" aria-hidden="true">{index:02d}</span>'
+            f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
+            "</div>"
+            f'<h3><a href="{esc(href)}">{inline(page.get("card_title", page["h1"]), app=self, locale_id=locale_id)}</a></h3>'
+            f'<p class="vlog-card-text">{inline(page.get("card_text", page["description"]), app=self, locale_id=locale_id)}</p>'
+            f'<p class="vlog-card-meta"><span>{esc(page["reading_time"])}</span><span aria-hidden="true">·</span>'
+            f'<span>{esc(page["updated_display"])}</span></p>'
+            f'<a class="text-link" href="{esc(href)}">{esc(ui["vlog_read_more"])}{icon_svg("check", "icon")}</a>'
+            "</div>"
+            f'<a class="vlog-card-art" href="{esc(href)}" tabindex="-1" aria-hidden="true">'
+            + self.screen_img(locale_id, page["hero_screen"], page["hero_alt"], class_name="vlog-card-img")
+            + "</a></article></li>"
+        )
+
+    def render_vlog_hub(self, locale_id: str, meta: dict, page: dict) -> str:
+        ui = self.ui[locale_id]
+        hero = (
+            '<section class="vlog-hero"><div class="shell vlog-hero__grid">'
+            '<div class="vlog-hero__copy">'
+            + self.breadcrumb(locale_id, meta)
+            + f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
+            + f'<h1>{inline(page["h1"], True, self, locale_id)}</h1>'
+            + f'<p class="vlog-hero__lede">{inline(page["lede"], app=self, locale_id=locale_id)}</p>'
+            "</div>"
+            '<div class="vlog-hero-art" aria-hidden="true">'
+            '<div class="vlog-cover">'
+            f'<div class="vlog-cover-top"><span>{esc(self.name(locale_id).upper())}</span>'
+            f'<span>{esc(ui["nav_vlog"])}</span></div>'
+            f'<p class="vlog-cover-kicker">{esc(page["issue_label"])}</p>'
+            f'<div class="vlog-cover-number">{esc(page["issue_number"])}</div>'
+            '<div class="vlog-cover-bottom">'
+            f'<span class="vlog-cover-topic">{esc(page["issue_topic"])}</span>'
+            f'<span class="vlog-cover-note">{esc(page["issue_note"])}</span>'
+            "</div></div></div></div></section>"
+        )
+        cards = "".join(
+            self.vlog_card(locale_id, key, index)
+            for index, key in enumerate(self.ordered_vlog_keys(locale_id), 1)
+        )
+        list_section = (
+            '<section class="vlog-list-section" id="vlog-list" aria-labelledby="vlog-list-heading">'
+            '<div class="shell">'
+            '<div class="vlog-list-head">'
+            f'<div><p class="eyebrow">{esc(page["list_eyebrow"])}</p>'
+            f'<h2 id="vlog-list-heading">{esc(page["list_title"])}</h2></div>'
+            "</div>"
+            f'<ol class="vlog-list">{cards}</ol>'
+            "</div></section>"
+        )
+        return "".join(
+            [
+                hero,
+                list_section,
+                self.related_section(locale_id, page.get("related", [])),
+                self.final_cta(locale_id, page),
+            ]
+        )
+
+    def render_vlog_post(self, locale_id: str, meta: dict, page: dict) -> str:
+        ui = self.ui[locale_id]
+        meta_html = (
+            '<p class="article-meta">'
+            f'<span>{esc(page["reading_time"])}</span><span aria-hidden="true">·</span>'
+            f'<span>{esc(ui["vlog_updated"])} <time datetime="{esc(page["updated"])}">'
+            f'{esc(page["updated_display"])}</time></span>'
+            "</p>"
+        )
+        hero = (
+            '<section class="hero hero--page"><div class="shell hero__grid">'
+            '<div class="hero__copy">'
+            + self.breadcrumb(locale_id, meta)
+            + f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
+            + f'<h1>{inline(page["h1"], True, self, locale_id)}</h1>'
+            + f'<p class="hero__lede">{inline(page["lede"], app=self, locale_id=locale_id)}</p>'
+            + meta_html
+            + "</div>"
+            '<div class="hero__art"><div class="hero__blob"></div>'
+            '<div class="hero__phone">'
+            + self.screen_img(locale_id, page["hero_screen"], page["hero_alt"], eager=True)
+            + "</div></div></div></section>"
+        )
+        quick_items = "".join(
+            f'<li>{icon_svg("check", "icon")}<span>{inline(item, app=self, locale_id=locale_id)}</span></li>'
+            for item in page["key_points"]
+        )
+        quick = (
+            '<section class="quick-band"><div class="shell"><div class="quick-card">'
+            f'<p class="eyebrow">{esc(ui["quick_answer"])}</p>'
+            f'<ul class="quick-list">{quick_items}</ul>'
+            "</div></div></section>"
+        )
+        toc_items = "".join(
+            f'<li><a href="#section-{index}">{inline(section["h2"], app=self, locale_id=locale_id)}</a></li>'
+            for index, section in enumerate(page["sections"], 1)
+        )
+        article_sections = "".join(
+            f'<section class="article-section" id="section-{index}">'
+            + (f'<p class="eyebrow">{esc(section["eyebrow"])}</p>' if section.get("eyebrow") else "")
+            + f'<h2>{inline(section["h2"], app=self, locale_id=locale_id)}</h2>'
+            + '<div class="prose">'
+            + "".join(
+                f'<p>{inline(paragraph, app=self, locale_id=locale_id)}</p>'
+                for paragraph in section["paragraphs"]
+            )
+            + (
+                "<ul>"
+                + "".join(
+                    f'<li>{inline(bullet, app=self, locale_id=locale_id)}</li>'
+                    for bullet in section.get("bullets", [])
+                )
+                + "</ul>"
+                if section.get("bullets")
+                else ""
+            )
+            + "</div></section>"
+            for index, section in enumerate(page["sections"], 1)
+        )
+        article = (
+            '<section class="article-wrap"><div class="shell article-layout">'
+            '<aside class="article-aside"><nav class="toc" aria-label="'
+            + esc(ui["vlog_in_this"])
+            + f'"><p class="eyebrow">{esc(ui["vlog_in_this"])}</p><ol>{toc_items}</ol></nav></aside>'
+            f'<article class="article-body">{article_sections}</article>'
+            "</div></section>"
+        )
+        note = (
+            '<section class="vlog-note"><div class="shell narrow">'
+            '<div class="vlog-note-card">'
+            '<p class="eyebrow">' + esc(ui["vlog_note_title"]) + "</p>"
+            '<p>' + esc(ui["vlog_note_text"]) + "</p>"
+            "</div></div></section>"
+        )
+        return "".join(
+            [
+                hero,
+                quick,
+                article,
+                note,
+                self.faq_section(locale_id, page["faq"]),
+                self.related_section(locale_id, page.get("related", [])),
+                self.final_cta(locale_id, page),
+            ]
+        )
+
+    def vlog_home_section(self, locale_id: str) -> str:
+        if not self.has_vlog:
+            return ""
+        ui = self.ui[locale_id]
+        hub = next(page for page in self.pages if page["kind"] == "vlog_hub")
+        hub_url = self.locale_path(locale_id, hub["slug"])
+        cards = []
+        for key in self.ordered_vlog_keys(locale_id)[:3]:
+            meta = self.page_by_key[key]
+            page = self.content[locale_id][key]
+            cards.append(
+                f'<a class="vlog-home__card" href="{esc(self.locale_path(locale_id, meta["slug"]))}">'
+                f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
+                f'<h3>{esc(page.get("card_title", page["h1"]))}</h3>'
+                f'<p>{esc(page.get("card_text", page["description"]))}</p>'
+                "</a>"
+            )
+        return (
+            '<section class="vlog-home" id="vlog"><div class="shell">'
+            '<div class="vlog-home__head"><div>'
+            f'<p class="eyebrow">{esc(ui["vlog_home_eyebrow"])}</p>'
+            f'<h2>{esc(ui["vlog_home_title"])}</h2>'
+            f'<p class="section-head__text">{esc(ui["vlog_home_text"])}</p></div>'
+            f'<a class="text-link" href="{esc(hub_url)}">{esc(ui["vlog_home_all"])}'
+            f'{icon_svg("check", "icon")}</a></div>'
+            f'<div class="vlog-home__grid">{"".join(cards)}</div>'
+            "</div></section>"
         )
 
     # Page renderers -------------------------------------------------------
@@ -544,8 +806,8 @@ class App:
             '<section class="hero hero--home"><div class="shell hero__grid">'
             '<div class="hero__copy">'
             f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
-            f'<h1>{inline(page["h1"], True)}</h1>'
-            f'<p class="hero__lede">{inline(page["lede"])}</p>'
+            f'<h1>{inline(page["h1"], True, self, locale_id)}</h1>'
+            f'<p class="hero__lede">{inline(page["lede"], app=self, locale_id=locale_id)}</p>'
             f'<div class="hero__actions">{self.store_button(locale_id)}'
             f'<a class="text-link" href="#features">{esc(page.get("hero_secondary", ui["learn_more"]))}'
             f'{icon_svg("check", "icon")}</a></div>'
@@ -667,6 +929,7 @@ class App:
                 "</div></section>"
             )
         return "".join([hero, strip, features, gallery, values, pro, trust,
+                        self.vlog_home_section(locale_id),
                         self.faq_section(locale_id, page.get("faq", []), page.get("faq_title", "")),
                         self.final_cta(locale_id, page)])
 
@@ -677,8 +940,8 @@ class App:
             '<div class="hero__copy">'
             + self.breadcrumb(locale_id, meta)
             + f'<p class="eyebrow">{esc(page["eyebrow"])}</p>'
-            + f'<h1>{inline(page["h1"], True)}</h1>'
-            + f'<p class="hero__lede">{inline(page["lede"])}</p>'
+            + f'<h1>{inline(page["h1"], True, self, locale_id)}</h1>'
+            + f'<p class="hero__lede">{inline(page["lede"], app=self, locale_id=locale_id)}</p>'
             + f'<div class="hero__actions">{self.store_button(locale_id)}</div>'
             + "</div>"
             '<div class="hero__art hero__art--page">'
@@ -697,12 +960,12 @@ class App:
             )
         sections = []
         for index, section in enumerate(page.get("sections", [])):
-            paragraphs = "".join(f"<p>{inline(item)}</p>" for item in section["paragraphs"])
+            paragraphs = "".join(f"<p>{inline(item, app=self, locale_id=locale_id)}</p>" for item in section["paragraphs"])
             bullets = ""
             if section.get("bullets"):
                 bullets = (
                     '<ul class="article-list">'
-                    + "".join(f'<li>{icon_svg("check", "icon")}<span>{inline(item)}</span></li>'
+                    + "".join(f'<li>{icon_svg("check", "icon")}<span>{inline(item, app=self, locale_id=locale_id)}</span></li>'
                               for item in section["bullets"])
                     + "</ul>"
                 )
@@ -735,14 +998,14 @@ class App:
             '<section class="support-contact"><div class="shell support-contact__inner">'
             f'<div><p class="eyebrow">{esc(page["contact_eyebrow"])}</p>'
             f'<h2>{esc(page["contact_title"])}</h2>'
-            f'<p>{inline(page["contact_text"])}</p></div>'
+            f'<p>{inline(page["contact_text"], app=self, locale_id=locale_id)}</p></div>'
             f'<a class="support-contact__mail" href="mailto:{esc(self.email)}">'
             f'{icon_svg("bell", "icon")}<span>{esc(self.email)}</span></a>'
             "</div></section>"
         )
         sections = []
         for section in page.get("sections", []):
-            paragraphs = "".join(f"<p>{inline(item)}</p>" for item in section["paragraphs"])
+            paragraphs = "".join(f"<p>{inline(item, app=self, locale_id=locale_id)}</p>" for item in section["paragraphs"])
             sections.append(
                 '<section class="article-section article-section--plain"><div class="shell narrow">'
                 f'<h2>{esc(section["h2"])}</h2>{paragraphs}</div></section>'
@@ -764,7 +1027,7 @@ class App:
             else:
                 blocks.append(f'<p>{esc(block["text"])}</p>')
         notice = page["website_notice"]
-        notice_html = "".join(f"<p>{inline(item)}</p>" for item in notice["paragraphs"])
+        notice_html = "".join(f"<p>{inline(item, app=self, locale_id=locale_id)}</p>" for item in notice["paragraphs"])
         return "".join([
             self.simple_hero(locale_id, meta, page,
                              extra=f'<p class="legal-updated">{esc(ui["updated_label"])}: {esc(page["updated"])}</p>'),
@@ -787,6 +1050,10 @@ class App:
             main = self.render_support(locale_id, meta, page)
         elif kind == "privacy":
             main = self.render_privacy(locale_id, meta, page)
+        elif kind == "vlog_hub":
+            main = self.render_vlog_hub(locale_id, meta, page)
+        elif kind == "vlog_post":
+            main = self.render_vlog_post(locale_id, meta, page)
         else:
             raise RuntimeError(f"{self.id}: unknown page kind {kind}")
         ui = self.ui[locale_id]
@@ -887,11 +1154,15 @@ class App:
             raise SystemExit(f"{self.id}: first page must be home with an empty slug")
         seen_slugs = set()
         for page in self.pages:
-            if page["kind"] not in ("home", "landing", "support", "privacy"):
+            if page["kind"] not in ("home", "landing", "support", "privacy", "vlog_hub", "vlog_post"):
                 raise SystemExit(f"{self.id}: unsupported page kind {page['kind']}")
             if page["slug"] in seen_slugs:
                 raise SystemExit(f"{self.id}: duplicate slug {page['slug']}")
             seen_slugs.add(page["slug"])
+            if page["kind"] == "vlog_post" and not page["slug"].startswith("vlog/"):
+                raise SystemExit(f"{self.id}: vlog_post slug must start with vlog/: {page['slug']}")
+        if self.has_vlog and not any(page["kind"] == "vlog_hub" for page in self.pages):
+            raise SystemExit(f"{self.id}: vlog posts require a vlog hub page")
         landing_slugs = {page["slug"] for page in self.pages if page["kind"] == "landing"}
         for locale in self.locales:
             loc = locale["id"]
@@ -915,10 +1186,26 @@ class App:
                             raise SystemExit(
                                 f"{self.id} [{loc}]: home feature links to unknown landing page {feature['link']}"
                             )
-                if meta["kind"] == "landing":
-                    for related in page.get("related", []):
-                        if related not in landing_slugs:
-                            raise SystemExit(f"{self.id} [{loc}]: unknown related page {related}")
+                for related in page.get("related", []):
+                    if related not in self.page_by_key:
+                        raise SystemExit(f"{self.id} [{loc}]: unknown related page {related}")
+                if meta["kind"] == "vlog_post":
+                    for field in ("published", "updated", "updated_display", "reading_time",
+                                  "eyebrow", "keywords", "h1", "lede", "card_title", "card_text",
+                                  "hero_screen", "hero_alt", "key_points", "sections", "faq", "final"):
+                        if field not in page:
+                            raise SystemExit(f"{self.id} [{loc}] {meta['key']}: missing {field}")
+                    if len(page["sections"]) < 4 or len(page["key_points"]) < 3 or not page["faq"]:
+                        raise SystemExit(f"{self.id} [{loc}] {meta['key']}: thin article content")
+                    body = " ".join(
+                        [page["lede"]]
+                        + [p for s in page["sections"] for p in s["paragraphs"]]
+                        + page["key_points"]
+                        + [item["a"] for item in page["faq"]]
+                    )
+                    for _, key in PAGE_LINK_RE.findall(body):
+                        if key not in self.page_by_key:
+                            raise SystemExit(f"{self.id} [{loc}] {meta['key']}: unknown page link {key}")
                 for screen in self._page_screens(page):
                     if screen not in self.screens:
                         raise SystemExit(f"{self.id} [{loc}]: unknown screen {screen!r}")

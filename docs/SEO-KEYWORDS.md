@@ -1,12 +1,12 @@
 # Xiaowei Dev 作品集与各 App 官网 SEO 关键词与页面规划
 
-规划日期：2026-12-29；2026-12-30 新增四语 Vlog 与首篇 HRV 文章
+规划日期：2026-12-29；2026-12-30 新增四语 Vlog；2027-01-01 扩展到 Modii 4 篇指南与 7 个 App 站的 Vlog 栏目
 
 适用范围：
 
 - 根域名 `xiaoweidev.app` 的中英双语开发者作品集（2 个页面）；
-- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（116 个本地化页面）；
-- `tase/` 与 `px-clock/` 下按同一模式生成的独立 App 官网，后续 App 使用同一套生成器。
+- `modii/` 下的 English / 简体中文 / 繁體中文 / 日本語四语官网（164 个本地化页面，41 页 × 4 语）；
+- 7 个独立 App 官网，按 `tools/appsite.py` 同一模式生成，共 344 个本地化页面；其中 HabitKit、PX Clock、TaSe、Music-list 各含 10 篇 Vlog。
 
 当前正式域名为 `https://xiaoweidev.app`，canonical、hreflang、OG URL、JSON-LD 和 sitemap 已按该域名生成。以后如果更换域名，修改 `tools/config.json` 的 `origin`，重新运行 `python3 tools/build.py` 和 `python3 tools/check_site.py`，再提交推送。
 
@@ -17,13 +17,14 @@
 当前策略：
 
 1. 六个功能落地页分别对应一个独立主题和搜索意图，不互相替换，也不做“同一关键词多城市/多型号”的 doorway pages。
-2. 两个指南页承接信息型搜索，分别解释 HRV 和 recovery/readiness 的区别，再自然连接到产品页。
-3. Vlog 是快读之外的另一条内容线：以更慢的叙事讲一条身体信号，首篇用 HRV 入门承接情绪、日常情境与 Modii 的查看方式。
+2. 四个指南页承接信息型与操作型搜索：HRV 入门、recovery/readiness 区别、如何阅读恢复度分数、Apple Watch 睡眠阶段解读，再自然连接到产品页。
+3. Vlog 是快读之外的另一条内容线：以更慢的叙事讲一条身体信号；Modii 现有 24 篇，HabitKit、PX Clock、TaSe、Music-list 各 10 篇，均按统一版式与结构化数据输出。
 4. 首页承接品牌词与“recovery + sleep + daily rhythm”这一类组合认知，并作为全站链接中枢。
 5. 根域名是“开发者 + 应用作品集”的品牌页，承接 Xiaowei Zhuang 个人品牌与各 App 名称；它不替代各应用的 App Store 页面。
 6. Pricing、Support、Privacy、Terms 不当作关键词页，主要承担转化、信任和合规功能。
-7. 四语不是英文页的机械复制：标题、H1、描述、FAQ 与正文按语言重写，但每个语言的页面职责、slug 和互链关系一致。
+7. 多语不是英文页的机械复制：标题、H1、描述、FAQ 与正文按语言重写，但每个语言的页面职责、slug 和互链关系一致。
 8. 不写“best / 最好 / 第一 / 最高”等排名声明，因为当前没有可验证的第三方排名依据。也不写精确价格、评级、评论数、用户数或免费试用。
+9. 站点已进入内容密度较高的阶段：不再新增功能落地页，后续以每月 5–10 个新 URL 的节奏做信息型内容，并优先优化已有页（见第 12 节）。
 
 ## 2. 站点架构与搜索意图
 
@@ -148,16 +149,19 @@
 
 ## 4. 指南与后续选题
 
-当前两篇指南：
+当前四篇指南（四语同 slug，Guides 列表由 `GUIDE_KEYS` 自动列举）：
 
 1. `guides/what-is-hrv/` — What is HRV? A calm guide to heart rate variability.
 2. `guides/recovery-vs-readiness/` — Recovery vs. readiness: what’s the difference?
+3. `guides/how-to-read-your-recovery-score/` — How to read your recovery score, without over-reading it.（2027-01-01；面向已下载但不确定如何理解分数的用户，讲清个人基线、信号明细、分数与感受不一致及常见误读）
+4. `guides/apple-watch-sleep-stages-explained/` — Apple Watch sleep stages, explained without the pressure.（2027-01-01；解释清醒/REM/核心/深睡、夜间体征与设备依赖，链接到睡眠产品页与 `night-vitals-explained`）
 
-后续若要扩到 2–4 篇，优先考虑以下信息型主题：
+两篇新指南均为 6 节正文、5 条要点、4 条 FAQ、3 张素材库局部图，输出 `Article` + `FAQPage` + `BreadcrumbList`，并带 `keywords`。与 Vlog 的分工：指南是操作型参考，Vlog 是叙事型阅读。
 
-- “How to read your recovery score” — 面向已经下载但还不确定如何理解分数的用户。
-- “Apple Watch sleep stages, explained calmly” — 承接睡眠阶段与夜间体征的问题，链接到睡眠产品页。
+后续指南选题池（需先查 GSC 真实查询词，并确认与现有 24 篇 Vlog 不撞意图）：
+
 - “What a personal health baseline means” — 承接个人基线、长期趋势与 Pro 的 30/90/365 天历史。
+- “Apple Health permissions, explained” — 承接数据权限与隐私边界，与 `apple-health-privacy` 分工。
 
 新增指南前先确认：
 
@@ -176,7 +180,8 @@
 - 正文插图由内容模块的 `figures` 字段驱动：每项写 `image`（素材名）、`caption`、可选 `layout`；构建器按当前语言从 `modii/assets/img/library/manifest.json` 取路径、宽高和 alt。
 - 文章结尾明确说明 Modii 可以查看 HRV（在「今天」页与恢复详情中），随后进入带 App Store 下载按钮的结尾区块。图中与页面都不写医疗诊断结论。
 - SEO 结构：文章正文用描述性锚文本链接到 `hrv-tracker` 与 `recovery-tracker`，下方有 FAQ 与相关阅读；`hrv-tracker` 的 FAQ 再回链文章。文章输出 `BlogPosting`（`about` 指向 Modii 应用、带 `keywords`）和 `FAQPage`，列表页也增加相关阅读入口。
-- 以后新增 Vlog 时，在四语内容模块中增加 `vlog_post` 页面、更新 `PAGE_META`，列表会自动按 `published` 倒序生成；同一天的多篇按 `PAGE_META` 中的添加顺序倒序。
+- Issue 03 再增加十篇：静息心率与恢复、睡眠评分与阶段、作息一致性、恢复度分数成因、分数与感受、Apple Health 隐私、饮水记录、Perfect Day 与徽章、户外路线记录、夜间体征；Modii Vlog 现共 24 篇（四语 96 页），其中最新十篇由 2027-01-01 的批量扩充加入。
+- 以后新增 Vlog 时，在四语内容模块中增加 `vlog_post` 页面、更新 `PAGE_META`，列表会自动按 `published` 倒序生成；同一天的多篇按 `PAGE_META` 中的添加顺序倒序；`tools/check_site.py` 的 Modii 期望页数也会随 `PAGE_META` 自动更新。
 
 ## 5. 内部链接设计
 
@@ -193,13 +198,15 @@
 - 每篇指南有目录、3 个相关页面卡片、指南 hub 面包屑和全站 footer。
 - Vlog hub 展示 Vlog 列表与首篇内容卡片；Vlog 文章有目录、面包屑、健康提示与结尾 App Store CTA。
 - 主题集群：Vlog 文章正文 → HRV tracker / Recovery tracker；HRV tracker FAQ → Vlog 文章；全站导航与页脚 → Vlog hub。既有信息型入口，也有商业调查入口。
+- 指南集群：Guides hub 按 `GUIDE_KEYS` 自动列出 4 篇指南；新指南正文用描述性锚文本回链到 `recovery-tracker`、`apple-watch-sleep-tracker`、`health-trends` 及相关 Vlog（如 `four-kinds-of-morning`、`night-vitals-explained`），并在 `related` 中补足 3 个相关页。
+- 独立 App 站（HabitKit、PX Clock、TaSe、Music-list）：顶部导航、页脚与首页最新 3 篇预览均指向 `/vlog/` 列表；每篇 Vlog 回链核心功能页，页脚列出全部落地页。`tools/appsite.py` 提供 `vlog_hub` / `vlog_post` 两类页面，共享 `assets/vlog.css`。
 - 注意：相关卡片和功能卡片是“补充路径”，正文仍然必须独立回答本页问题，不能只靠链接堆词。
 
 当前锚文本是描述性的，避免全站重复同一个 “click here”。四语各自本地化，不把英文页的导航词直接复制到中日文页面。
 
 ## 6. 页面与结构化数据
 
-Modii 的 116 个页面与根作品集的 2 个页面均已输出：
+Modii 的 164 个页面、7 个独立 App 站的 344 个页面与根作品集的 2 个页面均已输出：
 
 - 唯一 `<title>` 与 meta description；
 - 单一 H1，以及按内容层级组织的 H2/H3；
@@ -210,7 +217,7 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 - 作品集：WebSite / Person / WebPage / ItemList（8 个 SoftwareApplication）；
 - 有 FAQ 的页面输出 FAQPage；
 - 面包屑 URL、BreadcrumbList（Modii）；作品集通过顶部导航与卡片链接导览；
-- 指南页额外输出 Article，Vlog 文章额外输出 BlogPosting（`about` 指向 Modii 应用、带 `keywords`），均带发布日期与修改日期；
+- 指南页额外输出 Article（带 `keywords`），Vlog 文章额外输出 BlogPosting（`about` 指向 Modii 应用、带 `keywords`），均带发布日期与修改日期；各 App 站的 Vlog 文章同样输出 BlogPosting / FAQPage / BreadcrumbList；
 - 图片有 alt、显式宽高；
 - Modii sitemap 每个 URL 包含 5 个 alternate；作品集每个 URL 包含 3 个。
 
@@ -226,8 +233,9 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 - Modii 英文站为 `/modii/`；简体 `/modii/zh-hans/`；繁體 `/modii/zh-hant/`；日文 `/modii/ja/`。
 - 根作品集：英文 `/`，简体 `/zh-hans/`。
 - 每种语言自引用 canonical，不同语言通过 hreflang 互指，`x-default` 指英文。
-- `modii/sitemap.xml` 有 116 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含作品集、Modii 与各 App sitemap 的索引；根 `robots.txt` 指向根索引。
-- 每个 App 站点输出自己的 `/<id>/sitemap.xml`，每条 URL 带该 App 语言集合的 alternates 与 `x-default`。
+- `modii/sitemap.xml` 有 164 个 URL；`sitemap-hub.xml` 有 2 个 URL；根 `sitemap.xml` 是包含作品集、Modii 与各 App sitemap 的索引（共 9 个子 sitemap）；根 `robots.txt` 指向根索引。
+- 每个 App 站点输出自己的 `/<id>/sitemap.xml`，每条 URL 带该 App 语言集合的 alternates 与 `x-default`：HabitKit 80、PX Clock 95、TaSe 57、Music-list 51、HiFocos 28、PickPix 21、MoAppDev 12。
+- `tools/check_site.py` 对 511 个 HTML 文件、23,848 个内部链接/资源、2,096 张图片、510 个 JSON-LD 块与全部 sitemap 做校验；Modii 期望页数由 `build.PAGE_META` 动态读取。
 - 404 不进入 sitemap，且标记 `noindex`；作品集的两个页面均可收录。
 - 未设置基于 IP 或浏览器语言的强制跳转；语言切换由用户选择。
 - 页面默认不加载 JavaScript；不依赖客户端渲染。内容在 HTML 源码中即可读取。
@@ -274,9 +282,10 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 
 - 功能/版本变化时，优先更新功能页与 Pricing 的披露；再更新 App Store 文案。
 - 法务更新时重新提取 `legal.json`，不要手改生成的 HTML。
-- 新指南上线后更新指南 hub、相关页面和 sitemap。
+- 新指南上线后由 `GUIDE_KEYS` 自动更新指南 hub，并在相关页面补内链；sitemap 与 hreflang 由构建器重建。
 - 若修改 slug，必须补 301 重定向并重建 sitemap/hreflang；不要静默改地址。
 - 若引入分析、广告、客服或外部嵌入，同步更新隐私声明、CSP、Cookie 说明与这项清单。
+- 日常内容产出与止损阈值见第 12 节；不以「每天更新」为目标，只在有真实信息增量或事件触发时改动网页。
 
 ## 10. 研究来源（仅作结构与意图参考）
 
@@ -304,16 +313,17 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 - `python3 tools/prepare_app_assets.py <id>` 生成图标、WebP 截图与 1200×630 OG 图；
 - `python3 tools/build.py` 生成 `/<id>/` 全站与 `/<id>/sitemap.xml`；`tools/check_site.py` 自动发现所有 App，不再写死页面数。
 
-页面结构固定为一页首页、每个关键词一页落地页、Support 与 Privacy。落地页之间互相链接，首页功能区分别指向五/六个落地页，页脚列出全部落地页。
+页面结构固定为一页首页、每个关键词一页落地页、Support 与 Privacy；HabitKit、PX Clock、TaSe、Music-list 另有 `/vlog/` 列表与 10 篇 Vlog 文章。落地页之间互相链接，首页功能区分别指向五/六个落地页，页脚列出全部落地页与 Vlog 入口。Vlog 版式复用 Modii 的封面卡片、quick answer、TOC、5 节正文、FAQ、相关推荐与最终 CTA，共享 `assets/vlog.css`；`tools/appsite.py` 支持 `vlog_hub` / `vlog_post` 两种页面类型。
 
 ### TaSe（`/tase/`）
 
-- 语言：English `/tase/`、简体 `/tase/zh-hans/`、繁體 `/tase/zh-hant/`；共 24 页。
+- 语言：English `/tase/`、简体 `/tase/zh-hans/`、繁體 `/tase/zh-hant/`；共 57 页（19 页 × 3 语，含 10 篇 Vlog）。
 - 关键词页：`expense-tracker`、`budget-tracker`、`spending-statistics`、`bookkeeping-widget`、`periodic-bookkeeping`。
+- Vlog（2027-01-01，10 篇 × 3 语）：每日记账习惯、月预算拆每日额度、订阅与分期、三种小组件、分类统计、日历回查、CSV 导出与换机、无账号隐私、钱包备注小票、周/月/年复盘；繁中术语统一「記帳/帳本」「小工具」。
 
 ### PX Clock / 破晓时钟（`/px-clock/`）
 
-- 语言：English `/px-clock/`、简体 `/px-clock/zh-hans/`、繁體 `/px-clock/zh-hant/`、日本語 `/px-clock/ja/`、Deutsch `/px-clock/de/`；共 40 页。
+- 语言：English `/px-clock/`、简体 `/px-clock/zh-hans/`、繁體 `/px-clock/zh-hant/`、日本語 `/px-clock/ja/`、Deutsch `/px-clock/de/`；共 95 页（19 页 × 5 语，含 10 篇 Vlog）。
 - 语言依据：项目内 `en`、`de`、`zh-Hans`、`zh-HK`、`ja` 五套本地化；App Store 当前 listings 列出英/德/简/繁，日语是 App 已支持但商店页尚未列出，因此站点保留 `/ja/`，并在文案中使用 App 内的日文名称。
 - 页面映射：
 
@@ -328,12 +338,13 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 | Support | `/px-clock/support/` | 售后 / 购买恢复 | 邮件支持、Pro 恢复、小组件与表盘锁定说明 |
 | Privacy | `/px-clock/privacy/` | 信任 / 合规 | 数据留在设备、无账号无广告、网络仅用于购买 |
 
+- Vlog（2027-01-01，10 篇 × 5 语）：全屏桌面时钟、19 款表盘、时钟小组件、StandBy 床头横放、旧 iPad 当钟、秒表与倒计时、倒数日提醒、翻页设计、无账号隐私、常亮与供电；不承诺续航或计时精度。
 - 内容边界：表盘数量与名称来自 `LCClockCatalog`；工具行为来自 `Shell/Tools`；小组件能力来自各 Widget 与 `DigitalConfiguration`；隐私段落改写自 App 内 `LegalPrivacy*` 文案。不写价格、评分或“最佳”。
 - 作品集：`tools/hub.json` 的 `px-clock` 卡片已指向 `/px-clock/` 与 `/px-clock/zh-hans/`。
 
 ### HabitKit / 随手点点·隨手點點（`/habitkit/`）
 
-- 语言：English `/habitkit/`、简体 `/habitkit/zh-hans/`、繁體 `/habitkit/zh-hant/`、日本語 `/habitkit/ja/`；共 36 页。
+- 语言：English `/habitkit/`、简体 `/habitkit/zh-hans/`、繁體 `/habitkit/zh-hant/`、日本語 `/habitkit/ja/`；共 80 页（20 页 × 4 语，含 10 篇 Vlog）。
 - 语言依据：App 3.0.0 与小组件均为 13 套本地化，站点先覆盖英、简、繁、日四种；`site_names` 在简繁页面显示「随手点点 / 隨手點點」，其余显示 HabitKit。
 - 页面映射：
 
@@ -349,6 +360,7 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 | Support | `/habitkit/support/` | 售后 / 恢复购买 | 邮件支持、专业版恢复、iCloud、提醒与小组件排查 |
 | Privacy | `/habitkit/privacy/` | 信任 / 合规 | 数据在设备与 iCloud、无广告无账号、订阅状态服务说明 |
 
+- Vlog（2027-01-01，10 篇 × 4 语）：目标与多次打卡、四种小组件、连胜四条规则与树徽章、暂停保护历史、完成率与月统计、多时段提醒、专注计时与模式、习惯与待办分工、活力值与奖励修复、本机隐私与 iCloud 同步；中文品牌沿用「随手点点/隨手點點」。
 - 内容边界：目标次数与三类目标、重复星期、时段、提醒、暂停、连续规则、徽章名称、活力值与奖励、统计四指标、四种小组件与尺寸均来自 3.0.0 源码；隐私段落改写自 App 内 `PrivacyLocalizable.xcstrings`，并补充 RevenueCat 订阅状态、通知、照片、屏幕使用时间权限，不写价格与评分。
 - 作品集：`tools/hub.json` 的 `habitkit` 卡片已指向 `/habitkit/` 与 `/habitkit/zh-hans/`。
 
@@ -393,7 +405,7 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 
 ### Music-list（`/music-list/`）
 
-- 语言：English `/music-list/`、简体 `/music-list/zh-hans/`、繁體 `/music-list/zh-hant/`；共 18 页。
+- 语言：English `/music-list/`、简体 `/music-list/zh-hans/`、繁體 `/music-list/zh-hant/`；共 51 页（17 页 × 3 语，含 10 篇 Vlog）。
 - 语言依据：App 1.1.2 的 `Localizable.xcstrings` 与 App Store 语言列表均为英、简、繁三套；无日文。
 - 页面映射：
 
@@ -406,6 +418,7 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 | Support | `/music-list/support/` | 排障 / 恢复购买 | 音乐权限、队列为空、试用结束、小组件刷新、恢复买断 |
 | Privacy | `/music-list/privacy/` | 信任 | MusicKit 访问范围、系统播放器、无账号、购买经 Apple |
 
+- Vlog（2027-01-01，10 篇 × 3 语）：翻牌时钟与 Apple Music、音乐小组件、正在播放、控件快捷操作、封面模糊背景、最近播放与推荐歌单、喜欢同步、小中大尺寸选择、MusicKit 权限隐私、桌面音乐工作流；严格区分系统播放器与 MusicKit 访问范围。
 - 内容边界：内置数字时钟字体与逐秒刷新、日期与星期、封面模糊背景、隐藏状态栏、MusicKit 连接页文案、系统播放器、最近播放回退到个人推荐、心形走 Apple Music ratings 接口、Default/Colorful 小组件各支持 small/medium/large、MusicControlIntent、试用按收听次数与一次性买断 `com.indie.musicist.lifetime`，均来自 1.1.2 源码；不写价格与评分。
 - 截图：取自 `2026-12-04/appstore-asc-final12/iPhone` 的三张 6.9 英寸界面图，裁去模拟设备边框；三种语言共用简体界面截图（`screen_fallback: zh-hans`）。
 - 作品集：`tools/hub.json` 的 `music-list` 卡片已指向 `/music-list/` 与 `/music-list/zh-hans/`。
@@ -437,3 +450,38 @@ Modii 的 116 个页面与根作品集的 2 个页面均已输出：
 3. 运行 `prepare_app_assets.py`、`build.py`、`check_site.py`；
 4. 在 `tools/hub.json` 增加 `localPath`（en / zh-hans）与 `cta`，并更新本文件的页面映射与语言范围；
 5. 每个语言的 title 与 description 必须在该语言全站唯一，title ≤70 字符、description ≤180 字符。
+
+## 12. 月度产出与维护节奏
+
+站点已有 511 个 HTML 页面（含 404），功能落地页与主要 Vlog 栏目已覆盖完毕。**不再新增功能落地页**，后续产出以「信息型内容 + 已有页优化」为主，目标是把真实查询词转化为 App Store 下载，而不是靠页面数量堆流量。
+
+### 口径与节奏
+
+- **每月 5–10 个新 URL**：约 2 个独立选题 × 该站 3–5 种语言 = 6–8 页。若按「独立选题」计 5–10 个，对应 15–40 个 URL，属于加速档，需先确认收录率与转化。
+- **为什么不是每天更新**：没有「更新频率」排名因子，sitemap 的 `lastmod` 只是抓取提示；站点 HTML 为 `max-age=0, must-revalidate`，频繁改动反而造成缓存与索引抖动。只在有真实信息增量或事件触发时改动。
+- **事件驱动当天改**：App 版本功能、App Store 名称/链接/地区、价格与订阅披露、法务原文、域名或 canonical 有变化，以及发现 404 或索引异常。
+
+### 已完成与后续选题池
+
+| 月份 | 站点 | 内容 | 新增 URL |
+|---|---|---|---|
+| M1（2027-01-01 已完成） | Modii | `guides/how-to-read-your-recovery-score/`、`guides/apple-watch-sleep-stages-explained/` | 2 × 4 语 = 8 页 |
+| M2（待 GSC 数据校正） | HiFocos | 首次建 Vlog 栏目：flip-lock 如何判定失守、三种专注模式怎么选 | 2 × 4 语 = 8 页 |
+| M3（待 GSC 数据校正） | HabitKit 或 PX Clock | HabitKit：周末节律与暂停不断连续 / 活力值规则；PX Clock：锁屏时钟组件 / 24 小时制与待机布局 | 4 语 × 2 = 8 页，或 5 语 × 1 = 5 页 |
+
+M2 起所有选题以 Search Console 的真实查询词为准；优先级按「搜索需求确定性 × 主题集群完整度 × 到 App Store 的转化潜力」，不按 App 数量平均分配。HiFocos、PickPix、MoAppDev 目前尚无 Vlog 栏目，是后续可补齐的内容缺口。
+
+### 每月固定动作（不占新页配额）
+
+1. **每周一次**：看 GSC 的查询词、展示、点击、平均排名、索引覆盖率。
+2. **每月优化 2–3 个已有页**：只挑平均排名 11–30 且 CTR 偏低的词，改 title / description / FAQ，优先改旧页而非造新页。
+3. **核对一次商店事实**：App 名称、链接、上架地区、订阅披露与法务原文；有变化才同步对应页面。
+4. **跑一次全量检查**：`python3 tools/build.py` + `python3 tools/check_site.py`，要求 0 error，再提交推送。
+
+### 准入、验收与止损阈值
+
+- **准入**：每页独立回答一个具体问题，有真实功能细节和真机截图、四语同步、带 FAQ 与指向对应产品页的描述性内链，不触碰第 8 节内容护栏。
+- **放量信号**：新页上线 4–8 周后收录率 ≥ 70%，且至少 1 个选题进入前 30 名 → 下月维持或小幅加量。
+- **止损信号**：新页收录率 < 70%，或上线 90 天 0 展示的页面占比 > 50% → 停止加页，回头收缩、合并或重写已有页。
+- **单页诊断**：某页连续 3 个月 0 展示 → 先查收录与搜索意图匹配，不要机械改标题；某词平均排名 11–30 且 CTR 偏低 → 优先改现有页。
+- **禁止**：改 slug 不做 301、只改一种语言、同一篇内容换词批量复制。

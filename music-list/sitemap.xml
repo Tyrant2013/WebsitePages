@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://xiaoweidev.app/music-list/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/music-list/zh-hans/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/music-list/zh-hant/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/"/>
@@ -97,8 +97,272 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/now-playing/"/>
   </url>
   <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/flip-clock-with-apple-music/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/flip-clock-with-apple-music/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/flip-clock-with-apple-music/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/flip-clock-with-apple-music/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/flip-clock-with-apple-music/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/flip-clock-with-apple-music/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/flip-clock-with-apple-music/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/apple-music-home-screen-widget/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/apple-music-home-screen-widget/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/apple-music-home-screen-widget/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/apple-music-home-screen-widget/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/apple-music-home-screen-widget/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/apple-music-home-screen-widget/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/apple-music-home-screen-widget/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/now-playing-on-your-clock/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/now-playing-on-your-clock/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/now-playing-on-your-clock/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/now-playing-on-your-clock/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/now-playing-on-your-clock/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/now-playing-on-your-clock/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/now-playing-on-your-clock/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/play-pause-skip-from-widget/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/play-pause-skip-from-widget/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/play-pause-skip-from-widget/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/play-pause-skip-from-widget/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/play-pause-skip-from-widget/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/play-pause-skip-from-widget/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/play-pause-skip-from-widget/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/album-artwork-colored-background/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/album-artwork-colored-background/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/album-artwork-colored-background/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/album-artwork-colored-background/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/album-artwork-colored-background/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/album-artwork-colored-background/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/album-artwork-colored-background/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/recent-tracks-and-recommended-playlists/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/recent-tracks-and-recommended-playlists/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/recent-tracks-and-recommended-playlists/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/recent-tracks-and-recommended-playlists/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/recent-tracks-and-recommended-playlists/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/recent-tracks-and-recommended-playlists/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/recent-tracks-and-recommended-playlists/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/like-songs-from-the-clock/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/like-songs-from-the-clock/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/like-songs-from-the-clock/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/like-songs-from-the-clock/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/like-songs-from-the-clock/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/like-songs-from-the-clock/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/like-songs-from-the-clock/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/small-medium-large-music-widgets/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/small-medium-large-music-widgets/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/small-medium-large-music-widgets/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/small-medium-large-music-widgets/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/small-medium-large-music-widgets/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/small-medium-large-music-widgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/small-medium-large-music-widgets/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/musickit-access-and-privacy/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/musickit-access-and-privacy/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/musickit-access-and-privacy/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/musickit-access-and-privacy/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/musickit-access-and-privacy/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/musickit-access-and-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/musickit-access-and-privacy/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/vlog/desk-clock-music-workflow/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/desk-clock-music-workflow/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hans/vlog/desk-clock-music-workflow/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/desk-clock-music-workflow/"/>
+  </url>
+  <url>
+    <loc>https://xiaoweidev.app/music-list/zh-hant/vlog/desk-clock-music-workflow/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/vlog/desk-clock-music-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaoweidev.app/music-list/vlog/desk-clock-music-workflow/"/>
+  </url>
+  <url>
     <loc>https://xiaoweidev.app/music-list/support/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/support/"/>
@@ -106,7 +370,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/music-list/zh-hans/support/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/support/"/>
@@ -114,7 +378,7 @@
   </url>
   <url>
     <loc>https://xiaoweidev.app/music-list/zh-hant/support/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://xiaoweidev.app/music-list/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xiaoweidev.app/music-list/zh-hans/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xiaoweidev.app/music-list/zh-hant/support/"/>

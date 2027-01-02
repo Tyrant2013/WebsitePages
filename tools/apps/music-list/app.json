@@ -6,7 +6,7 @@
   "app_store_url": "https://apps.apple.com/app/id6469257865",
   "app_store_id": "6469257865",
   "email": "knowtimefeeback@163.com",
-  "last_modified": "2026-12-30",
+  "last_modified": "2027-01-01",
   "operating_system": "iOS, iPadOS",
   "category": "MusicApplication",
   "default_locale": "en",
@@ -63,6 +63,61 @@
       "key": "now-playing",
       "slug": "now-playing",
       "kind": "landing"
+    },
+    {
+      "key": "vlog",
+      "slug": "vlog",
+      "kind": "vlog_hub"
+    },
+    {
+      "key": "flip-clock-with-apple-music",
+      "slug": "vlog/flip-clock-with-apple-music",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "apple-music-home-screen-widget",
+      "slug": "vlog/apple-music-home-screen-widget",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "now-playing-on-your-clock",
+      "slug": "vlog/now-playing-on-your-clock",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "play-pause-skip-from-widget",
+      "slug": "vlog/play-pause-skip-from-widget",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "album-artwork-colored-background",
+      "slug": "vlog/album-artwork-colored-background",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "recent-tracks-and-recommended-playlists",
+      "slug": "vlog/recent-tracks-and-recommended-playlists",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "like-songs-from-the-clock",
+      "slug": "vlog/like-songs-from-the-clock",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "small-medium-large-music-widgets",
+      "slug": "vlog/small-medium-large-music-widgets",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "musickit-access-and-privacy",
+      "slug": "vlog/musickit-access-and-privacy",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "desk-clock-music-workflow",
+      "slug": "vlog/desk-clock-music-workflow",
+      "kind": "vlog_post"
     },
     {
       "key": "support",

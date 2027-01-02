@@ -907,6 +907,262 @@ PAGES["recovery-vs-readiness"] = {
     "card_text": "What the labels mean and why the comparison matters more.",
 }
 
+PAGES["how-to-read-your-recovery-score"] = {
+    "title": "How to Read Your Recovery Score: A Practical Guide | Modii",
+    "description": "What a daily recovery score is actually comparing, which signals sit behind it, and how to read a number alongside sleep, trends and how you feel.",
+    "eyebrow": "Guide · Recovery",
+    "h1": "How to read your recovery score, without over-reading it.",
+    "lede": "A daily score is easy to glance at and easy to misread. This guide explains what a recovery score compares against, which signals shape it, and how to turn one number into something you can actually use.",
+    "reading_time": "8 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-today",
+    "hero_alt": "Modii Today screen on iPhone, showing the Recovery score beside the signals that shaped it.",
+    "keywords": ["recovery score", "how to read recovery score", "recovery tracker", "personal baseline", "HRV"],
+    "key_points": [
+        "A recovery score is a summary of several overnight signals, not a health grade.",
+        "The useful comparison is against your own recent pattern, not a population average.",
+        "Read the number beside its contributing signals, especially sleep and resting heart rate.",
+        "Seven days show a starting pattern; a longer window smooths out ordinary ups and downs.",
+        "How you feel has a vote. Modii is a wellness tool, not a medical device.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The basic idea",
+            "h2": "What a recovery score is actually saying.",
+            "paragraphs": [
+                "When you open a recovery app in the morning, the first thing you see is usually a single number. It is tempting to treat that number like a grade. It is better understood as a short summary: given last night's signals, how much room does today seem to have compared with your own recent normal?",
+                "That phrasing matters. A recovery score does not measure your health in general, does not predict how you will perform, and does not place you on a scale shared with other people. It describes a day, relative to a baseline built from your own past days.",
+                "If you are new to the term, [Recovery vs. readiness](page:recovery-vs-readiness) explains why different apps use different labels for a similar daily read.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-today-recovery",
+                    "caption": "The daily read on Today: one score, with the signals that shaped it close by.",
+                }
+            ],
+        },
+        {
+            "eyebrow": "Behind the number",
+            "h2": "Look at the signals, not just the score.",
+            "paragraphs": [
+                "A number on its own cannot tell you why it moved. The useful habit is to open the breakdown before drawing a conclusion. In [Modii's Recovery view](page:recovery-tracker), the score sits together with HRV, resting heart rate, sleep, respiratory rate, wrist temperature and blood oxygen from Apple Health.",
+                "Some of these signals are available on iPhone alone; others, such as sleep stages, wrist temperature and blood oxygen, depend on Apple Watch and the data Apple Health receives. Availability can also vary by device and settings, so the breakdown is a guide to what was actually included that day.",
+                "When several signals point in the same direction, the picture is easier to read. When they disagree, that is useful information too: a good-looking sleep score beside a higher resting heart rate is a different morning from one where everything moved together.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-recovery-factors",
+                    "caption": "The contributing signals give the score its context.",
+                }
+            ],
+        },
+        {
+            "eyebrow": "The comparison",
+            "h2": "Your baseline is the reference point.",
+            "paragraphs": [
+                "The same score can mean different things for two people, and even for the same person in two different months. HRV, resting heart rate and sleep needs vary widely. That is why a comparison against your own recent range is more useful than any universal target.",
+                "In Modii, the seven-day view is included so you can see how today sits inside a short pattern. Modii Pro adds 30, 90 and 365 days and a longer personal baseline, which helps when you want to separate an ordinary rough week from a slower change. Purchase options are shown in the App Store; prices are shown there.",
+                "[What is HRV?](page:what-is-hrv) goes deeper into why one signal needs a baseline before it says much.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-insights-range",
+                    "caption": "A longer window gives the daily number a steadier point of comparison.",
+                }
+            ],
+        },
+        {
+            "eyebrow": "When they disagree",
+            "h2": "What if the score and how you feel do not match?",
+            "paragraphs": [
+                "It happens often. You may feel fine while the number is lower, or feel heavy while the score looks encouraging. Neither side is automatically wrong. Overnight signals capture part of the picture, while how you feel also reflects things a morning reading cannot see, from the pace of the previous day to a long week.",
+                "Treat a mismatch as a reason to slow down and add context, not as a reason to discard either the number or your own experience. If you want a fuller walk through different mornings with similar readings, [Four kinds of morning](page:four-kinds-of-morning) looks at that question through concrete examples.",
+            ],
+        },
+        {
+            "eyebrow": "Common misreadings",
+            "h2": "Four ways to over-read a daily score.",
+            "paragraphs": [
+                "Most frustration with recovery scores comes from asking the number to do something it was never built to do.",
+            ],
+            "bullets": [
+                "Treating one lower morning as a verdict. A single night is a data point, not a trend; look across several days first.",
+                "Comparing your score with someone else's. Baselines and devices differ, so the numbers are not interchangeable.",
+                "Using the score to predict performance. It is a summary of signals, not a promise about training or a demanding day.",
+                "Reading it as a medical assessment. Modii is a wellness tool, not a medical device, and cannot diagnose a condition.",
+            ],
+        },
+        {
+            "eyebrow": "A simple practice",
+            "h2": "A calm way to check in each morning.",
+            "paragraphs": [
+                "You do not need a complicated routine to use the score well. A few habits keep it helpful rather than noisy.",
+            ],
+            "bullets": [
+                "Look at the score and its signals together, in the same order most mornings.",
+                "Ask how today compares with your recent week before asking whether it is 'good' or 'bad'.",
+                "Let sleep and resting heart rate explain part of what changed.",
+                "Give how you feel a vote, and adjust the day accordingly.",
+                "If a health concern is behind what you are seeing, speak with a qualified professional.",
+            ],
+        },
+    ],
+    "faq": [
+        {
+            "q": "Is a higher recovery score always better?",
+            "a": "Not automatically. A higher reading often lines up with a morning that feels more rested, but the score is not a health grade. What matters more is how today sits inside your own recent pattern and what the contributing signals say.",
+        },
+        {
+            "q": "Why did my recovery score drop when I slept enough?",
+            "a": "A recovery score combines several signals, not sleep alone. HRV, resting heart rate, respiratory rate, wrist temperature and blood oxygen can each move for ordinary reasons such as training, a late meal, alcohol or a change in routine. Check the breakdown and a few days of context before drawing a conclusion.",
+        },
+        {
+            "q": "Do I need an Apple Watch to see a recovery score?",
+            "a": "You can use Modii on iPhone with the signals available in Apple Health. Sleep stages, wrist temperature and blood oxygen depend on Apple Watch and the data it provides, and availability varies by device and settings.",
+        },
+        {
+            "q": "Can the recovery score tell me when to train hard?",
+            "a": "It can be one input into that decision, alongside how you feel and what your week has looked like. It is not a performance prediction or a medical assessment. Modii is a wellness tool, not a medical device.",
+        },
+    ],
+    "related": ["recovery-tracker", "health-trends", "recovery-vs-readiness"],
+    "nav_label": "How to read your recovery score",
+    "card_title": "How to read your recovery score",
+    "card_text": "What the number compares, which signals shape it and how to use it calmly.",
+}
+
+PAGES["apple-watch-sleep-stages-explained"] = {
+    "title": "Apple Watch Sleep Stages, Explained Calmly | Modii",
+    "description": "What REM, core and deep sleep mean on Apple Watch, which night vitals appear with them, and how to read a night of sleep in context rather than as a grade.",
+    "eyebrow": "Guide · Sleep",
+    "h1": "Apple Watch sleep stages, explained without the pressure.",
+    "lede": "Sleep stages look precise on screen, but they are estimates meant to give a night some shape. Here is what each stage means, which night vitals sit beside them, and how to read the whole picture in Modii.",
+    "reading_time": "8 min read",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "updated_display": "January 1, 2027",
+    "hero_screen": "iphone-sleep",
+    "hero_alt": "Modii Sleep screen on iPhone, showing sleep stages and the rhythm of a night.",
+    "keywords": ["Apple Watch sleep stages", "sleep stages explained", "REM core deep sleep", "night vitals", "sleep tracker"],
+    "key_points": [
+        "Apple Watch estimates awake, REM, core and deep sleep from movement and heart rate signals.",
+        "Stage estimates are useful for seeing a night's shape, not a clinical measurement.",
+        "Night vitals such as respiratory rate, wrist temperature and blood oxygen add context where available.",
+        "Read duration, score, stages and the seven-night rhythm together rather than chasing one stage.",
+        "Sleep stages and night vitals depend on Apple Watch and Apple Health; Modii is a wellness tool, not a medical device.",
+    ],
+    "sections": [
+        {
+            "eyebrow": "The short answer",
+            "h2": "What the four stages describe.",
+            "paragraphs": [
+                "Apple Watch groups a night into awake, REM, core and deep sleep. These labels describe patterns in movement and heart rate during sleep, estimated by the Watch and stored in Apple Health. They are helpful for noticing the shape of a night, not a laboratory measurement of brain activity.",
+                "Most nights move through cycles rather than progressing neatly from one stage to the next and stopping. That is why a single night's percentages can shift quite a bit without anything being wrong.",
+                "If you want a shorter walk through the same topic, [Sleep score and stages](page:sleep-score-and-stages) looks at how a night reads in Modii day to day.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-sleep-rhythm",
+                    "caption": "A night's stages are easier to read as a rhythm than as a list of targets.",
+                }
+            ],
+        },
+        {
+            "eyebrow": "Stage by stage",
+            "h2": "Awake, REM, core and deep.",
+            "paragraphs": [
+                "Each label describes a different kind of night, and none of them is a number to maximise on its own.",
+            ],
+            "bullets": [
+                "Awake covers periods of wakefulness during the night. Brief awakenings are normal; the total matters more than any single moment.",
+                "REM is the stage associated with vivid dreams and changes in heart rate and breathing. It tends to make up a larger share of the later part of the night.",
+                "Core sleep is the largest share of most nights and covers the middle ground between light and deeper sleep.",
+                "Deep sleep is usually the smallest share and tends to cluster earlier in the night. It is often discussed, but there is no single target that applies to everyone.",
+            ],
+        },
+        {
+            "eyebrow": "Beyond stages",
+            "h2": "Night vitals add the other half of the context.",
+            "paragraphs": [
+                "Stages tell you how the night was arranged. Night vitals tell you more about what the body was doing during it. Depending on your Apple Watch model and settings, Apple Health may include respiratory rate, wrist temperature, blood oxygen and overnight heart rate.",
+                "These readings are most useful when compared with your own usual range. A wrist temperature a little above your normal baseline, or a respiratory rate that shifts for a few nights, can be a quieter clue than a stage percentage. None of them is a diagnosis on its own.",
+                "[Night vitals, explained](page:night-vitals-explained) covers each of these signals separately and what can influence them.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-sleep-vitals",
+                    "caption": "Night vitals sit beside the stages to give the night more context.",
+                }
+            ],
+        },
+        {
+            "eyebrow": "Inside Modii",
+            "h2": "How Modii reads a night of sleep.",
+            "paragraphs": [
+                "In [Modii's Apple Watch sleep view](page:apple-watch-sleep-tracker), duration, sleep score, stages and night vitals are kept together, so you can see the night as one picture rather than four separate numbers. The same sleep signals also feed into your daily Recovery score alongside HRV and resting heart rate.",
+                "The seven-day view shows how sleep and recovery move across a week. Modii Pro extends that view to 30, 90 and 365 days, which makes it easier to notice a sustained change in sleep rhythm rather than reacting to one night. Purchase options are shown in the App Store; prices are shown there.",
+                "If you are comparing labels across apps, [Recovery vs. readiness](page:recovery-vs-readiness) explains how Modii uses Recovery for its daily read.",
+            ],
+            "figures": [
+                {
+                    "image": "partial-today-sleep",
+                    "caption": "Sleep sits next to the other signals that shaped the morning's Recovery.",
+                }
+            ],
+        },
+        {
+            "eyebrow": "Common misreadings",
+            "h2": "Three traps in reading sleep stages.",
+            "paragraphs": [
+                "Stage charts are visually convincing, which makes them easy to over-interpret.",
+            ],
+            "bullets": [
+                "Chasing a fixed deep-sleep target. Stage proportions vary between people and from night to night, and no universal number defines a good night.",
+                "Treating one unusual night as a problem. Travel, a late bedtime, alcohol, a hot room or a restless night can all shift the estimate.",
+                "Reading the stage chart as a medical test. Apple Watch estimates are a wellness signal; Modii is a wellness tool, not a medical device.",
+            ],
+        },
+        {
+            "eyebrow": "A simple practice",
+            "h2": "How to read your sleep without chasing it.",
+            "paragraphs": [
+                "The most useful questions are usually about rhythm rather than a single night's percentages.",
+            ],
+            "bullets": [
+                "Start with duration and how rested you feel, then look at stages for shape.",
+                "Compare a night with your own recent week instead of a general target.",
+                "Read night vitals alongside the stages, not as isolated red or green lights.",
+                "Notice whether a change lasts several nights before changing your routine.",
+                "If you have an ongoing sleep concern, speak with a qualified professional.",
+            ],
+        },
+    ],
+    "faq": [
+        {
+            "q": "Are Apple Watch sleep stages accurate?",
+            "a": "They are estimates based on movement and heart rate, useful for seeing the general shape of a night. They are not a clinical sleep study and should not be read as a diagnosis. Night-to-night variation is expected.",
+        },
+        {
+            "q": "How much deep sleep should I get?",
+            "a": "There is no single target that applies to everyone. Deep sleep is usually a smaller share of the night and tends to vary with age, routine and the night itself. Looking at your own pattern over several nights is more useful than chasing a fixed number.",
+        },
+        {
+            "q": "Do I need Apple Watch to use Modii's sleep view?",
+            "a": "Sleep duration and basic information can come from Apple Health on iPhone. Sleep stages and night vitals such as wrist temperature and blood oxygen depend on Apple Watch and the data it provides; availability varies by device and settings.",
+        },
+        {
+            "q": "Why do my sleep stages change so much from night to night?",
+            "a": "Bedtime, room temperature, alcohol, late meals, training, travel and how firmly the Watch sits on your wrist can all influence the estimate. A single night is a snapshot; several nights show a steadier rhythm.",
+        },
+    ],
+    "related": ["apple-watch-sleep-tracker", "health-trends", "hrv-tracker"],
+    "nav_label": "Apple Watch sleep stages",
+    "card_title": "Apple Watch sleep stages, explained",
+    "card_text": "What REM, core and deep sleep mean, and how night vitals add context.",
+}
+
 # Vlog ----------------------------------------------------------------------
 
 PAGES["vlog"] = {

@@ -12,7 +12,7 @@
   "app_store_url": "https://apps.apple.com/app/id6451414190",
   "app_store_id": "6451414190",
   "email": "knowtimefeeback@163.com",
-  "last_modified": "2026-12-29",
+  "last_modified": "2027-01-01",
   "operating_system": "iOS, iPadOS",
   "category": "ProductivityApplication",
   "default_locale": "en",
@@ -94,6 +94,61 @@
       "key": "focus-timer",
       "slug": "focus-timer",
       "kind": "landing"
+    },
+    {
+      "key": "vlog",
+      "slug": "vlog",
+      "kind": "vlog_hub"
+    },
+    {
+      "key": "daily-habit-targets-and-check-ins",
+      "slug": "vlog/daily-habit-targets-and-check-ins",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "home-screen-habit-widgets",
+      "slug": "vlog/home-screen-habit-widgets",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "habit-streaks-and-badges-explained",
+      "slug": "vlog/habit-streaks-and-badges-explained",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "pausing-a-habit-without-losing-history",
+      "slug": "vlog/pausing-a-habit-without-losing-history",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "completion-rate-and-monthly-statistics",
+      "slug": "vlog/completion-rate-and-monthly-statistics",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "habit-reminders-that-follow-your-schedule",
+      "slug": "vlog/habit-reminders-that-follow-your-schedule",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "focus-timer-sessions-and-breaks",
+      "slug": "vlog/focus-timer-sessions-and-breaks",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "todos-and-habits-in-one-app",
+      "slug": "vlog/todos-and-habits-in-one-app",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "vitality-points-and-rewards",
+      "slug": "vlog/vitality-points-and-rewards",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "habit-data-privacy-and-icloud-sync",
+      "slug": "vlog/habit-data-privacy-and-icloud-sync",
+      "kind": "vlog_post"
     },
     {
       "key": "support",

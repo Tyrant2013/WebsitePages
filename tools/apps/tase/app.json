@@ -6,7 +6,7 @@
   "app_store_url": "https://apps.apple.com/app/id1641620172",
   "app_store_id": "1641620172",
   "email": "knowtimefeeback@163.com",
-  "last_modified": "2026-12-29",
+  "last_modified": "2027-01-01",
   "operating_system": "iOS",
   "category": "FinanceApplication",
   "default_locale": "en",
@@ -44,14 +44,101 @@
     }
   ],
   "pages": [
-    {"key": "home", "slug": "", "kind": "home"},
-    {"key": "expense-tracker", "slug": "expense-tracker", "kind": "landing"},
-    {"key": "budget-tracker", "slug": "budget-tracker", "kind": "landing"},
-    {"key": "spending-statistics", "slug": "spending-statistics", "kind": "landing"},
-    {"key": "bookkeeping-widget", "slug": "bookkeeping-widget", "kind": "landing"},
-    {"key": "periodic-bookkeeping", "slug": "periodic-bookkeeping", "kind": "landing"},
-    {"key": "support", "slug": "support", "kind": "support"},
-    {"key": "privacy", "slug": "privacy", "kind": "privacy"}
+    {
+      "key": "home",
+      "slug": "",
+      "kind": "home"
+    },
+    {
+      "key": "expense-tracker",
+      "slug": "expense-tracker",
+      "kind": "landing"
+    },
+    {
+      "key": "budget-tracker",
+      "slug": "budget-tracker",
+      "kind": "landing"
+    },
+    {
+      "key": "spending-statistics",
+      "slug": "spending-statistics",
+      "kind": "landing"
+    },
+    {
+      "key": "bookkeeping-widget",
+      "slug": "bookkeeping-widget",
+      "kind": "landing"
+    },
+    {
+      "key": "periodic-bookkeeping",
+      "slug": "periodic-bookkeeping",
+      "kind": "landing"
+    },
+    {
+      "key": "vlog",
+      "slug": "vlog",
+      "kind": "vlog_hub"
+    },
+    {
+      "key": "daily-expense-tracking-habit",
+      "slug": "vlog/daily-expense-tracking-habit",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "monthly-budget-daily-allowance",
+      "slug": "vlog/monthly-budget-daily-allowance",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "subscriptions-and-installments-ledger",
+      "slug": "vlog/subscriptions-and-installments-ledger",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "home-screen-bookkeeping-widgets",
+      "slug": "vlog/home-screen-bookkeeping-widgets",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "where-did-the-money-go-category-statistics",
+      "slug": "vlog/where-did-the-money-go-category-statistics",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "calendar-and-daily-totals",
+      "slug": "vlog/calendar-and-daily-totals",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "csv-export-and-data-portability",
+      "slug": "vlog/csv-export-and-data-portability",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "privacy-first-offline-ledger",
+      "slug": "vlog/privacy-first-offline-ledger",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "wallets-notes-and-receipt-photos",
+      "slug": "vlog/wallets-notes-and-receipt-photos",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "week-month-year-spending-review",
+      "slug": "vlog/week-month-year-spending-review",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "support",
+      "slug": "support",
+      "kind": "support"
+    },
+    {
+      "key": "privacy",
+      "slug": "privacy",
+      "kind": "privacy"
+    }
   ],
   "theme": {
     "bg": "#FBF6EA",
@@ -68,13 +155,37 @@
     "shadow": "0 22px 50px rgba(78, 57, 22, 0.14)"
   },
   "screens": {
-    "home": {"width": 720, "height": 1565},
-    "budget": {"width": 720, "height": 1565},
-    "balance": {"width": 720, "height": 1565},
-    "calendar": {"width": 720, "height": 1565},
-    "jar": {"width": 720, "height": 1565},
-    "entry": {"width": 720, "height": 1565},
-    "trend": {"width": 720, "height": 1565},
-    "cats": {"width": 720, "height": 1565}
+    "home": {
+      "width": 720,
+      "height": 1565
+    },
+    "budget": {
+      "width": 720,
+      "height": 1565
+    },
+    "balance": {
+      "width": 720,
+      "height": 1565
+    },
+    "calendar": {
+      "width": 720,
+      "height": 1565
+    },
+    "jar": {
+      "width": 720,
+      "height": 1565
+    },
+    "entry": {
+      "width": 720,
+      "height": 1565
+    },
+    "trend": {
+      "width": 720,
+      "height": 1565
+    },
+    "cats": {
+      "width": 720,
+      "height": 1565
+    }
   }
 }

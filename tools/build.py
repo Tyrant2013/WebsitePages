@@ -61,6 +61,8 @@ PAGE_META = [
     {"key": "guides", "slug": "guides", "kind": "guides_hub"},
     {"key": "what-is-hrv", "slug": "guides/what-is-hrv", "kind": "guide"},
     {"key": "recovery-vs-readiness", "slug": "guides/recovery-vs-readiness", "kind": "guide"},
+    {"key": "how-to-read-your-recovery-score", "slug": "guides/how-to-read-your-recovery-score", "kind": "guide"},
+    {"key": "apple-watch-sleep-stages-explained", "slug": "guides/apple-watch-sleep-stages-explained", "kind": "guide"},
     {"key": "vlog", "slug": "vlog", "kind": "vlog_hub"},
     {"key": "reading-hrv", "slug": "vlog/reading-hrv", "kind": "vlog_post"},
     {"key": "hrv-and-sleep", "slug": "vlog/hrv-and-sleep", "kind": "vlog_post"},

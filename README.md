@@ -19,13 +19,14 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 - 根目录是**双语开发者作品集**：English（`/`）与简体中文（`/zh-hans/`），共 2 个可收录页面。
 - 作品集收录 **8 款应用**：Modii、TaSe、Music-list、HabitKit、HiFocos、PX Clock、MoAppDev、PickPix；每款都有图标、当前 App Store 名称、简介与跳转。
 - Modii 在作品集中使用深绿色卡片，点击进入它的独立官网；其余应用直接前往 App Store。
-- Modii 品牌官网：四语 **116 个本地化页面**（每语 29 页），位于 `/modii/` 下。
-- 根 `sitemap.xml` 是索引，包含 `sitemap-hub.xml`（2 个作品集 URL）、`modii/sitemap.xml`（116 个 Modii URL）与 7 个独立 App 站点的 sitemap。
-- 404 页面保持 `noindex`；作品集与 Modii 页面均可被检索。
+- Modii 品牌官网：四语 **164 个本地化页面**（每语 41 页），位于 `/modii/` 下。
+- 7 个独立 App 官网共 **344 个本地化页面**：HabitKit 80、PX Clock 95、TaSe 57、Music-list 51、HiFocos 28、PickPix 21、MoAppDev 12；其中 HabitKit、PX Clock、TaSe、Music-list 各含 10 篇 Vlog。
+- 根 `sitemap.xml` 是索引，包含 `sitemap-hub.xml`（2 个作品集 URL）、`modii/sitemap.xml`（164 个 Modii URL）与 7 个独立 App 站点的 sitemap。
+- 404 页面保持 `noindex`；作品集、Modii 与各 App 页面均可被检索。
 - 图片、CSS、favicon、PWA 图标、Modii 四语 OG 图与作品集中英 OG 图均已生成并提交。
 - 站点不设置广告或分析 JavaScript，也不加载第三方字体、CDN 或外部脚本。
 
-当前生成日期：2026-12-30。作品集联系邮箱：`zhuangxiaowei_dev@163.com`。Modii 支持邮箱：`knowtimefeeback@163.com`。
+当前全站共 **511 个 HTML 页面**（含 404），最近一次生成与校验：2027-01-01。作品集联系邮箱：`zhuangxiaowei_dev@163.com`。Modii 支持邮箱：`knowtimefeeback@163.com`。
 
 ## 开发者作品集
 
@@ -64,6 +65,8 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 | Guides | `/modii/guides/` | 指南首页 |
 | What is HRV? | `/modii/guides/what-is-hrv/` | HRV 入门指南 |
 | Recovery vs. readiness | `/modii/guides/recovery-vs-readiness/` | 两个概念的区别 |
+| How to read your recovery score | `/modii/guides/how-to-read-your-recovery-score/` | 恢复度分数的参照基线、信号明细与常见误读 |
+| Apple Watch sleep stages, explained | `/modii/guides/apple-watch-sleep-stages-explained/` | 清醒/REM/核心/深睡与夜间体征的语境读法 |
 | Vlog | `/modii/vlog/` | Vlog 列表，慢读身体信号 |
 | Reading HRV | `/modii/vlog/reading-hrv/` | Vlog 首篇：HRV 入门、个人基线，以及如何在 Modii 查看 HRV |
 | HRV and sleep | `/modii/vlog/hrv-and-sleep/` | 睡眠与 HRV：一夜没睡好如何影响晨间读数，睡眠时长与规律如何补上上下文 |
@@ -79,6 +82,16 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 | Steps and distance | `/modii/vlog/steps-and-distance/` | 步数与距离：步数、距离与七天的步行节奏 |
 | Movement and exercise | `/modii/vlog/movement-and-exercise/` | 活动与锻炼：活动分钟、锻炼分钟与什么才算训练 |
 | Health data and daily attention | `/modii/vlog/health-data-and-daily-attention/` | 健康数据与每日关注：健康信号和每日目标如何构成一天的两半 |
+| Resting heart rate and recovery | `/modii/vlog/resting-heart-rate-and-recovery/` | 静息心率与恢复读数的关系 |
+| Sleep score and stages | `/modii/vlog/sleep-score-and-stages/` | 睡眠评分与阶段在一天中的读法 |
+| Sleep consistency | `/modii/vlog/sleep-consistency/` | 作息一致性比单晚时长更能说明什么 |
+| What moves your recovery score | `/modii/vlog/what-moves-your-recovery-score/` | 哪些日常因素会推动恢复度分数 |
+| Score vs. how you feel | `/modii/vlog/score-vs-how-you-feel/` | 分数与自我感受不一致时如何理解 |
+| Apple Health privacy | `/modii/vlog/apple-health-privacy/` | 健康数据留在设备、不上传的边界说明 |
+| Water logging habit | `/modii/vlog/water-logging-habit/` | 饮水记录与提醒如何融入每日目标 |
+| Perfect Day, streaks and awards | `/modii/vlog/perfect-day-streaks-and-awards/` | Perfect Day、连续与徽章的奖励逻辑 |
+| Outdoor route recording | `/modii/vlog/outdoor-route-recording/` | iPhone 户外路线记录与 Pro 入口 |
+| Night vitals explained | `/modii/vlog/night-vitals-explained/` | 夜间呼吸率、手腕温度、血氧等体征解读 |
 | Pricing | `/modii/pricing/` | Monthly / Annual / Lifetime，无硬编码价格 |
 | Support | `/modii/support/` | 联系邮箱与常见问题 |
 | Privacy | `/modii/privacy/` | App 内隐私政策原文 + 本网站说明 |
@@ -88,7 +101,9 @@ Xiaowei 的开发者作品集与 Modii 官网。根目录是 **Xiaowei's Indie D
 
 Modii 首页的“2.1 新功能”区展示四语每日目标详情、饮水记录与提醒、步数与路线截图；首页文案与 Pro 列表同步加入 iPhone 户外路线记录。
 
-Vlog 的 HRV 系列把主题与产品串联起来：首篇是入门，之后分别从睡眠、训练、压力、测量条件与个人基线五个角度展开。Issue 02 再从四个早晨、身体长期视角、一周形状、每日四件小事、Apple Watch、步数与距离、活动与锻炼，以及健康数据与每日关注八个角度写作。每篇正文都链接到 HRV 与恢复度页面，结尾提供 FAQ、相关阅读和 App Store 下载；HRV 追踪页的 FAQ 也回链到 Vlog 文章。所有 Modii 页面的 `SoftwareApplication` 结构化数据列出 Recovery、HRV、Sleep、Readiness、Insights、Daily goals，`description` 明确包含 HRV、静息心率与睡眠；文章使用 `BlogPosting`，并关联 Modii 应用与关键词。
+Vlog 的 HRV 系列把主题与产品串联起来：首篇是入门，之后分别从睡眠、训练、压力、测量条件与个人基线五个角度展开。Issue 02 再从四个早晨、身体长期视角、一周形状、每日四件小事、Apple Watch、步数与距离、活动与锻炼，以及健康数据与每日关注八个角度写作。Issue 03 再补十条：静息心率、睡眠评分与阶段、作息一致性、恢复度分数成因、分数与感受、Apple Health 隐私、饮水记录、Perfect Day 与徽章、户外路线记录、夜间体征。每篇正文都链接到 HRV 与恢复度页面，结尾提供 FAQ、相关阅读和 App Store 下载；HRV 追踪页的 FAQ 也回链到 Vlog 文章。所有 Modii 页面的 `SoftwareApplication` 结构化数据列出 Recovery、HRV、Sleep、Readiness、Insights、Daily goals，`description` 明确包含 HRV、静息心率与睡眠；文章使用 `BlogPosting`，并关联 Modii 应用与关键词。
+
+指南现有 4 篇：HRV 入门、恢复度与准备度之辨，以及 2027-01-01 新增的「如何阅读恢复度分数」与「Apple Watch 睡眠阶段解读」。指南是操作型参考，与 Vlog 的叙事角度区分；Guides 列表由 `GUIDE_KEYS` 自动列举，使用 `Article` 结构化数据。
 
 Vlog 配图素材库位于 `modii/assets/img/library/`：完整界面已按现有命名放入 `screens/<locale>/`，可直接作为文章 `hero_screen`；局部特写、四语 alt 文本、数值场景与尺寸说明见该目录的 `README.md` 和 `manifest.json`。
 
@@ -113,31 +128,19 @@ WebsitePages/
   assets/
     hub.css                  作品集样式
     hub-apps.css             由 tools/build.py 根据 hub.json 生成
+    vlog.css                 各 App 站 Vlog 栏目的共享样式
     img/apps/                各 App 图标
     img/og/portfolio-*.jpg   作品集中英 OG 图
     img/favicon*、apple-touch-icon.png
   docs/
-    SEO-KEYWORDS.md          关键词、意图映射与上线检查
+    SEO-KEYWORDS.md          关键词、意图映射、月度产出与上线检查
     preview/                 README 用截图
   modii/
     index.html               英文首页
     ...
-    sitemap.xml              116 个 Modii 页面的多语言 sitemap
-    vlog/index.html          Vlog 列表（每语一份）
-    vlog/reading-hrv/index.html  首篇 Vlog：慢读 HRV（每语一份）
-    vlog/hrv-and-sleep/index.html      HRV 与睡眠（每语一份）
-    vlog/hrv-and-training/index.html   HRV 与训练（每语一份）
-    vlog/hrv-and-stress/index.html     HRV 与压力（每语一份）
-    vlog/how-to-measure-hrv/index.html 如何测量 HRV（每语一份）
-    vlog/hrv-baseline/index.html       HRV 基线（每语一份）
-    vlog/four-kinds-of-morning/index.html 四个早晨（每语一份）
-    vlog/body-over-time/index.html     身体，不只看今天（每语一份）
-    vlog/what-a-week-shows/index.html  一周能看见什么（每语一份）
-    vlog/four-small-things/index.html  四件小事（每语一份）
-    vlog/on-the-wrist/index.html       手腕上（每语一份）
-    vlog/steps-and-distance/index.html 步数与距离（每语一份）
-    vlog/movement-and-exercise/index.html 活动与锻炼（每语一份）
-    vlog/health-data-and-daily-attention/index.html 健康数据与每日关注（每语一份）
+    sitemap.xml              164 个 Modii 页面的多语言 sitemap
+    guides/                  4 篇指南（每语一份，见上表）
+    vlog/                    Vlog 列表 + 24 篇文章（每语一份，见上表）
     site.webmanifest
     assets/
       css/site.css
@@ -146,14 +149,18 @@ WebsitePages/
       img/hero/<locale>/     首页裁切设备图、Watch 卡片
       img/og/<locale>.jpg    Modii OG 分享图
       icons/                 favicon、PWA、Apple Touch 图标
+  <app-id>/                  7 个独立 App 官网与各自的 sitemap.xml
   tools/
-    build.py                 静态站生成器
+    build.py                 静态站生成器（Modii 与作品集）
+    appsite.py               独立 App 站生成器（含 vlog_hub / vlog_post）
     check_site.py            链接、SEO、JSON-LD、sitemap 检查
     prepare_assets.py        从 Modii 上架图生成网页素材
+    prepare_app_assets.py    从各 App 上架图生成图标、截图与 OG 图
     extract_legal.py         从 Swift 源提取八篇法务文案
     config.json              Modii origin、base path、邮箱、四语配置
     hub.json                 作品集文案、应用列表、颜色、链接
     content/                 Modii 四语内容（en / zh_hans / zh_hant / ja）
+    apps/<app-id>/           各独立 App 的 app.json、assets.json 与多语内容
     legal/legal.json         Modii 四语隐私政策与使用条款原文
 ```
 
@@ -184,7 +191,7 @@ python3 -m http.server 8099 --bind 127.0.0.1
 python3 -m pip install --user lxml
 ```
 
-检查范围包括 298 个 HTML 文件、内部链接和资源、图片宽高与 alt、标题与描述、hreflang、JSON-LD、FAQ、sitemap、法务原文一致性和根文件。当前版本通过；新增首页导航与四语 Vlog 页面另在 Chrome 引擎中复核，390 / 768 / 1024 / 1440 px 下无横向溢出。
+检查范围包括 511 个 HTML 文件、内部链接和资源、图片宽高与 alt、标题与描述、hreflang、JSON-LD、FAQ、sitemap、法务原文一致性和根文件。Modii 的期望页数由 `build.PAGE_META` 动态读取，新增指南或 Vlog 不需再改 `check_site.py`。当前版本通过；首页导航与四语 Vlog 页面另在 Chrome 引擎中复核，390 / 768 / 1024 / 1440 px 下无横向溢出。
 
 ## 更换域名（以后）
 
@@ -349,18 +356,28 @@ python3 tools/build.py
 python3 tools/check_site.py
 ```
 
-当前检查结果（2026-12-30）：
+当前检查结果（2027-01-01）：
 
-- 298 个 HTML 文件：116 个 Modii 本地化页面、7 个独立 App 的官网页面、2 个作品集页面与 404。
-- 12,398 个内部链接/资源引用，无缺失。
-- 1,181 张页面图片，均有 alt 与宽高。
-- 297 个 JSON-LD 块，类型完整。
-- 根 sitemap 为索引，包含作品集、Modii 与 7 个独立 App 站点的 sitemap。
+- 511 个 HTML 文件：164 个 Modii 本地化页面（41 页 × 4 语）、344 个独立 App 官网页面（HabitKit 80、PX Clock 95、TaSe 57、Music-list 51、HiFocos 28、PickPix 21、MoAppDev 12）、2 个作品集页面与 404。
+- 23,848 个内部链接/资源引用，无缺失。
+- 2,096 张页面图片，均有 alt 与宽高。
+- 510 个 JSON-LD 块，类型完整。
+- 根 sitemap 为索引，包含作品集、Modii 与 7 个独立 App 站点的 sitemap（9 个子 sitemap）。
 - 作品集 sitemap：2 个 URL，各 3 个 hreflang。
-- Modii sitemap：116 个 URL，每 URL 5 个 hreflang（含 x-default）。
+- Modii sitemap：164 个 URL，每 URL 5 个 hreflang（含 x-default）。
+- 各 App sitemap：与对应本地化页面数一致，每条 URL 带该 App 语言集合的 alternates 与 x-default。
 - 4 种语言的 Modii 隐私/条款正文与 `legal.json` 逐段一致。
 - 每语唯一 title / description；首页与四语 Vlog 页面在 390 / 768 / 1024 / 1440 px 下无横向溢出（Chrome 引擎复核）。
 - 根作品集页检查：8 张应用卡片、正确目标、应用名称与 `hub.json` 一致、JSON-LD 应用数量一致。
+
+## 内容规模与维护节奏
+
+站点已覆盖 8 款应用的功能落地页与多语内容，不再新增功能页。后续 SEO 产出以「信息型内容 + 已有页优化」为主：
+
+- **产出节奏**：每月 5–10 个新 URL（约 2 个独立选题 × 该站 3–5 种语言），四语同步；按站点轮转，不以单月批量堆页为目标。选题、验收与止损阈值见 [`docs/SEO-KEYWORDS.md`](docs/SEO-KEYWORDS.md) 第 12 节。
+- **固定动作**：每周看一次 Search Console 的查询/点击/索引覆盖率；每月优化 2–3 个已有页（优先平均排名 11–30 的词）；核对一次 App Store 名称、链接、地区与订阅披露。
+- **事件驱动更新**：App 版本功能、商店信息、法务原文、域名或 canonical 有变化时当天同步；没有变化时不动网页。
+- **新增 Modii 页面**：在 `tools/build.py` 的 `PAGE_META` 注册、四份内容模块补齐同 key 文案、更新 `docs/SEO-KEYWORDS.md`，然后重新 `build.py` + `check_site.py`。`check_site.py` 会自动按 `PAGE_META` 校验页数。
 
 ## 已知待办
 
@@ -368,8 +385,7 @@ python3 tools/check_site.py
   - `https://xiaoweidev.app/modii/support/`
   - `https://xiaoweidev.app/modii/privacy/`
   - `https://xiaoweidev.app/modii/`
-- 在 Google Search Console 和 Bing Webmaster Tools 验证正式域名，并提交 `https://xiaoweidev.app/sitemap.xml`。
-- 目前 Modii 指南为 2 篇；内容规划建议可继续增加到 2–4 篇，但新增页面需要先补关键词与内部链接。
+- 在 Google Search Console 和 Bing Webmaster Tools 验证正式域名，并提交 `https://xiaoweidev.app/sitemap.xml`；上线后以真实查询词校正后续选题。
 - 如果 `xiaoweidev.cn` 以同样内容继续在线，需要处理它与 `xiaoweidev.app` 作品集的重复内容关系。
 - 若未来加入分析、广告或客服工具，需要同步修改隐私声明、CSP 和相关 Cookie 行为。
 - Modii App 本身不在本仓库中；这里只负责官网内容。

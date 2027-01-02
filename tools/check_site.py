@@ -130,7 +130,9 @@ def expected_url(spec: dict, locale: str, slug: str) -> str:
 
 def expected_pages(spec: dict) -> int:
     if spec["id"] == "modii":
-        return 39
+        import build
+
+        return len(build.PAGE_META)
     return len(spec["pages"])
 
 

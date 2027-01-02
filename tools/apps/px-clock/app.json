@@ -6,7 +6,7 @@
   "app_store_url": "https://apps.apple.com/app/id1596562904",
   "app_store_id": "1596562904",
   "email": "knowtimefeeback@163.com",
-  "last_modified": "2026-12-29",
+  "last_modified": "2027-01-01",
   "operating_system": "iOS, iPadOS",
   "category": "LifestyleApplication",
   "default_locale": "en",
@@ -64,14 +64,101 @@
     }
   ],
   "pages": [
-    {"key": "home", "slug": "", "kind": "home"},
-    {"key": "full-screen-clock", "slug": "full-screen-clock", "kind": "landing"},
-    {"key": "clock-faces", "slug": "clock-faces", "kind": "landing"},
-    {"key": "clock-widgets", "slug": "clock-widgets", "kind": "landing"},
-    {"key": "time-tools", "slug": "time-tools", "kind": "landing"},
-    {"key": "standby-clock", "slug": "standby-clock", "kind": "landing"},
-    {"key": "support", "slug": "support", "kind": "support"},
-    {"key": "privacy", "slug": "privacy", "kind": "privacy"}
+    {
+      "key": "home",
+      "slug": "",
+      "kind": "home"
+    },
+    {
+      "key": "full-screen-clock",
+      "slug": "full-screen-clock",
+      "kind": "landing"
+    },
+    {
+      "key": "clock-faces",
+      "slug": "clock-faces",
+      "kind": "landing"
+    },
+    {
+      "key": "clock-widgets",
+      "slug": "clock-widgets",
+      "kind": "landing"
+    },
+    {
+      "key": "time-tools",
+      "slug": "time-tools",
+      "kind": "landing"
+    },
+    {
+      "key": "standby-clock",
+      "slug": "standby-clock",
+      "kind": "landing"
+    },
+    {
+      "key": "vlog",
+      "slug": "vlog",
+      "kind": "vlog_hub"
+    },
+    {
+      "key": "iphone-full-screen-desk-clock",
+      "slug": "vlog/iphone-full-screen-desk-clock",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "19-clock-faces-explained",
+      "slug": "vlog/19-clock-faces-explained",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "home-screen-clock-widget-guide",
+      "slug": "vlog/home-screen-clock-widget-guide",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "standby-nightstand-clock-setup",
+      "slug": "vlog/standby-nightstand-clock-setup",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "old-ipad-as-a-clock",
+      "slug": "vlog/old-ipad-as-a-clock",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "stopwatch-laps-and-countdown",
+      "slug": "vlog/stopwatch-laps-and-countdown",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "day-count-repeating-reminders",
+      "slug": "vlog/day-count-repeating-reminders",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "flip-card-clock-design",
+      "slug": "vlog/flip-card-clock-design",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "clock-app-without-account-or-ads",
+      "slug": "vlog/clock-app-without-account-or-ads",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "always-bright-screen-and-battery",
+      "slug": "vlog/always-bright-screen-and-battery",
+      "kind": "vlog_post"
+    },
+    {
+      "key": "support",
+      "slug": "support",
+      "kind": "support"
+    },
+    {
+      "key": "privacy",
+      "slug": "privacy",
+      "kind": "privacy"
+    }
   ],
   "theme": {
     "bg": "#F5F3EE",
@@ -88,13 +175,37 @@
     "shadow": "0 22px 50px rgba(44, 35, 22, 0.16)"
   },
   "screens": {
-    "default": {"width": 720, "height": 1561},
-    "skeuomorph": {"width": 720, "height": 1561},
-    "sunshine": {"width": 720, "height": 1561},
-    "duck": {"width": 720, "height": 1561},
-    "childlike": {"width": 720, "height": 1561},
-    "digital-a": {"width": 720, "height": 1561},
-    "daily": {"width": 720, "height": 1561},
-    "kitty": {"width": 720, "height": 1561}
+    "default": {
+      "width": 720,
+      "height": 1561
+    },
+    "skeuomorph": {
+      "width": 720,
+      "height": 1561
+    },
+    "sunshine": {
+      "width": 720,
+      "height": 1561
+    },
+    "duck": {
+      "width": 720,
+      "height": 1561
+    },
+    "childlike": {
+      "width": 720,
+      "height": 1561
+    },
+    "digital-a": {
+      "width": 720,
+      "height": 1561
+    },
+    "daily": {
+      "width": 720,
+      "height": 1561
+    },
+    "kitty": {
+      "width": 720,
+      "height": 1561
+    }
   }
 }

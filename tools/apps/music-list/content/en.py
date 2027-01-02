@@ -461,3 +461,1035 @@ PAGES["privacy"] = {
         {"type": "paragraph", "text": "Questions about privacy can be sent to knowtimefeeback@163.com."},
     ],
 }
+
+# Daily Vlog series
+UI.update({
+    "nav_vlog": "Vlog",
+    "vlog_read_more": "Read the story",
+    "vlog_in_this": "In this story",
+    "vlog_updated": "Updated",
+    "vlog_note_title": "About this article",
+    "vlog_note_text": "Music-list is an iPhone and iPad clock with Apple Music controls. It connects through MusicKit, does not require its own account, and uses a lifetime membership rather than a subscription.",
+    "vlog_home_eyebrow": "Vlog",
+    "vlog_home_title": "Notes on time and music",
+    "vlog_home_text": "Small guides to the clock, the widgets, playback controls and the way album artwork colours the screen.",
+    "vlog_home_all": "All Vlog stories"
+})
+
+PAGES.update({
+    "vlog": {
+        "title": "Music-list Vlog — Flip Clock, Apple Music Widgets and Controls",
+        "description": "Guides to the Music-list digital clock, Home Screen music widgets, now playing, playback controls, artwork backgrounds and MusicKit privacy.",
+        "keywords": "Music-list Vlog, flip clock Apple Music, Apple Music widget, now playing clock, iPhone desk clock",
+        "updated": "2027-01-01",
+        "eyebrow": "Vlog",
+        "h1": "Notes on time,\nand what is playing.",
+        "lede": "How the clock, the widgets and the Apple Music controls in Music-list work together on one screen.",
+        "list_eyebrow": "The series",
+        "list_title": "Every story",
+        "issue_label": "MUSIC-LIST JOURNAL",
+        "issue_number": "10",
+        "issue_topic": "Music",
+        "issue_note": "Clock · Widgets · Apple Music",
+        "related": [
+            "flip-clock",
+            "music-widget",
+            "now-playing"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Vlog",
+            "title": "Time and music, one screen.",
+            "text": "Download Music-list and let the clock show what is playing."
+        }
+    },
+    "flip-clock-with-apple-music": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · The clock",
+        "title": "A Flip Clock That Plays Apple Music | Music-list",
+        "description": "A large digital clock with date, weekday and the current song below, with Apple Music controls and blurred artwork behind the digits.",
+        "keywords": "flip clock Apple Music, digital clock with music, iPhone music clock, desk clock with playback, Music-list",
+        "h1": "A clock that knows\nwhat is playing.",
+        "lede": "Music-list puts the time, the date and the current track on the same screen, so the phone on the desk can be both a clock and a small music player.",
+        "card_title": "One screen for the time and the song",
+        "card_text": "Large digits, date and weekday, blurred artwork and Apple Music controls below.",
+        "hero_screen": "clock",
+        "hero_alt": "Music-list showing a large digital clock with date, weekday, blurred album artwork and the current song with controls.",
+        "key_points": [
+            "A large digital time face with a bundled clock font refreshes every second.",
+            "Date and weekday sit above the digits.",
+            "The current album artwork is blurred behind the whole screen.",
+            "Playback controls and the current song sit below the time."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · One surface",
+                "h2": "Why time and music belong together",
+                "paragraphs": [
+                    "A phone used as a desk clock is already sitting next to the speaker or the headphones. Showing the current song on that same screen saves the small ritual of opening a music app just to see what is playing or to skip a track.",
+                    "That is the idea behind the [flip-style digital clock](page:flip-clock) in Music-list: the time stays large and readable, while the track and its controls live directly underneath. Neither one has to be opened in a separate tab."
+                ]
+            },
+            {
+                "eyebrow": "02 · The digits",
+                "h2": "A clock you can read across the room",
+                "paragraphs": [
+                    "The time face uses a bundled clock font with large digits that refresh every second, so the display feels alive rather than frozen between minute marks. Date and weekday sit above the time, which is often all the calendar context a desk needs.",
+                    "Because the [clock is the main surface](page:flip-clock), the layout gives the digits the most space and keeps the song information secondary. You read the time first and notice the music a moment later."
+                ]
+            },
+            {
+                "eyebrow": "03 · The artwork",
+                "h2": "The background comes from the song",
+                "paragraphs": [
+                    "Instead of a fixed colour theme, Music-list blurs the current album artwork behind everything. When the track changes, the tone of the screen changes with it. There is no separate colour setting to tune, because the music itself supplies the palette.",
+                    "This also means the [artwork-coloured background](page:album-artwork-colored-background) is different for every playlist, which keeps a familiar desk clock from looking static all day."
+                ]
+            },
+            {
+                "eyebrow": "04 · The controls",
+                "h2": "Play, pause and skip below the digits",
+                "paragraphs": [
+                    "The song title and playback controls sit below the clock, connected to Apple Music through MusicKit. Previous, play or pause and next are within reach without leaving the clock; for the full picture of queue and playlists, the [now playing view](page:now-playing) is one step away.",
+                    "The same controls also appear in the [Home Screen widgets](page:apple-music-home-screen-widget), so you can keep the music close even when the clock app is not open."
+                ],
+                "bullets": [
+                    "Use the clock on a desk where the screen can stay visible.",
+                    "Read date and weekday above the large digits.",
+                    "Let the current artwork set the background tone.",
+                    "Use the controls below the time to pause or skip without switching apps."
+                ]
+            },
+            {
+                "eyebrow": "05 · Keeping it on",
+                "h2": "A note about the screen staying awake",
+                "paragraphs": [
+                    "Music-list does not change the system auto-lock setting. If you want the clock and song to stay visible on the desk, keep the phone on a charger and adjust Auto-Lock in iOS Settings, or use the [desk clock setup](page:desk-clock-music-workflow) as a starting point.",
+                    "Apple Music playback itself is handled by the system player through MusicKit. The app reads the current queue and sends control commands; it does not need its own account to do so."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Does the Music-list clock show seconds?",
+                "a": "Yes. The digital time face refreshes every second while the app is open."
+            },
+            {
+                "q": "Does Music-list keep the screen awake?",
+                "a": "No. The app does not change the iOS auto-lock setting. Keep the phone on a charger or adjust Auto-Lock in iOS Settings if you want the screen to stay on longer."
+            },
+            {
+                "q": "Can I change the clock colours?",
+                "a": "The background comes from the current album artwork blurred behind the digits, so it changes with the song rather than through a colour setting."
+            },
+            {
+                "q": "Do I need Apple Music to use the clock?",
+                "a": "The clock can run on its own, but showing the current track and using playback controls requires Apple Music access through MusicKit."
+            }
+        ],
+        "related": [
+            "flip-clock",
+            "now-playing",
+            "album-artwork-colored-background",
+            "apple-music-home-screen-widget"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Clock",
+            "title": "Let the clock show the song.",
+            "text": "Download Music-list and put time and music on the same screen."
+        }
+    },
+    "apple-music-home-screen-widget": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Widgets",
+        "title": "An Apple Music Widget With Playback Controls | Music-list",
+        "description": "Add Default or Colorful Music-list widgets in small, medium and large sizes to see artwork, the current song and playback controls on the Home Screen.",
+        "keywords": "Apple Music widget, music widget with controls, Home Screen music widget, iPhone song widget, Music-list",
+        "h1": "The current song,\nright on the Home Screen.",
+        "lede": "A clock widget shows the time. A Music-list widget shows the time beside the music and lets you pause or skip without opening an app.",
+        "card_title": "Music widgets with controls built in",
+        "card_text": "Default and Colorful styles, small, medium and large, playback included.",
+        "hero_screen": "widgets",
+        "hero_alt": "Music-list widgets in two styles showing album artwork, the current song and playback controls.",
+        "key_points": [
+            "Default and Colorful styles are available in small, medium and large sizes.",
+            "Artwork, the current song and playback controls live inside the widget.",
+            "Play, pause and skip work from the Home Screen.",
+            "The widget configuration can be changed after it is placed."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · Two styles",
+                "h2": "Default and Colorful",
+                "paragraphs": [
+                    "The [music widget](page:music-widget) comes in two styles. Default keeps the presentation restrained so the artwork and track title carry the page; Colorful leans into the colour of the cover for a livelier Home Screen.",
+                    "Both styles support small, medium and large sizes, so the choice of style is about the mood of the page rather than about losing a feature. You can change the configuration after placing the widget if it does not fit the layout."
+                ]
+            },
+            {
+                "eyebrow": "02 · Controls",
+                "h2": "Pause and skip without opening the app",
+                "paragraphs": [
+                    "What makes the widget more than a display is the controls inside it. Playback, previous and next sit alongside the artwork and song title, so a track you do not feel like listening to can be skipped from the Home Screen in one tap.",
+                    "This is the same control set found under the digits on the [flip-style clock](page:flip-clock), brought out to the surface you already see whenever you unlock the phone."
+                ]
+            },
+            {
+                "eyebrow": "03 · Adding it",
+                "h2": "Placing the widget on iOS",
+                "paragraphs": [
+                    "Long-press the Home Screen, open the widget gallery, find Music-list and pick a style and size. If you want a matching look across the phone, pair the widget with the [artwork-coloured clock](page:album-artwork-colored-background) so the same cover shapes both surfaces.",
+                    "Widgets refresh on a schedule set by iOS. Music-list asks for a refresh when the track changes, and opening the app forces the current state if a widget briefly shows an older song."
+                ]
+            },
+            {
+                "eyebrow": "04 · Membership",
+                "h2": "Trials and lifetime membership",
+                "paragraphs": [
+                    "The app can be tried first. When the trial is used up, the widget asks for the lifetime membership before it keeps updating. Music-list is not a recurring subscription; the membership is a one-time purchase through the App Store.",
+                    "Playback itself uses Apple Music through MusicKit, and Apple Music subscription availability is governed by Apple. The [privacy and access guide](page:musickit-access-and-privacy) explains the boundary between the two."
+                ],
+                "bullets": [
+                    "Pick Default for a calm page or Colorful to echo the cover art.",
+                    "Choose a size that leaves room for the controls to be tapped comfortably.",
+                    "Long-press to reconfigure a widget after adding it.",
+                    "Open the app once if a widget shows a song from a moment earlier."
+                ]
+            },
+            {
+                "eyebrow": "05 · Beyond the widget",
+                "h2": "When you want the queue and playlists",
+                "paragraphs": [
+                    "A widget is built for quick control. When you want to browse recent tracks, recommended playlists or likes, the [now playing screen](page:now-playing) inside the app gives you the wider view without leaving the same Apple Music connection.",
+                    "Together they cover two different moments: a tap on the way past the Home Screen, and a quieter browse when you actually choose what to hear next."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "How do I add a Music-list widget?",
+                "a": "Long-press the Home Screen, open the widget gallery, find Music-list and choose a style and size. You can reconfigure it later by long-pressing the widget."
+            },
+            {
+                "q": "Can I control playback from the widget?",
+                "a": "Yes. Play, pause, previous and next are built into the widget, so you can skip or pause a song without opening the app."
+            },
+            {
+                "q": "What widget sizes are supported?",
+                "a": "Both Default and Colorful styles support small, medium and large Home Screen sizes."
+            },
+            {
+                "q": "Why does the widget sometimes show an older song?",
+                "a": "Widgets refresh on a schedule set by iOS. Music-list requests a refresh on track changes; opening the app forces the current state."
+            }
+        ],
+        "related": [
+            "music-widget",
+            "small-medium-large-music-widgets",
+            "flip-clock",
+            "now-playing"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Widgets",
+            "title": "Put the controls where you see them.",
+            "text": "Download Music-list and add a music widget with playback controls to the Home Screen."
+        }
+    },
+    "now-playing-on-your-clock": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Now Playing",
+        "title": "See What Is Playing on Your iPhone Clock | Music-list",
+        "description": "Connect Apple Music to show the current track on the Music-list clock, control playback, like songs and open recent tracks and recommended playlists.",
+        "keywords": "now playing clock iPhone, Apple Music current song display, music clock app, recent playlists, Music-list",
+        "h1": "Know the song\nwithout looking away.",
+        "lede": "Music-list connects to Apple Music through MusicKit so the current track appears under the clock, with the controls right beside it.",
+        "card_title": "Now playing, right under the time",
+        "card_text": "Connect Apple Music once, then see, control and like the current track.",
+        "hero_screen": "connect",
+        "hero_alt": "Music-list showing the Apple Music connection screen and the link between clock and playback.",
+        "key_points": [
+            "One permission screen connects Apple Music through MusicKit.",
+            "Previous, play or pause and next sit under the clock digits.",
+            "The heart button likes the current song in the Apple Music library.",
+            "Recent tracks and recommended playlists are available in the app."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The connection",
+                "h2": "One permission screen",
+                "paragraphs": [
+                    "Music-list reads the current queue and controls playback through MusicKit, so it asks for music access once. Without that permission, the clock can still run, but the track title and playback controls cannot appear.",
+                    "The [now playing view](page:now-playing) keeps the Apple Music connection in the background: playback runs on the system player, and Music-list shows what that player is doing."
+                ]
+            },
+            {
+                "eyebrow": "02 · The track",
+                "h2": "What appears under the digits",
+                "paragraphs": [
+                    "On the [flip-style clock](page:flip-clock), the current song and its controls sit below the large time face, with the artwork blurred behind the digits. You can see what changed without opening another app or returning to a queue screen.",
+                    "If nothing is queued, Music-list loads recently played songs and uses a personal recommendation when there is no recent history, so the screen still has something useful to show."
+                ]
+            },
+            {
+                "eyebrow": "03 · The controls",
+                "h2": "Play, pause, skip and like",
+                "paragraphs": [
+                    "Previous, play or pause and next are the everyday controls. The heart button likes the current song through the music library, so the change follows your Apple Music account rather than staying inside Music-list.",
+                    "For quick control from another screen, the [Home Screen widget](page:apple-music-home-screen-widget) carries the same play and skip actions without opening the app."
+                ]
+            },
+            {
+                "eyebrow": "04 · Discovering",
+                "h2": "Recent tracks and recommended playlists",
+                "paragraphs": [
+                    "The clock is for what is playing now; browsing is for what to hear next. Music-list includes recent tracks and recommended playlists so you can move from a familiar song to a different corner of your library without leaving the same screen.",
+                    "That is a narrower, calmer alternative to a full music store: the [now playing page](page:now-playing) stays around what you already listen to and what Apple Music suggests from it."
+                ],
+                "bullets": [
+                    "Grant music access once to see the track and controls.",
+                    "Use the controls under the clock to pause or skip.",
+                    "Tap the heart to like a song in your Apple Music library.",
+                    "Open recent tracks or recommended playlists when you want a change."
+                ]
+            },
+            {
+                "eyebrow": "05 · Boundaries",
+                "h2": "Music-list is not a music service",
+                "paragraphs": [
+                    "Playback comes from Apple Music, and catalog availability depends on your Apple Music subscription and region. Music-list supplies the clock, the artwork background, the controls and the widgets around it.",
+                    "For details on what is read through MusicKit and what stays on the device, see [MusicKit access and privacy](page:musickit-access-and-privacy)."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Why does Music-list ask for music access?",
+                "a": "MusicKit needs permission to read the current queue and control playback. Without it, the clock runs but the track and controls cannot appear."
+            },
+            {
+                "q": "What plays if nothing is queued?",
+                "a": "Music-list loads recently played songs, and uses a personal recommendation when there is no recent history."
+            },
+            {
+                "q": "Does the like button change my Apple Music library?",
+                "a": "Yes. The heart likes the current song through the music library, so the change follows your Apple Music account."
+            },
+            {
+                "q": "Can I skip a song without opening the app?",
+                "a": "Yes. Both the clock's controls and the Home Screen widget include previous and next."
+            }
+        ],
+        "related": [
+            "now-playing",
+            "flip-clock",
+            "like-songs-from-the-clock",
+            "apple-music-home-screen-widget"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Now Playing",
+            "title": "See the song, keep the time.",
+            "text": "Download Music-list and connect Apple Music to bring now playing onto the clock."
+        }
+    },
+    "play-pause-skip-from-widget": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "5 min read",
+        "eyebrow": "Vlog · Controls",
+        "title": "Play, Pause and Skip Without Opening a Music App | Music-list",
+        "description": "How the playback controls in the Music-list clock and Home Screen widget let you pause, resume and skip Apple Music tracks in one tap.",
+        "keywords": "skip song from widget, pause music from Home Screen, Apple Music controls widget, iPhone music controls, Music-list",
+        "h1": "One tap, no detour\nthrough an app.",
+        "lede": "The smallest music interactions happen many times a day. Music-list puts play, pause and skip on the clock and in the widget.",
+        "card_title": "Controls where your thumb already is",
+        "card_text": "Pause, resume and skip Apple Music from the Home Screen or the clock.",
+        "hero_screen": "widgets",
+        "hero_alt": "Music-list widget showing artwork, song title and playback controls on the Home Screen.",
+        "key_points": [
+            "Play, pause, previous and next are built into the widget.",
+            "The same controls sit below the digits on the clock.",
+            "Playback runs through the Apple Music system player via MusicKit.",
+            "Widget refreshes follow an iOS schedule; opening the app forces the current state."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The small actions",
+                "h2": "Why skip and pause deserve one tap",
+                "paragraphs": [
+                    "Choosing an album is a deliberate task. Pausing a song when someone speaks, or skipping one that does not fit the moment, is not. Those small actions are better served by a visible control on a surface you already have open than by launching a full music app.",
+                    "Music-list places previous, play or pause and next inside the [Home Screen music widget](page:apple-music-home-screen-widget) and below the [digital clock](page:flip-clock), so either surface is enough."
+                ]
+            },
+            {
+                "eyebrow": "02 · From the Home Screen",
+                "h2": "Control a song while doing something else",
+                "paragraphs": [
+                    "When the phone is in your hand, the widget is often faster than the app. The artwork tells you what is playing, and the controls beside it let you pause or move on without navigating to a queue.",
+                    "Both Default and Colorful styles include playback controls, in small, medium and large sizes. The [widget size guide](page:small-medium-large-music-widgets) helps pick one where the buttons stay comfortable to tap."
+                ]
+            },
+            {
+                "eyebrow": "03 · From the clock",
+                "h2": "Control music while the phone sits on the desk",
+                "paragraphs": [
+                    "When the phone is propped up on a desk, the [clock face](page:flip-clock) becomes the remote: time above, song and controls below. It is a natural fit for a kitchen or work table where the phone stays visible and you do not want to pick it up.",
+                    "For likes and browsing, the [now playing screen](page:now-playing) is one tap away, but pause and skip never require leaving the clock."
+                ]
+            },
+            {
+                "eyebrow": "04 · What happens behind the tap",
+                "h2": "MusicKit and the system player",
+                "paragraphs": [
+                    "Music-list does not run its own playback engine. It sends control commands through MusicKit to the Apple Music system player, which means the same song continues seamlessly whether you tap the widget, the clock or another Apple Music interface.",
+                    "Because iOS schedules widget updates, a widget can occasionally show the previous track for a moment. Music-list requests a refresh on track changes; opening the app synchronises the display immediately."
+                ],
+                "bullets": [
+                    "Use the widget when the phone is in your hand.",
+                    "Use the clock controls when the phone is on the desk.",
+                    "Tap the heart on the clock if you want to like the current song.",
+                    "Open the app once if a widget looks a beat behind."
+                ]
+            },
+            {
+                "eyebrow": "05 · Staying in the flow",
+                "h2": "Fewer interruptions, same music",
+                "paragraphs": [
+                    "The point of putting controls in several places is not to add features, but to remove the detour between hearing something and reacting to it. The clock, the widget and the app all control the same Apple Music queue.",
+                    "If you are setting up the phone as a music clock on a desk, the [desk workflow](page:desk-clock-music-workflow) covers placement and screen-on behaviour as well."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Can I skip a track from the Home Screen widget?",
+                "a": "Yes. Previous, play or pause and next are built into all widget sizes in both Default and Colorful styles."
+            },
+            {
+                "q": "Does playback continue if I control it from the clock?",
+                "a": "Yes. Music-list controls the Apple Music system player through MusicKit, so the same playback continues across surfaces."
+            },
+            {
+                "q": "Why does the widget sometimes lag behind by one song?",
+                "a": "iOS schedules widget refreshes. Music-list asks for a refresh when the track changes, and opening the app forces the current state."
+            },
+            {
+                "q": "Can I like a song from the clock?",
+                "a": "Yes. The heart button on the now playing screen likes the current song in your Apple Music library."
+            }
+        ],
+        "related": [
+            "music-widget",
+            "flip-clock",
+            "small-medium-large-music-widgets",
+            "now-playing"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Controls",
+            "title": "Skip without switching apps.",
+            "text": "Download Music-list and put playback controls on the clock and Home Screen."
+        }
+    },
+    "album-artwork-colored-background": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "5 min read",
+        "eyebrow": "Vlog · Appearance",
+        "title": "How Album Artwork Colours the Clock Background | Music-list",
+        "description": "Music-list blurs the current album artwork behind the digits, so the clock's background changes with each song without a colour setting.",
+        "keywords": "album artwork clock background, music clock colours, blurred artwork iPhone, song cover background, Music-list",
+        "h1": "The cover chooses\nthe colour of the clock.",
+        "lede": "There is no colour picker in the Music-list clock. The current album artwork supplies the background, blurred behind the digits.",
+        "card_title": "A background that follows the music",
+        "card_text": "Blurred cover art behind large digits, changing with every song.",
+        "hero_screen": "clock",
+        "hero_alt": "Music-list clock with blurred album artwork behind large digital time and date.",
+        "key_points": [
+            "The current artwork is blurred behind the whole screen.",
+            "Date and weekday sit above the digits, with the song below.",
+            "The background changes with the song rather than with a colour setting.",
+            "Colorful widgets lean into the cover's palette on the Home Screen."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · No colour picker",
+                "h2": "A palette that comes from the music",
+                "paragraphs": [
+                    "Many clock apps offer a list of accent colours to choose from. Music-list takes a different route: it blurs the artwork of the current track and lays the digits over it. The screen's mood therefore belongs to what you are listening to rather than to a setting you chose once.",
+                    "On the [flip-style digital clock](page:flip-clock), date and weekday sit above the large time, the song and its controls sit below, and the blurred cover holds the whole composition together."
+                ]
+            },
+            {
+                "eyebrow": "02 · Legibility",
+                "h2": "Why the artwork is blurred",
+                "paragraphs": [
+                    "A sharp cover competing with large digits would make the time harder to read. Blurring turns the artwork into a field of colour and shape, so the clock remains the first thing you see while the song still gives the screen its tone.",
+                    "As tracks change, the background shifts gently without any animation demanding attention. That is why the [artwork background](page:flip-clock) works well on a desk where the phone stays on for long stretches."
+                ]
+            },
+            {
+                "eyebrow": "03 · On the Home Screen",
+                "h2": "Colorful widgets carry the same idea",
+                "paragraphs": [
+                    "The Colorful style of the [music widget](page:apple-music-home-screen-widget) leans into the cover's palette on the Home Screen, while Default keeps things more restrained. Both show the artwork, the current song and playback controls.",
+                    "If you want the clock and the Home Screen to feel like one setup, pairing the Colorful widget with the [clock face](page:flip-clock) keeps the same song colour present in both places."
+                ]
+            },
+            {
+                "eyebrow": "04 · Different music, different room",
+                "h2": "A small change every few minutes",
+                "paragraphs": [
+                    "A playlist with varied covers turns the desk clock into something that slowly changes colour over an afternoon. A quiet album keeps the screen calmer. Nothing has to be configured to get that effect; it follows the [now playing track](page:now-playing).",
+                    "This is also a gentle reminder that the clock and the player are the same surface rather than two unrelated apps."
+                ],
+                "bullets": [
+                    "Expect the background to change when the track changes.",
+                    "Use the clock across the room; the blur keeps digits readable.",
+                    "Choose Colorful widgets if you want the cover palette on the Home Screen too.",
+                    "There is no separate clock colour setting to maintain."
+                ]
+            },
+            {
+                "eyebrow": "05 · Access",
+                "h2": "What the app needs for artwork",
+                "paragraphs": [
+                    "Album artwork arrives with the Apple Music queue through MusicKit. When music access is granted, the clock can show the cover behind the time and the track below it; [MusicKit access and privacy](page:musickit-access-and-privacy) describes exactly what is read.",
+                    "If nothing is queued, Music-list falls back to recently played songs and personal recommendations, which still carry their own artwork."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Can I change the clock colours in Music-list?",
+                "a": "No separate colour setting is provided. The current album artwork is blurred behind the digits, so the background changes with the song."
+            },
+            {
+                "q": "Does the blurred artwork make the time hard to read?",
+                "a": "The artwork is blurred specifically so it becomes a field of colour behind the large digits rather than competing with them."
+            },
+            {
+                "q": "Do widgets use the same artwork?",
+                "a": "Yes. Both Default and Colorful widgets show the current artwork, with Colorful placing more emphasis on its palette."
+            },
+            {
+                "q": "What if nothing is queued?",
+                "a": "Music-list loads recently played songs, or a personal recommendation when there is no recent history, so the clock still has artwork and a track to display."
+            }
+        ],
+        "related": [
+            "flip-clock",
+            "music-widget",
+            "now-playing",
+            "desk-clock-music-workflow"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Appearance",
+            "title": "Let the music set the colour.",
+            "text": "Download Music-list and watch the clock change with every song."
+        }
+    },
+    "recent-tracks-and-recommended-playlists": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "5 min read",
+        "eyebrow": "Vlog · Discovery",
+        "title": "Recent Tracks and Recommended Playlists in Music-list | Music-list",
+        "description": "When nothing is queued, Music-list draws on recently played songs and personal recommendations so the clock still has music to show.",
+        "keywords": "recently played Apple Music, recommended playlists, empty queue music, Apple Music clock, Music-list",
+        "h1": "When the queue is empty,\nthe clock still has music.",
+        "lede": "A music clock looks odd with a blank space under the digits. Music-list fills it with recent tracks and recommendations from Apple Music.",
+        "card_title": "What plays when nothing is queued",
+        "card_text": "Recent songs first, personal recommendations when there is no history.",
+        "hero_screen": "connect",
+        "hero_alt": "Music-list Apple Music connection view that brings recent tracks and playlists onto the clock.",
+        "key_points": [
+            "Music-list loads recently played songs when no queue is active.",
+            "With no recent history, it uses a personal recommendation.",
+            "Recent tracks and recommended playlists are browsable in the app.",
+            "Artwork from those tracks also colours the clock background."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The empty queue",
+                "h2": "A common state, handled quietly",
+                "paragraphs": [
+                    "Most of the time a phone is not in the middle of a carefully built queue. If the clock showed an empty line beneath the digits whenever playback stopped, it would spend much of the day looking unfinished.",
+                    "Music-list handles that state by loading [recently played songs](page:now-playing), and when there is no recent history, a personal recommendation. The [clock face](page:flip-clock) keeps its song, artwork and controls without you having to start a playlist first."
+                ]
+            },
+            {
+                "eyebrow": "02 · Recent tracks",
+                "h2": "Starting from what you already like",
+                "paragraphs": [
+                    "Recently played songs are a practical starting point: familiar tracks, familiar artwork, no decision required. They also keep the [artwork-coloured background](page:album-artwork-colored-background) active, so the clock continues to reflect your library.",
+                    "Because the tracks come from your own listening history through Apple Music, the clock stays personal rather than turning into a generic radio display."
+                ]
+            },
+            {
+                "eyebrow": "03 · Playlists",
+                "h2": "Recommended playlists for a change",
+                "paragraphs": [
+                    "When you do want to choose something different, the [now playing view](page:now-playing) includes recommended playlists alongside recent tracks. It is a small, focused browsing surface that stays close to the music rather than opening a large store.",
+                    "The playlists sit in the same app that draws the clock, so moving from a quiet track to a longer listening session does not require a second app."
+                ]
+            },
+            {
+                "eyebrow": "04 · The controls",
+                "h2": "From discovery to playback in one place",
+                "paragraphs": [
+                    "Once a track or playlist is playing, the same controls under the clock and inside the [Home Screen widget](page:apple-music-home-screen-widget) take over. Previous, play or pause and next work across all surfaces because playback runs through the Apple Music system player.",
+                    "You can also like a song straight from the clock if it turns out to be a good find; that action writes back to your Apple Music library."
+                ],
+                "bullets": [
+                    "Expect recently played songs when no queue is set.",
+                    "Look to personal recommendations if the history is empty.",
+                    "Open recommended playlists when you want a longer change of pace.",
+                    "Use the widget to pause or skip without opening the app."
+                ]
+            },
+            {
+                "eyebrow": "05 · Boundaries",
+                "h2": "What comes from Apple Music",
+                "paragraphs": [
+                    "The recent history and recommendations come from Apple Music through MusicKit. Music-list arranges them around a clock and a set of controls; it does not build a separate music catalogue or account.",
+                    "For the exact scope of music access, see [MusicKit access and privacy](page:musickit-access-and-privacy)."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "What plays in Music-list if nothing is queued?",
+                "a": "The app loads recently played songs, and uses a personal recommendation when there is no recent history."
+            },
+            {
+                "q": "Can I browse playlists inside Music-list?",
+                "a": "Yes. The now playing area includes recent tracks and recommended playlists."
+            },
+            {
+                "q": "Is the music stored inside Music-list?",
+                "a": "No. Playback and recommendations come from Apple Music through MusicKit; Music-list provides the clock, controls and widgets."
+            },
+            {
+                "q": "Do recent tracks still show artwork on the clock?",
+                "a": "Yes. The current track's artwork is blurred behind the clock digits."
+            }
+        ],
+        "related": [
+            "now-playing",
+            "flip-clock",
+            "album-artwork-colored-background",
+            "musickit-access-and-privacy"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Discovery",
+            "title": "Always something worth hearing.",
+            "text": "Download Music-list and let the clock follow what you play."
+        }
+    },
+    "like-songs-from-the-clock": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "5 min read",
+        "eyebrow": "Vlog · Likes",
+        "title": "Liking Songs From the Clock, and What It Changes | Music-list",
+        "description": "The heart button in Music-list likes the current Apple Music song through your library, so the change follows your Apple Music account.",
+        "keywords": "like song from clock, Apple Music heart button, favorite songs iPhone clock, MusicKit library, Music-list",
+        "h1": "A heart on the clock,\na change in your library.",
+        "lede": "Music-list lets you like the current song from the same screen that shows the time. The like goes back to Apple Music, not into a separate list.",
+        "card_title": "Like a song without opening the app",
+        "card_text": "The heart writes to your Apple Music library through the system music account.",
+        "hero_screen": "connect",
+        "hero_alt": "Music-list showing the Apple Music connection that enables playback controls and song likes.",
+        "key_points": [
+            "The heart button likes the current track through the music library.",
+            "The change follows the Apple Music account rather than staying inside Music-list.",
+            "Playback controls and the like button share the same now playing view.",
+            "MusicKit permission is required for library actions."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · One tap",
+                "h2": "Why liking belongs next to the song",
+                "paragraphs": [
+                    "Liking a song is most useful at the moment you hear it. Opening a separate player, finding the track and tapping a heart afterwards is enough friction that the impulse often passes. Music-list puts the heart with the song and controls in the [now playing view](page:now-playing).",
+                    "When the phone is on a desk, that means you can mark a track from the [clock](page:flip-clock) without picking it up or switching apps."
+                ]
+            },
+            {
+                "eyebrow": "02 · Where the like goes",
+                "h2": "It follows your Apple Music account",
+                "paragraphs": [
+                    "The heart is not a private bookmark inside Music-list. It likes the current song through the Apple Music library, so the change appears with your Apple Music account and travels with it.",
+                    "That is possible because Music-list reads the queue and sends library actions through MusicKit while playback itself runs on the system player. The [privacy and access guide](page:musickit-access-and-privacy) describes that边界 clearly."
+                ]
+            },
+            {
+                "eyebrow": "03 · The surrounding controls",
+                "h2": "Like, skip, pause, repeat",
+                "paragraphs": [
+                    "The heart sits alongside previous, play or pause and next, so reacting to a song is one short sequence on one surface. For music you already know you want to hear again, the [Home Screen widget](page:apple-music-home-screen-widget) still handles the quick pause and skip actions when the app is not open.",
+                    "The clock, the widget and the app all act on the same Apple Music queue; a like entered on one is reflected in the library regardless of where you tapped it."
+                ]
+            },
+            {
+                "eyebrow": "04 · Everyday use",
+                "h2": "A desk clock that learns your taste",
+                "paragraphs": [
+                    "Over time, the songs you like on the clock become part of the library that Apple Music uses for history and recommendations. When nothing is queued, Music-list draws on [recent tracks and recommended playlists](page:recent-tracks-and-recommended-playlists), so small reactions on the clock quietly shape what appears later.",
+                    "Meanwhile the [artwork background](page:album-artwork-colored-background) keeps changing with whatever plays next."
+                ],
+                "bullets": [
+                    "Tap the heart on the now playing screen to like the current song.",
+                    "Expect the like to appear in Apple Music, not a separate Music-list list.",
+                    "Grant MusicKit permission so library actions can be sent.",
+                    "Use the widget for quick pause and skip without opening the app."
+                ]
+            },
+            {
+                "eyebrow": "05 · Access",
+                "h2": "What the app is allowed to do",
+                "paragraphs": [
+                    "Music-list asks for music access so it can read the current queue, control playback and send a like. You can review or change that permission in iOS settings at any time; without it the clock still shows the time, but the track, controls and heart cannot work.",
+                    "See [MusicKit access and privacy](page:musickit-access-and-privacy) for the full picture."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Does the like button change my Apple Music library?",
+                "a": "Yes. The heart likes the current song through the music library, so the change follows your Apple Music account rather than staying inside Music-list."
+            },
+            {
+                "q": "Can I like a song directly from the clock?",
+                "a": "Yes. The heart is in the now playing controls shown with the clock."
+            },
+            {
+                "q": "Does liking require a permission?",
+                "a": "Yes. MusicKit needs music access to read the current queue and send library actions."
+            },
+            {
+                "q": "What happens if I turn off music access?",
+                "a": "The clock can still run, but the current song, playback controls and like button cannot work until access is granted again."
+            }
+        ],
+        "related": [
+            "now-playing",
+            "flip-clock",
+            "musickit-access-and-privacy",
+            "recent-tracks-and-recommended-playlists"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Likes",
+            "title": "Mark the song while it plays.",
+            "text": "Download Music-list and keep the heart beside the clock."
+        }
+    },
+    "small-medium-large-music-widgets": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Layout",
+        "title": "Small, Medium and Large Music Widgets: Which One Fits | Music-list",
+        "description": "A layout guide to the small, medium and large Default and Colorful widgets in Music-list, with artwork, song title and playback controls.",
+        "keywords": "small medium large music widget, iPhone widget sizes, Home Screen music layout, colorful music widget, Music-list",
+        "h1": "Three sizes,\ntwo styles, one song.",
+        "lede": "Both Music-list widget styles come in small, medium and large. Here is how to choose one that fits the page and keeps the controls easy to tap.",
+        "card_title": "Choosing a widget size that fits",
+        "card_text": "Default and Colorful, small to large, with playback controls in every size.",
+        "hero_screen": "widgets",
+        "hero_alt": "Music-list widgets showing multiple sizes and styles with artwork and playback controls.",
+        "key_points": [
+            "Default and Colorful styles both support small, medium and large sizes.",
+            "Every widget includes artwork, the current song and playback controls.",
+            "Large sizes give the artwork more room; small sizes act as compact controls.",
+            "Style and size can be changed after the widget is placed."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The matrix",
+                "h2": "Two styles, three sizes",
+                "paragraphs": [
+                    "The [music widget](page:music-widget) is built on a simple grid: Default or Colorful, in small, medium or large. Default keeps the presentation calm so the cover and track title sit quietly on the page; Colorful draws more from the cover's colours for a bolder look.",
+                    "Because the playback controls are part of every size, choosing a size is about space and emphasis rather than about losing functionality."
+                ]
+            },
+            {
+                "eyebrow": "02 · Small",
+                "h2": "Compact control between other icons",
+                "paragraphs": [
+                    "A small widget works when the Home Screen page is crowded and you mainly want quick access to pause or skip. Artwork and controls stay compact, so the widget sits beside other apps without taking over the page.",
+                    "If the clock is already on a desk, a small widget on the phone can serve as the portable counterpart to the [clock's controls](page:flip-clock)."
+                ]
+            },
+            {
+                "eyebrow": "03 · Medium",
+                "h2": "A balanced everyday choice",
+                "paragraphs": [
+                    "Medium is the middle ground: enough room for artwork and the song title to be read at a glance, with playback buttons that remain comfortable to tap. For many Home Screen layouts it is the easiest size to live with.",
+                    "Pair it with the Colorful style if you want the [artwork palette](page:album-artwork-colored-background) to carry across the Home Screen and the clock."
+                ]
+            },
+            {
+                "eyebrow": "04 · Large",
+                "h2": "When the music deserves the page",
+                "paragraphs": [
+                    "A large widget gives the cover art space to breathe and turns a Home Screen page into a small listening surface. It suits a dedicated music page, especially if you also keep the [now playing view](page:now-playing) nearby for likes and playlists.",
+                    "Whichever size you start with, long-press the widget to reconfigure its style and size later – nothing about the choice is permanent."
+                ],
+                "bullets": [
+                    "Small: compact playback control in a busy page.",
+                    "Medium: readable artwork, song title and comfortable controls.",
+                    "Large: artwork-led page for dedicated listening.",
+                    "Default for restraint, Colorful to echo the cover palette."
+                ]
+            },
+            {
+                "eyebrow": "05 · Keeping it current",
+                "h2": "Refresh and membership",
+                "paragraphs": [
+                    "Widgets refresh on a schedule set by iOS; Music-list asks for a refresh when the track changes, and opening the app forces the current state. After the trial, the widget asks for the lifetime membership before it keeps updating.",
+                    "For the full playback workflow from widget to clock, see [play, pause and skip from the widget](page:play-pause-skip-from-widget)."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Which widget sizes does Music-list support?",
+                "a": "Both Default and Colorful styles support small, medium and large Home Screen sizes."
+            },
+            {
+                "q": "Do all sizes include playback controls?",
+                "a": "Yes. Artwork, the current song and play, previous and next controls are built into the widget."
+            },
+            {
+                "q": "Can I change a widget after adding it?",
+                "a": "Yes. Long-press the widget on the Home Screen to change its style and size."
+            },
+            {
+                "q": "Why does the widget sometimes show an older song?",
+                "a": "iOS schedules widget refreshes. Music-list requests a refresh on track changes; opening the app forces the current state."
+            }
+        ],
+        "related": [
+            "music-widget",
+            "apple-music-home-screen-widget",
+            "play-pause-skip-from-widget",
+            "album-artwork-colored-background"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Widgets",
+            "title": "Find the size that fits your page.",
+            "text": "Download Music-list and add a music widget with controls in the size you want."
+        }
+    },
+    "musickit-access-and-privacy": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Privacy",
+        "title": "MusicKit Access and Privacy in Music-list | Music-list",
+        "description": "How Music-list uses Apple Music access through MusicKit, leaves playback to the system player and stores its settings without its own account.",
+        "keywords": "MusicKit privacy, Apple Music permission app, music app no account, Apple Music widget privacy, Music-list",
+        "h1": "Music access, kept\nwithin its boundaries.",
+        "lede": "Music-list sits around Apple Music rather than replacing it. Here is what the music permission is for and what stays on the device.",
+        "card_title": "A clock with a narrow permission",
+        "card_text": "MusicKit reads the queue and controls playback; settings stay on the device, with no Music-list account.",
+        "hero_screen": "connect",
+        "hero_alt": "Music-list Apple Music permission and connection screen.",
+        "key_points": [
+            "The library is read through MusicKit, with a single permission screen.",
+            "Playback runs on the Apple Music system player.",
+            "Music-list has no account of its own.",
+            "Settings are stored on the device."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The permission",
+                "h2": "What music access is for",
+                "paragraphs": [
+                    "To show the current song and place controls under the clock, Music-list needs to know what Apple Music is playing. It asks through MusicKit on one permission screen, and uses that access to read the current queue and send playback commands.",
+                    "Without the permission, the [clock](page:flip-clock) still tells the time, but the track title, artwork background and controls cannot appear. The choice stays reversible in iOS settings."
+                ]
+            },
+            {
+                "eyebrow": "02 · The player",
+                "h2": "Playback belongs to the system",
+                "paragraphs": [
+                    "Music-list does not run its own playback engine or maintain a separate catalogue. Playback runs on Apple Music's system player, which is why a song continues smoothly when you move between the clock, the [Home Screen widget](page:apple-music-home-screen-widget) and any other Apple Music surface.",
+                    "Library actions such as liking a song also go back through the music library to your Apple Music account, as described in [liking songs from the clock](page:like-songs-from-the-clock)."
+                ]
+            },
+            {
+                "eyebrow": "03 · On the device",
+                "h2": "Settings without an account",
+                "paragraphs": [
+                    "Music-list has no account, no sign-in and no profile of its own. Its settings are stored on the device. The app's membership is a lifetime purchase through the App Store, with a trial before it, rather than a recurring subscription tied to an identity.",
+                    "That separation is useful on a shared phone or on an iPad kept in the kitchen: the clock can show the time and the current song without asking you to create anything inside Music-list."
+                ]
+            },
+            {
+                "eyebrow": "04 · Apple Music",
+                "h2": "Subscription boundaries",
+                "paragraphs": [
+                    "Apple Music itself is a separate service. Without an Apple Music subscription, catalog playback may be limited by Apple and the app may offer the Apple Music subscription page. Music-list's widgets also ask for the lifetime membership once the trial ends before they keep updating.",
+                    "The [widget guide](page:apple-music-home-screen-widget) explains that flow in more detail, while the [now playing page](page:now-playing) covers what the permission enables on the clock."
+                ],
+                "bullets": [
+                    "Grant music access once to connect the clock to Apple Music.",
+                    "Expect playback to run on the system player, not inside Music-list.",
+                    "Revoke or review the permission anytime in iOS settings.",
+                    "No Music-list account is needed; settings stay on the device."
+                ]
+            },
+            {
+                "eyebrow": "05 · The exact scope",
+                "h2": "Reading the privacy policy",
+                "paragraphs": [
+                    "The app's privacy policy sets out precisely how Apple Music access and stored settings are handled. If you are setting up the clock as a shared [desk music player](page:desk-clock-music-workflow), it is worth reading before handing the phone a permanent role beside the speaker.",
+                    "The boundary is simple: Apple Music supplies the music, the system plays it, and Music-list supplies the clock, the artwork background and the controls."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Why does Music-list ask for music access?",
+                "a": "MusicKit needs permission to read the current queue and control playback so the clock can show the song and its controls."
+            },
+            {
+                "q": "Does Music-list have its own account?",
+                "a": "No. There is no account or sign-in in Music-list; settings stay on the device."
+            },
+            {
+                "q": "Does playback happen inside Music-list?",
+                "a": "No. Playback runs on the Apple Music system player, while Music-list displays the current state and sends control commands."
+            },
+            {
+                "q": "What if I do not have an Apple Music subscription?",
+                "a": "The clock can still run, but catalog playback may be limited by Apple and the app may show the Apple Music subscription page."
+            }
+        ],
+        "related": [
+            "now-playing",
+            "flip-clock",
+            "like-songs-from-the-clock",
+            "apple-music-home-screen-widget"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Privacy",
+            "title": "A clear boundary around your music.",
+            "text": "Download Music-list and decide what the clock is allowed to see."
+        }
+    },
+    "desk-clock-music-workflow": {
+        "published": "2027-01-01",
+        "updated": "2027-01-01",
+        "updated_display": "January 1, 2027",
+        "reading_time": "6 min read",
+        "eyebrow": "Vlog · Workflow",
+        "title": "Setting Up an iPhone Desk Clock for Music While You Work | Music-list",
+        "description": "A practical desk setup with Music-list: large digits, date and weekday, the current song, playback controls and honest notes about auto-lock and charging.",
+        "keywords": "iPhone desk clock with music, music while working clock, desk setup Apple Music, phone as music clock, Music-list",
+        "h1": "A desk clock that\nalso runs the music.",
+        "lede": "Put the phone where you can see the time and the song at once. Music-list makes the desk clock a small, quiet control surface for Apple Music.",
+        "card_title": "One visible surface for time and sound",
+        "card_text": "Digits, date, artwork background and playback controls in one calm desk setup.",
+        "hero_screen": "clock",
+        "hero_alt": "Music-list digital clock showing date, weekday, blurred artwork, current song and playback controls.",
+        "key_points": [
+            "Large digits with date and weekday sit above the current song.",
+            "Playback controls under the clock remove the need to open a music app.",
+            "Blurred artwork keeps the background calm as songs change.",
+            "Music-list does not change auto-lock, so charging and iOS settings matter."
+        ],
+        "sections": [
+            {
+                "eyebrow": "01 · The place",
+                "h2": "Give the phone one visible spot",
+                "paragraphs": [
+                    "A desk clock works best where the screen is already in your line of sight: beside a monitor, near a speaker, or on a kitchen counter while you cook. Music-list is built for that distance, with [large digital digits](page:flip-clock) and date and weekday above them.",
+                    "Because the current song and its controls sit directly below, the phone stops being a device you pick up to check and becomes a small panel for time and sound."
+                ]
+            },
+            {
+                "eyebrow": "02 · The controls",
+                "h2": "React to a song without breaking focus",
+                "paragraphs": [
+                    "While you work, the useful actions are small: pause when a call comes in, skip a track that interrupts your concentration, or like one you want to keep. All three live with the [now playing controls](page:now-playing) under the clock digits.",
+                    "When you reach for the phone, the [Home Screen widget](page:apple-music-home-screen-widget) offers the same pause and skip actions for the moments the clock is not open."
+                ]
+            },
+            {
+                "eyebrow": "03 · The background",
+                "h2": "Let the artwork soften the desk",
+                "paragraphs": [
+                    "The blurred [album artwork background](page:album-artwork-colored-background) changes with each song, so a screen left on for hours does not feel static. The blur keeps the digits legible without making the desk feel like a bright advertisement.",
+                    "If nothing is queued, Music-list uses [recent tracks and recommendations](page:recent-tracks-and-recommended-playlists), so the desk setup keeps its song and artwork without preparation."
+                ]
+            },
+            {
+                "eyebrow": "04 · Screen on",
+                "h2": "Auto-lock, charging and an honest caveat",
+                "paragraphs": [
+                    "Music-list does not change the iOS auto-lock setting. If you want the clock and the song to remain visible throughout a work session, keep the phone on a charger and set a longer Auto-Lock in iOS Settings, or wake the screen when you glance at it.",
+                    "A continuously lit screen uses power, so for an all-day desk setup a cable along the back of the desk is the simplest answer. This is a different approach from a dedicated always-bright clock; it relies on system settings rather than an in-app switch."
+                ],
+                "bullets": [
+                    "Place the phone beside the speaker or monitor where the digits are readable.",
+                    "Connect to power for long desk sessions and adjust iOS Auto-Lock if needed.",
+                    "Use the controls under the clock to pause, skip and like.",
+                    "Pair with a Home Screen widget for quick control when carrying the phone."
+                ]
+            },
+            {
+                "eyebrow": "05 · What it needs",
+                "h2": "Music, membership and privacy",
+                "paragraphs": [
+                    "The clock runs on its own, but artwork, playback and likes require Apple Music access through MusicKit. Apple Music subscription terms are set by Apple; Music-list itself offers a trial and a lifetime membership through the App Store, not a recurring subscription.",
+                    "For the exact boundary between Apple Music and the app, see [MusicKit access and privacy](page:musickit-access-and-privacy)."
+                ]
+            }
+        ],
+        "faq": [
+            {
+                "q": "Does Music-list keep the screen awake on the desk?",
+                "a": "No. It does not change the system auto-lock setting. Keep the phone on a charger and adjust Auto-Lock in iOS Settings if you want the screen to stay on longer."
+            },
+            {
+                "q": "Can I control playback without touching the app?",
+                "a": "Yes. Both the clock's controls and the Home Screen widget include play, pause, previous and next."
+            },
+            {
+                "q": "What shows on the clock when no music is queued?",
+                "a": "Music-list loads recently played songs, or a personal recommendation when there is no recent history."
+            },
+            {
+                "q": "Does the desk setup need an account inside Music-list?",
+                "a": "No. Music-list has no account of its own; settings stay on the device, while music comes from Apple Music through MusicKit."
+            }
+        ],
+        "related": [
+            "flip-clock",
+            "now-playing",
+            "play-pause-skip-from-widget",
+            "musickit-access-and-privacy"
+        ],
+        "final": {
+            "eyebrow": "Music-list · Desk setup",
+            "title": "Put time and music on the desk.",
+            "text": "Download Music-list and let one screen keep the time and the song."
+        }
+    }
+})
